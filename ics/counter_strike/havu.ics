@@ -1128,6 +1128,17 @@ CLASS:PUBLIC
 DESCRIPTION:Elisa Open Suomi - Season 14 2026 - Playoffs\nWatch: https://ww
  w.twitch.tv/elisaviihdesport
 SUMMARY:Upper Bracket Final: PRE vs HAVU
+URL:https://www.twitch.tv/elisaviihdesport
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261129T153000Z
+UID:pandascore-match-1777612@esport-ics
+DTSTART:20261129T153000Z
+DTEND:20261129T174500Z
+CLASS:PUBLIC
+DESCRIPTION:Elisa Open Suomi - Season 14 2026 - Playoffs\nWatch: https://ww
+ w.twitch.tv/elisaviihdesport
+SUMMARY:Lower Bracket Final: HAVU vs BJNG
 URL;VALUE=URI:https://www.twitch.tv/elisaviihdesport
 END:VEVENT
 END:VCALENDAR

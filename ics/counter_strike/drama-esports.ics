@@ -727,4 +727,15 @@ DESCRIPTION:CCT Europe - Closed Qualifier: Series #16 2026 - Group B\nWatch
 SUMMARY:Decider Match: DRAMA vs SKR
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261129T150000Z
+UID:pandascore-match-1818290@esport-ics
+DTSTART:20261129T150000Z
+DTEND:20261129T171500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #15 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs
+SUMMARY:Round 3: NPG vs DRAMA
+URL;VALUE=URI:https://kick.com/cct_cs
+END:VEVENT
 END:VCALENDAR

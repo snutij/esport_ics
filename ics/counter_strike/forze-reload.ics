@@ -869,6 +869,17 @@ CLASS:PUBLIC
 DESCRIPTION:Exort Fiesta - Season 4 2026 - Playoffs\nWatch: https://kick.co
  m/fiesta_cs
 SUMMARY:Quarterfinal 4: REV vs FORZE.R
-URL;VALUE=URI:https://kick.com/fiesta_cs
+URL:https://kick.com/fiesta_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261129T180000Z
+UID:pandascore-match-1818291@esport-ics
+DTSTART:20261129T180000Z
+DTEND:20261129T201500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #15 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs
+SUMMARY:Round 3: FORZE.R vs Lir
+URL;VALUE=URI:https://kick.com/cct_cs
 END:VEVENT
 END:VCALENDAR
