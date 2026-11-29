@@ -355,6 +355,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Swiss Stage\nWatc
  h: https://www.twitch.tv/otpvalorant
 SUMMARY:Round 4: MDR vs LM
-URL;VALUE=URI:https://www.twitch.tv/otpvalorant
+URL:https://www.twitch.tv/otpvalorant
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261129T160000Z
+UID:pandascore-match-1842894@esport-ics
+DTSTART:20261129T160000Z
+DTEND:20261129T181500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Swiss Stage
+SUMMARY:Round 5: MDR vs EP
 END:VEVENT
 END:VCALENDAR

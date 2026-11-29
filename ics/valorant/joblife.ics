@@ -432,7 +432,7 @@ CLASS:PUBLIC
 DESCRIPTION:Project Blender - Phase 2 2026 - Group A\nWatch: https://www.tw
  itch.tv/valorant_emea
 SUMMARY:HBS vs JL
-URL;VALUE=URI:https://www.twitch.tv/valorant_emea
+URL:https://www.twitch.tv/valorant_emea
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261022T140000Z
@@ -443,6 +443,15 @@ CLASS:PUBLIC
 DESCRIPTION:Project Blender - Phase 2 2026 - Group A\nWatch: https://www.tw
  itch.tv/valorant_emea
 SUMMARY:SGE vs JL
-URL;VALUE=URI:https://www.twitch.tv/valorant_emea
+URL:https://www.twitch.tv/valorant_emea
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261129T183000Z
+UID:pandascore-match-1842896@esport-ics
+DTSTART:20261129T183000Z
+DTEND:20261129T204500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Swiss Stage
+SUMMARY:Round 5: JL vs MIR
 END:VEVENT
 END:VCALENDAR

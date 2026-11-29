@@ -190,6 +190,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: LATAM North - Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/valorant_la
 SUMMARY:Upper bracket semifinal 2: FEO vs CHE
+URL:https://www.twitch.tv/valorant_la
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T220000Z
+UID:pandascore-match-1838210@esport-ics
+DTSTART:20261204T220000Z
+DTEND:20261205T001500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: LATAM North - Qualifier 2027 - Playoffs
+ \nWatch: https://www.twitch.tv/valorant_la
+SUMMARY:Lower Bracket Semifinal: BBB vs CHE
 URL;VALUE=URI:https://www.twitch.tv/valorant_la
 END:VEVENT
 END:VCALENDAR

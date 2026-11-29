@@ -190,6 +190,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCL - EMEA: Stage 2 2026 - Group C\nWatch: https://www.twitch.t
  v/valorant_fr
 SUMMARY:QE vs WIP
-URL;VALUE=URI:https://www.twitch.tv/valorant_fr
+URL:https://www.twitch.tv/valorant_fr
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261129T160000Z
+UID:pandascore-match-1842895@esport-ics
+DTSTART:20261129T160000Z
+DTEND:20261129T181500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Swiss Stage
+SUMMARY:Round 5: WIP vs F9
 END:VEVENT
 END:VCALENDAR

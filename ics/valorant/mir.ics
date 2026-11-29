@@ -390,6 +390,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Swiss Stage\nWatc
  h: https://www.twitch.tv/spikeseriesdach
 SUMMARY:Round 4: MIR vs PL
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261129T183000Z
+UID:pandascore-match-1842896@esport-ics
+DTSTART:20261129T183000Z
+DTEND:20261129T204500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Swiss Stage
+SUMMARY:Round 5: JL vs MIR
 END:VEVENT
 END:VCALENDAR
