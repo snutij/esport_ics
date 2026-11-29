@@ -1209,6 +1209,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Closed Qualifier: Series #16 2026 - Group C\nWatch
  : https://kick.com/cct_cs2
 SUMMARY:Decider Match: Azuolas vs Honvéd
+URL:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T150000Z
+UID:pandascore-match-1832115@esport-ics
+DTSTART:20261130T150000Z
+DTEND:20261130T171500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Closed Qualifier: Series #16 2026 - Play-In\nWatch
+ : https://kick.com/cct_cs2
+SUMMARY:DNT vs Honvéd
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

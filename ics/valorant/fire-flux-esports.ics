@@ -267,6 +267,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Group A\nWatch:
   https://www.twitch.tv/valorant_tur
 SUMMARY:Elimination match: MISA vs FF
+URL:https://www.twitch.tv/valorant_tur
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T143000Z
+UID:pandascore-match-1834522@esport-ics
+DTSTART:20261130T143000Z
+DTEND:20261130T164500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Group A\nWatch:
+  https://www.twitch.tv/valorant_tur
+SUMMARY:Decider match: TT vs FF
 URL;VALUE=URI:https://www.twitch.tv/valorant_tur
 END:VEVENT
 END:VCALENDAR

@@ -402,6 +402,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Champions 2026 - Playoffs\nWatch: https://www.twitch.tv/v
  alorant
 SUMMARY:Lower Bracket Round 1 Match 1: 100T vs NS
-URL;VALUE=URI:https://www.twitch.tv/valorant
+URL:https://www.twitch.tv/valorant
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T080000Z
+UID:pandascore-match-1844186@esport-ics
+DTSTART:20261130T080000Z
+DTEND:20261130T101500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff: Korea Closed Qualifier 2027 - Playoffs
+SUMMARY:Upper Bracket Quarterfinal 1: NS vs For You
 END:VEVENT
 END:VCALENDAR

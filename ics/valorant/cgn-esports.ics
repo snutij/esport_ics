@@ -388,7 +388,7 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group A\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:Team International vs CGN
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T170000Z
@@ -399,7 +399,7 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group A\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:CGN vs GG
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261122T170000Z
@@ -410,7 +410,7 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group A\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:CGN vs REH Gaming
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261129T170000Z
@@ -421,6 +421,15 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group A\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:FRG vs CGN
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T183000Z
+UID:pandascore-match-1844427@esport-ics
+DTSTART:20261203T183000Z
+DTEND:20261203T204500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group A
+SUMMARY:Semifinal 2: MIR vs CGN
 END:VEVENT
 END:VCALENDAR
