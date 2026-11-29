@@ -715,6 +715,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 2\nWatch: https://www.twitch
  .tv/pgl_cs2
 SUMMARY:Round 3: NIP vs MIBR
-URL;VALUE=URI:https://www.twitch.tv/pgl_cs2
+URL:https://www.twitch.tv/pgl_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T060000Z
+UID:pandascore-match-1817123@esport-ics
+DTSTART:20261130T060000Z
+DTEND:20261130T081500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 2\nWatch: https://www.twitch
+ .tv/PGL
+SUMMARY:Round 4: TL vs MIBR
+URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

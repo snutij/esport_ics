@@ -1157,6 +1157,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 2\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 3: EF vs LVG
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T083000Z
+UID:pandascore-match-1817125@esport-ics
+DTSTART:20261130T083000Z
+DTEND:20261130T104500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 2\nWatch: https://www.twitch
+ .tv/PGL
+SUMMARY:Round 4: FLY vs EF
 URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR
