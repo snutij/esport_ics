@@ -297,7 +297,9 @@ UID:pandascore-match-1844429@esport-ics
 DTSTART:20261203T160000Z
 DTEND:20261203T181500Z
 CLASS:PUBLIC
-DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group B
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group B\nWatch: h
+ ttps://www.twitch.tv/valorant_emea
 SUMMARY:Semifinal 1: UCAM vs BAR
+URL;VALUE=URI:https://www.twitch.tv/valorant_emea
 END:VEVENT
 END:VCALENDAR

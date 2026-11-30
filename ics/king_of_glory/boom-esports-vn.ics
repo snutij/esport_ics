@@ -168,6 +168,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Glory - Winter 2026 - Group Stage 2\nWatch: https://ww
  w.youtube.com/watch?v=Gw3RqumY4D8
 SUMMARY:BOOM Esports VN vs TF
-URL;VALUE=URI:https://www.youtube.com/watch?v=Gw3RqumY4D8
+URL:https://www.youtube.com/watch?v=Gw3RqumY4D8
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T060000Z
+UID:pandascore-match-1836936@esport-ics
+DTSTART:20261203T060000Z
+DTEND:20261203T081500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
+ nWatch: https://www.twitch.tv/arenaofvalor
+SUMMARY:Round 1: BOOM Esports VN vs BMG
+URL;VALUE=URI:https://www.twitch.tv/arenaofvalor
 END:VEVENT
 END:VCALENDAR

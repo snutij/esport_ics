@@ -97,7 +97,9 @@ UID:pandascore-match-1844453@esport-ics
 DTSTART:20261201T180000Z
 DTEND:20261201T201500Z
 CLASS:PUBLIC
-DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs
+DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs\nWatch: 
+ https://www.twitch.tv/spikeseriesdach
 SUMMARY:Upper Bracket Quarterfinals Match 2: SGE Vision vs FRG
+URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 END:VCALENDAR

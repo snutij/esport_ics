@@ -374,7 +374,9 @@ UID:pandascore-match-1844426@esport-ics
 DTSTART:20261203T160000Z
 DTEND:20261203T181500Z
 CLASS:PUBLIC
-DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group A
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group A\nWatch: h
+ ttps://www.twitch.tv/valorant_emea
 SUMMARY:Semifinal 1: SGE vs MDR
+URL;VALUE=URI:https://www.twitch.tv/valorant_emea
 END:VEVENT
 END:VCALENDAR

@@ -429,8 +429,10 @@ UID:pandascore-match-1844452@esport-ics
 DTSTART:20261201T180000Z
 DTEND:20261201T201500Z
 CLASS:PUBLIC
-DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs
+DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs\nWatch: 
+ https://www.twitch.tv/spikeseriesdach
 SUMMARY:Upper Bracket Quarterfinals Match 1: CGN vs Lootlake City
+URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261203T183000Z
@@ -438,7 +440,9 @@ UID:pandascore-match-1844427@esport-ics
 DTSTART:20261203T183000Z
 DTEND:20261203T204500Z
 CLASS:PUBLIC
-DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group A
+DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group A\nWatch: h
+ ttps://www.twitch.tv/valorant_emea
 SUMMARY:Semifinal 2: MIR vs CGN
+URL;VALUE=URI:https://www.twitch.tv/valorant_emea
 END:VEVENT
 END:VCALENDAR

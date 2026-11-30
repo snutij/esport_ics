@@ -420,7 +420,9 @@ UID:pandascore-match-1838242@esport-ics
 DTSTART:20261130T190000Z
 DTEND:20261130T211500Z
 CLASS:PUBLIC
-DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
+DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs\nWatch: https:
+ //www.twitch.tv/vanfantv
 SUMMARY:Upper bracket semifinal 2: FAL.F vs OLDBOYS PL
+URL;VALUE=URI:https://www.twitch.tv/vanfantv
 END:VEVENT
 END:VCALENDAR
