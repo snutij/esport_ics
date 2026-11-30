@@ -305,6 +305,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_br
 SUMMARY:Upper Bracket Semifinal 2: TS vs 2GAME
+URL:https://www.twitch.tv/valorant_br
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T200000Z
+UID:pandascore-match-1830767@esport-ics
+DTSTART:20261204T200000Z
+DTEND:20261204T221500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_br
+SUMMARY:Upper Bracket Final: ELE vs 2GAME
 URL;VALUE=URI:https://www.twitch.tv/valorant_br
 END:VEVENT
 END:VCALENDAR

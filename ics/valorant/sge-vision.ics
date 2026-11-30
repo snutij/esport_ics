@@ -89,6 +89,15 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group B\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:GSH vs SGE Vision
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T180000Z
+UID:pandascore-match-1844453@esport-ics
+DTSTART:20261201T180000Z
+DTEND:20261201T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs
+SUMMARY:Upper Bracket Quarterfinals Match 2: SGE Vision vs FRG
 END:VEVENT
 END:VCALENDAR

@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: LATAM South - Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/valorant_la
 SUMMARY:Upper bracket semifinal 1: ELL vs ARG.MIX
+URL:https://www.twitch.tv/valorant_la
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T220000Z
+UID:pandascore-match-1838214@esport-ics
+DTSTART:20261203T220000Z
+DTEND:20261204T001500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: LATAM South - Qualifier 2027 - Playoffs
+ \nWatch: https://www.twitch.tv/valorant_la
+SUMMARY:Lower Bracket Semifinal: ELL vs ARG.MIX
 URL;VALUE=URI:https://www.twitch.tv/valorant_la
 END:VEVENT
 END:VCALENDAR

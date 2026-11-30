@@ -14,7 +14,7 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group B\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:Enisorail vs SGE Vision
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261122T170000Z
@@ -25,7 +25,7 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group B\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:Lootlake City vs Enisorail
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261126T170000Z
@@ -36,7 +36,7 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group B\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:Enisorail vs GSH
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261129T170000Z
@@ -47,6 +47,15 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Group B\nWatch: h
  ttps://www.twitch.tv/spikeseriesdach
 SUMMARY:TFG vs Enisorail
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T180000Z
+UID:pandascore-match-1844455@esport-ics
+DTSTART:20261201T180000Z
+DTEND:20261201T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs
+SUMMARY:Upper Bracket Quarterfinals Match 4: HK vs Enisorail
 END:VEVENT
 END:VCALENDAR
