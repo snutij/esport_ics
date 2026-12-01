@@ -1398,6 +1398,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs\nWatch: https:
  //kick.com/dutchboycasts
 SUMMARY:Upper bracket quarterfinal 4: FF vs BANGARANGA
-URL;VALUE=URI:https://kick.com/dutchboycasts
+URL:https://kick.com/dutchboycasts
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T190000Z
+UID:pandascore-match-1846626@esport-ics
+DTSTART:20261206T190000Z
+DTEND:20261206T211500Z
+CLASS:PUBLIC
+DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
+SUMMARY:Lower bracket round 4 match 3: FF vs TBD
 END:VEVENT
 END:VCALENDAR

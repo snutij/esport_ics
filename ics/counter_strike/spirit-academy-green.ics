@@ -362,4 +362,13 @@ DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Group A
 SUMMARY:Decider match: Spirit Academy Green vs REV
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T190000Z
+UID:pandascore-match-1846622@esport-ics
+DTSTART:20261202T190000Z
+DTEND:20261202T211500Z
+CLASS:PUBLIC
+DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
+SUMMARY:Lower bracket round 3 match 3: PRTZN vs Spirit Academy Green
+END:VEVENT
 END:VCALENDAR

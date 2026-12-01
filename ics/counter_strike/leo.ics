@@ -124,6 +124,15 @@ CLASS:PUBLIC
 DESCRIPTION:Urban Riga - Open #6 2026 - Group B\nWatch: https://www.twitch.
  tv/kleverrgg
 SUMMARY:Round 3: BRUTE vs LEO
-URL;VALUE=URI:https://www.twitch.tv/kleverrgg
+URL:https://www.twitch.tv/kleverrgg
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T090000Z
+UID:pandascore-match-1846664@esport-ics
+DTSTART:20261204T090000Z
+DTEND:20261204T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Elitserien - Fall 2026 - Playoffs
+SUMMARY:Upper Bracket Quarterfinals Match 3: LEO vs Coinstep United
 END:VEVENT
 END:VCALENDAR

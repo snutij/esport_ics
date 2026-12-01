@@ -1046,6 +1046,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #10 season 52 2026 - Group D
  \nWatch: https://kick.com/ESLCS
 SUMMARY:Decider Match: LILMIX vs MELL
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T090000Z
+UID:pandascore-match-1846663@esport-ics
+DTSTART:20261204T090000Z
+DTEND:20261204T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Elitserien - Fall 2026 - Playoffs
+SUMMARY:Upper Bracket Quarterfinals Match 2: LILMIX vs Minkens finest
 END:VEVENT
 END:VCALENDAR

@@ -219,6 +219,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Group B\nWatch:
   https://www.twitch.tv/valorant_tur
 SUMMARY:Decider match: PCFIC vs BJK
-URL;VALUE=URI:https://www.twitch.tv/valorant_tur
+URL:https://www.twitch.tv/valorant_tur
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T143000Z
+UID:pandascore-match-1834583@esport-ics
+DTSTART:20261202T143000Z
+DTEND:20261202T164500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs
+SUMMARY:Upper Bracket Semifinal 1: EF vs PCFIC
 END:VEVENT
 END:VCALENDAR

@@ -278,6 +278,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Group A\nWatch:
   https://www.twitch.tv/valorant_tur
 SUMMARY:Decider match: TT vs FF
-URL;VALUE=URI:https://www.twitch.tv/valorant_tur
+URL:https://www.twitch.tv/valorant_tur
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T173000Z
+UID:pandascore-match-1834584@esport-ics
+DTSTART:20261202T173000Z
+DTEND:20261202T194500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs
+SUMMARY:Upper Bracket Semifinal 2: GS vs FF
 END:VEVENT
 END:VCALENDAR

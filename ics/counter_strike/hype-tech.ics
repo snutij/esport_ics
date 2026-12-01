@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #15 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs
 SUMMARY:Round 3: HT vs LT
-URL;VALUE=URI:https://kick.com/cct_cs
+URL:https://kick.com/cct_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T090000Z
+UID:pandascore-match-1832117@esport-ics
+DTSTART:20261201T090000Z
+DTEND:20261201T111500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 1: HT vs BMB
+URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

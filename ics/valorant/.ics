@@ -36,6 +36,17 @@ CLASS:PUBLIC
 DESCRIPTION:Asia Pacific Predator League - Japan 2027 - Playoffs\nWatch: ht
  tps://www.twitch.tv/predator_japan
 SUMMARY:Semifinal 1: SIB vs AMHR
-URL;VALUE=URI:https://www.twitch.tv/predator_japan
+URL:https://www.twitch.tv/predator_japan
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T070000Z
+UID:pandascore-match-1846375@esport-ics
+DTSTART:20261202T070000Z
+DTEND:20261202T091500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_jpn
+SUMMARY:Upper Bracket Quarterfinal 1: AMHR vs RC
+URL;VALUE=URI:https://www.twitch.tv/valorant_jpn
 END:VEVENT
 END:VCALENDAR

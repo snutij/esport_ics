@@ -113,6 +113,15 @@ CLASS:PUBLIC
 DESCRIPTION:Monsters Reloaded - Closed Qualifier 2026 - Group A\nWatch: htt
  ps://www.twitch.tv/monsternotebook
 SUMMARY:Elimination Match: GS vs PCFIC
-URL;VALUE=URI:https://www.twitch.tv/monsternotebook
+URL:https://www.twitch.tv/monsternotebook
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T173000Z
+UID:pandascore-match-1834584@esport-ics
+DTSTART:20261202T173000Z
+DTEND:20261202T194500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs
+SUMMARY:Upper Bracket Semifinal 2: GS vs FF
 END:VEVENT
 END:VCALENDAR

@@ -880,6 +880,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #15 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs
 SUMMARY:Round 3: FORZE.R vs Lir
-URL;VALUE=URI:https://kick.com/cct_cs
+URL:https://kick.com/cct_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T090000Z
+UID:pandascore-match-1832121@esport-ics
+DTSTART:20261202T090000Z
+DTEND:20261202T111500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 1: FORZE.R vs LT
+URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR
