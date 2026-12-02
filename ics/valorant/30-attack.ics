@@ -14,6 +14,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Korea Closed Qualifier 2027 - Playoffs\n
  Watch: https://www.youtube.com/watch?v=lDnagrBk_Dk
 SUMMARY:Upper Bracket Quarterfinal 4: KRX vs 30 Attack
-URL;VALUE=URI:https://www.youtube.com/watch?v=lDnagrBk_Dk
+URL:https://www.youtube.com/watch?v=lDnagrBk_Dk
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T100000Z
+UID:pandascore-match-1844194@esport-ics
+DTSTART:20261202T100000Z
+DTEND:20261202T121500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff: Korea Closed Qualifier 2027 - Playoffs
+SUMMARY:Lower Bracket Round 1 match 2: DK vs 30 Attack
 END:VEVENT
 END:VCALENDAR

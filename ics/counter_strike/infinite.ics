@@ -1075,6 +1075,15 @@ CLASS:PUBLIC
 DESCRIPTION:NODWIN Clutch Series - Season 13 2026 - Playoffs\nWatch: https:
  //kick.com/nodwin_cs2
 SUMMARY:Round of 16 match 4: INF vs BRUTE
-URL;VALUE=URI:https://kick.com/nodwin_cs2
+URL:https://kick.com/nodwin_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T140000Z
+UID:pandascore-match-1848716@esport-ics
+DTSTART:20261203T140000Z
+DTEND:20261203T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
+SUMMARY:INF vs VLQ
 END:VEVENT
 END:VCALENDAR

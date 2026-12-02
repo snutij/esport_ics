@@ -729,6 +729,16 @@ CLASS:PUBLIC
 DESCRIPTION:Gamers Club Masters - VII 2026 - Group B\nWatch: https://www.tw
  itch.tv/GamersClubCS
 SUMMARY:Decider match: naocopulas vs paiN
-URL;VALUE=URI:https://www.twitch.tv/GamersClubCS
+URL:https://www.twitch.tv/GamersClubCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T220000Z
+UID:pandascore-match-1848582@esport-ics
+DTSTART:20261203T220000Z
+DTEND:20261204T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
+ layoffs
+SUMMARY:Upper Bracket Round 1 match 5: paiN vs RED.A
 END:VEVENT
 END:VCALENDAR

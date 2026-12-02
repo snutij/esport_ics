@@ -731,6 +731,17 @@ CLASS:PUBLIC
 DESCRIPTION:BLAST Slam - Season 8 2026 - Group B\nWatch: https://www.twitch
  .tv/BLASTDota
 SUMMARY:Decider Match: 1WIN vs Nem
-URL;VALUE=URI:https://www.twitch.tv/BLASTDota
+URL:https://www.twitch.tv/BLASTDota
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T110000Z
+UID:pandascore-match-1847840@esport-ics
+DTSTART:20261202T110000Z
+DTEND:20261202T131500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 1: Xtreme vs Nem
+URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

@@ -603,6 +603,25 @@ CLASS:PUBLIC
 DESCRIPTION:CCT South America - Series 8 2026 - Playoffs\nWatch: https://ki
  ck.com/cct_cs3
 SUMMARY:Round 16 match 1: GLS vs RED.A
-URL;VALUE=URI:https://kick.com/cct_cs3
+URL:https://kick.com/cct_cs3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T200000Z
+UID:pandascore-match-1848782@esport-ics
+DTSTART:20261202T200000Z
+DTEND:20261202T204500Z
+CLASS:PUBLIC
+DESCRIPTION:Gamers Club Liga Série A - December 2026 - Group D
+SUMMARY:RED.A vs ULO
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T220000Z
+UID:pandascore-match-1848582@esport-ics
+DTSTART:20261203T220000Z
+DTEND:20261204T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
+ layoffs
+SUMMARY:Upper Bracket Round 1 match 5: paiN vs RED.A
 END:VEVENT
 END:VCALENDAR

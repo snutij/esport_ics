@@ -234,6 +234,15 @@ CLASS:PUBLIC
 DESCRIPTION:CCT South America - Series 8 2026 - Group Stage\nWatch: https:/
  /kick.com/cct_cs3
 SUMMARY:Round 3: underw0rld vs MIBR.F
-URL;VALUE=URI:https://kick.com/cct_cs3
+URL:https://kick.com/cct_cs3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T190000Z
+UID:pandascore-match-1848383@esport-ics
+DTSTART:20261202T190000Z
+DTEND:20261202T194500Z
+CLASS:PUBLIC
+DESCRIPTION:Gamers Club Liga Série A - December 2026 - Group B
+SUMMARY:GRE vs MIBR.F
 END:VEVENT
 END:VCALENDAR

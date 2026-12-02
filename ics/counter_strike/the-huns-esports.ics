@@ -646,6 +646,15 @@ CLASS:PUBLIC
 DESCRIPTION:Moscow Cyber Games - 2026 - Playoffs\nWatch: https://www.twitch
  .tv/gluck_esports
 SUMMARY:Third Place Match: THE vs 5S
-URL;VALUE=URI:https://www.twitch.tv/gluck_esports
+URL:https://www.twitch.tv/gluck_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T140000Z
+UID:pandascore-match-1848618@esport-ics
+DTSTART:20261203T140000Z
+DTEND:20261203T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Asia Cup #4 season 52 2026 - Playoffs
+SUMMARY:Upper Bracket Round 1 Match 3: YOTA vs THE
 END:VEVENT
 END:VCALENDAR

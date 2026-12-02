@@ -146,7 +146,7 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Division 2 season 5 2026 - Playoffs\nWatch: https
  ://www.twitch.tv/esl_dota2
 SUMMARY:Upper Bracket Quarterfinal 2: Froglings vs PckCp
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2
+URL:https://www.twitch.tv/esl_dota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T190000Z
@@ -157,7 +157,7 @@ CLASS:PUBLIC
 DESCRIPTION:1win Essence - Season 3 2026 - Group D\nWatch: https://www.twit
  ch.tv/1win_dota
 SUMMARY:TS vs Froglings
-URL;VALUE=URI:https://www.twitch.tv/1win_dota
+URL:https://www.twitch.tv/1win_dota
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261114T200000Z
@@ -168,6 +168,17 @@ CLASS:PUBLIC
 DESCRIPTION:1win Essence - Season 3 2026 - Group D\nWatch: https://www.twit
  ch.tv/1win_dota
 SUMMARY:1W vs Froglings
-URL;VALUE=URI:https://www.twitch.tv/1win_dota
+URL:https://www.twitch.tv/1win_dota
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T143000Z
+UID:pandascore-match-1847847@esport-ics
+DTSTART:20261202T143000Z
+DTEND:20261202T164500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 1: 1W vs Froglings
+URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

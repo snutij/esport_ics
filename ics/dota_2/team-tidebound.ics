@@ -23,6 +23,17 @@ CLASS:PUBLIC
 DESCRIPTION:BLAST Slam - China Closed Qualifier season 9 2026 - Playoffs\nW
  atch: https://www.twitch.tv/bkop
 SUMMARY:Quarterfinal 1: TT vs RG
-URL;VALUE=URI:https://www.twitch.tv/bkop
+URL:https://www.twitch.tv/bkop
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T143000Z
+UID:pandascore-match-1847844@esport-ics
+DTSTART:20261202T143000Z
+DTEND:20261202T164500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 1: OG vs TT
+URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

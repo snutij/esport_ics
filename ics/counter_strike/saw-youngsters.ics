@@ -454,6 +454,15 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Closed Qualifier: Series #16 2026 - Play-In\nWatch
  : https://kick.com/cct_cs2
 SUMMARY:maybe vs SAW.Y
-URL;VALUE=URI:https://kick.com/cct_cs2
+URL:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T140000Z
+UID:pandascore-match-1848706@esport-ics
+DTSTART:20261203T140000Z
+DTEND:20261203T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group A
+SUMMARY:MGC vs SAW.Y
 END:VEVENT
 END:VCALENDAR

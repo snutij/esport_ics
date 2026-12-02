@@ -687,6 +687,17 @@ CLASS:PUBLIC
 DESCRIPTION:DFRAG Invitational - 2026 - Group B\nWatch: https://kick.com/df
  ragtv
 SUMMARY:Decider Match: Abyssal vs RSTR
-URL;VALUE=URI:https://kick.com/dfragtv
+URL:https://kick.com/dfragtv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T100000Z
+UID:pandascore-match-1848553@esport-ics
+DTSTART:20261204T100000Z
+DTEND:20261204T121500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Oceania Cup#4 season 52 2026 - Playoffs
+ \nWatch: https://kick.com/ESLCS
+SUMMARY:Upper Bracket Quarterfinal 3: RSTR vs Staqued
+URL;VALUE=URI:https://kick.com/ESLCS
 END:VEVENT
 END:VCALENDAR

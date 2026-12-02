@@ -909,6 +909,17 @@ CLASS:PUBLIC
 DESCRIPTION:Moscow Cyber Games - 2026 - Playoffs\nWatch: https://www.twitch
  .tv/gluck_esports
 SUMMARY:Grand Final: HOTU vs 1WIN
-URL;VALUE=URI:https://www.twitch.tv/gluck_esports
+URL:https://www.twitch.tv/gluck_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T113000Z
+UID:pandascore-match-1817139@esport-ics
+DTSTART:20261202T113000Z
+DTEND:20261202T134500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
+ .tv/PGL
+SUMMARY:Round 1: AUR vs 1WIN
+URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

@@ -14,6 +14,16 @@ CLASS:PUBLIC
 DESCRIPTION:FiReSPORTS - Last Chance 2026 - Group D\nWatch: https://www.twi
  tch.tv/fireleaguetv
 SUMMARY:BST vs BTH
-URL;VALUE=URI:https://www.twitch.tv/fireleaguetv
+URL:https://www.twitch.tv/fireleaguetv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T220000Z
+UID:pandascore-match-1848578@esport-ics
+DTSTART:20261203T220000Z
+DTEND:20261204T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
+ layoffs
+SUMMARY:Upper Bracket Round 1 match 1: DEN vs BTH
 END:VEVENT
 END:VCALENDAR

@@ -807,6 +807,16 @@ CLASS:PUBLIC
 DESCRIPTION:FiReSPORTS - Last Chance 2026 - Playoffs\nWatch: https://www.tw
  itch.tv/fireleaguetv
 SUMMARY:Semifinal 1: 100T vs BST
-URL;VALUE=URI:https://www.twitch.tv/fireleaguetv
+URL:https://www.twitch.tv/fireleaguetv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T220000Z
+UID:pandascore-match-1848585@esport-ics
+DTSTART:20261203T220000Z
+DTEND:20261204T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
+ layoffs
+SUMMARY:Upper Bracket Round 1 match 8: MEIA NOITE vs BST
 END:VEVENT
 END:VCALENDAR

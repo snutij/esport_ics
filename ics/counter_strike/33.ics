@@ -349,6 +349,15 @@ CLASS:PUBLIC
 DESCRIPTION:NODWIN Clutch Series - Season 14 2026 - Group Stage\nWatch: htt
  ps://kick.com/nodwin_cs2
 SUMMARY:Round 2: BRUTE vs 33
-URL;VALUE=URI:https://kick.com/nodwin_cs2
+URL:https://kick.com/nodwin_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T140000Z
+UID:pandascore-match-1848717@esport-ics
+DTSTART:20261203T140000Z
+DTEND:20261203T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
+SUMMARY:33 vs G2.A
 END:VEVENT
 END:VCALENDAR

@@ -432,7 +432,7 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs\nWatch: 
  https://www.twitch.tv/spikeseriesdach
 SUMMARY:Upper Bracket Quarterfinals Match 1: CGN vs Lootlake City
-URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
+URL:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261203T183000Z
@@ -444,5 +444,16 @@ DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group A\nWatch: h
  ttps://www.twitch.tv/valorant_emea
 SUMMARY:Semifinal 2: MIR vs CGN
 URL;VALUE=URI:https://www.twitch.tv/valorant_emea
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T160000Z
+UID:pandascore-match-1844458@esport-ics
+DTSTART:20261206T160000Z
+DTEND:20261206T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs\nWatch: 
+ https://www.twitch.tv/spikeseriesdach
+SUMMARY:Upper Bracket Semifinals Match 1: CGN vs SGE Vision
+URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 END:VCALENDAR

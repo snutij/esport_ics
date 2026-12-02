@@ -737,6 +737,17 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 3 2026 - Playoffs\nWatch: https://kick.com
  /epldota_en2
 SUMMARY:Grand Final: Na`Vi vs TBD
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T180000Z
+UID:pandascore-match-1847848@esport-ics
+DTSTART:20261202T180000Z
+DTEND:20261202T201500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 1: Na`Vi vs YeS
+URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR
