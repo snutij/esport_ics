@@ -611,14 +611,14 @@ SUMMARY:T1 vs FAL
 URL:https://www.twitch.tv/ow_esports_jp
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261203T074500Z
+DTSTAMP:20261203T091500Z
 UID:pandascore-match-1834947@esport-ics
-DTSTART:20261203T074500Z
-DTEND:20261203T100000Z
+DTSTART:20261203T091500Z
+DTEND:20261203T113000Z
 CLASS:PUBLIC
 DESCRIPTION:OCS - World Finals 2026 - Playoffs\nWatch: https://www.twitch.t
  v/ow_esports
-SUMMARY:Upper Bracket Quarterfinal 1: T1 vs TBD
+SUMMARY:Upper Bracket Quarterfinal 1: T1 vs TL
 URL;VALUE=URI:https://www.twitch.tv/ow_esports
 END:VEVENT
 END:VCALENDAR

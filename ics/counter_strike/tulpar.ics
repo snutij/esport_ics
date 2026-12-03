@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Group D
  \nWatch: https://kick.com/eplcs_en
 SUMMARY:Decider match: Y.TigeRES vs TLPR
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T090000Z
+UID:pandascore-match-1829599@esport-ics
+DTSTART:20261203T090000Z
+DTEND:20261203T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Play-In
+ \nWatch: https://kick.com/eplcs_en
+SUMMARY:Qualification match 1: BBP vs TLPR
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

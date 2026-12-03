@@ -1169,6 +1169,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2
 SUMMARY:Round 1: AUR vs PlayTime
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T143000Z
+UID:pandascore-match-1847883@esport-ics
+DTSTART:20261203T143000Z
+DTEND:20261203T164500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 2: AUR vs HULIGANI
 URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

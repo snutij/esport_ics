@@ -230,4 +230,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs
 SUMMARY:Upper Bracket Semifinal 1: EF vs PCFIC
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T173000Z
+UID:pandascore-match-1834586@esport-ics
+DTSTART:20261203T173000Z
+DTEND:20261203T194500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_tur
+SUMMARY:Lower Bracket Semifinal: PCFIC vs FF
+URL;VALUE=URI:https://www.twitch.tv/valorant_tur
+END:VEVENT
 END:VCALENDAR

@@ -364,6 +364,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/RedBull
 SUMMARY:Lower Bracket Round 1 Match 2: SRB vs WLD
+URL:https://www.twitch.tv/RedBull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T220000Z
+UID:pandascore-match-1830681@esport-ics
+DTSTART:20261203T220000Z
+DTEND:20261204T001500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
+ \nWatch: https://www.twitch.tv/RedBull
+SUMMARY:Lower Bracket Quarterfinal 2: C9 vs SRB
 URL;VALUE=URI:https://www.twitch.tv/RedBull
 END:VEVENT
 END:VCALENDAR

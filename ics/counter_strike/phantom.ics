@@ -1258,6 +1258,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs2
 SUMMARY:Round 1: maybe vs PHA
+URL:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T090000Z
+UID:pandascore-match-1832129@esport-ics
+DTSTART:20261204T090000Z
+DTEND:20261204T111500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 2: PHA vs DNT
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

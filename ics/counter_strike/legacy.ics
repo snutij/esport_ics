@@ -837,6 +837,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 1: LGC vs NAVI
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T063000Z
+UID:pandascore-match-1817146@esport-ics
+DTSTART:20261203T063000Z
+DTEND:20261203T084500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
+ .tv/PGL
+SUMMARY:Round 2: BB vs LGC
 URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

@@ -168,6 +168,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/RedBull
 SUMMARY:Upper Bracket Semifinal 1: YFP vs C9
+URL:https://www.twitch.tv/RedBull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T220000Z
+UID:pandascore-match-1830677@esport-ics
+DTSTART:20261204T220000Z
+DTEND:20261205T001500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
+ \nWatch: https://www.twitch.tv/RedBull
+SUMMARY:Upper Bracket Final: YFP vs NV
 URL;VALUE=URI:https://www.twitch.tv/RedBull
 END:VEVENT
 END:VCALENDAR

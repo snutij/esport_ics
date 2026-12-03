@@ -487,6 +487,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 58 2026 - Group A\nWatch: https://kick.com/un
  ited21_en
 SUMMARY:Decider match: 9INE.A vs TTBS
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T090000Z
+UID:pandascore-match-1850617@esport-ics
+DTSTART:20261203T090000Z
+DTEND:20261203T111500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Upper bracket quarterfinal 1: TTBS vs STA
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR

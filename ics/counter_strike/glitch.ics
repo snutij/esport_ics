@@ -96,6 +96,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Group C
  \nWatch: https://kick.com/eplcs_en
 SUMMARY:Winners match: GLT vs Ryvex
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T090000Z
+UID:pandascore-match-1829601@esport-ics
+DTSTART:20261204T090000Z
+DTEND:20261204T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Play-In
+ \nWatch: https://kick.com/eplcs_en
+SUMMARY:Qualification match 3: GLT vs MSC
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

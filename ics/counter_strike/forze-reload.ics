@@ -891,7 +891,7 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs2
 SUMMARY:Round 1: FORZE.R vs LT
-URL;VALUE=URI:https://kick.com/cct_cs2
+URL:https://kick.com/cct_cs2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T150000Z
@@ -902,6 +902,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #15 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs
 SUMMARY:Round 4: FORZE.R vs Noir Verse
-URL;VALUE=URI:https://kick.com/cct_cs
+URL:https://kick.com/cct_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T090000Z
+UID:pandascore-match-1832125@esport-ics
+DTSTART:20261203T090000Z
+DTEND:20261203T111500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 2: FORZE.R vs MOUZ.N
+URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

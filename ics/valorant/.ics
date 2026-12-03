@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_jpn
 SUMMARY:Upper Bracket Quarterfinal 1: AMHR vs RC
+URL:https://www.twitch.tv/valorant_jpn
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T070000Z
+UID:pandascore-match-1846382@esport-ics
+DTSTART:20261204T070000Z
+DTEND:20261204T091500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_jpn
+SUMMARY:Lower bracket round 1 match 1: AMHR vs DFM
 URL;VALUE=URI:https://www.twitch.tv/valorant_jpn
 END:VEVENT
 END:VCALENDAR

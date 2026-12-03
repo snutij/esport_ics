@@ -1252,6 +1252,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs2
 SUMMARY:Round 1: BTF vs MOUZ.N
+URL:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T090000Z
+UID:pandascore-match-1832125@esport-ics
+DTSTART:20261203T090000Z
+DTEND:20261203T111500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 2: FORZE.R vs MOUZ.N
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 BEGIN:VEVENT
@@ -1261,6 +1272,8 @@ DTSTART:20261203T140000Z
 DTEND:20261203T161500Z
 CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group B
+ \nWatch: https://kick.com/ESLCS
 SUMMARY:PRIV vs MOUZ.N
+URL;VALUE=URI:https://kick.com/ESLCS
 END:VEVENT
 END:VCALENDAR
