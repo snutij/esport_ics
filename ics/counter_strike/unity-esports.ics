@@ -1547,7 +1547,7 @@ CLASS:PUBLIC
 DESCRIPTION:Stake Ranked - Episode 6 2026 - Playoffs\nWatch: https://kick.c
  om/starladder
 SUMMARY:Upper Bracket Quarterfinal 1: NIP vs UNiTY
-URL;VALUE=URI:https://kick.com/starladder
+URL:https://kick.com/starladder
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261122T120000Z
@@ -1557,6 +1557,17 @@ DTEND:20261122T141500Z
 CLASS:PUBLIC
 DESCRIPTION:MČR - 2026 - Playoffs\nWatch: https://www.twitch.tv/playzoneup
 SUMMARY:Grand final: UNiTY vs Monkeys
-URL;VALUE=URI:https://www.twitch.tv/playzoneup
+URL:https://www.twitch.tv/playzoneup
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T150000Z
+UID:pandascore-match-1818314@esport-ics
+DTSTART:20261204T150000Z
+DTEND:20261204T171500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #15 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs
+SUMMARY:Round of 16 Match 3: UNiTY vs TS.A
+URL;VALUE=URI:https://kick.com/cct_cs
 END:VEVENT
 END:VCALENDAR

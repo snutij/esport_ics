@@ -982,7 +982,7 @@ CLASS:PUBLIC
 DESCRIPTION:ROG Journey - Winter 2026 - Group A\nWatch: https://kick.com/ro
  g_journey
 SUMMARY:FNC vs BRUTE
-URL;VALUE=URI:https://kick.com/rog_journey
+URL:https://kick.com/rog_journey
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261130T140000Z
@@ -993,6 +993,17 @@ CLASS:PUBLIC
 DESCRIPTION:ROG Journey - Winter 2026 - Group A\nWatch: https://kick.com/ro
  g_journey
 SUMMARY:Winners' Match: FNC vs TBD
+URL:https://kick.com/rog_journey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T090000Z
+UID:pandascore-match-1818693@esport-ics
+DTSTART:20261204T090000Z
+DTEND:20261204T111500Z
+CLASS:PUBLIC
+DESCRIPTION:ROG Journey - Winter 2026 - Playoffs\nWatch: https://kick.com/r
+ og_journey
+SUMMARY:Quarterfinal 1: FNC vs SNG
 URL;VALUE=URI:https://kick.com/rog_journey
 END:VEVENT
 END:VCALENDAR

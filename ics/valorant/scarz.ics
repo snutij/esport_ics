@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_jpn
 SUMMARY:Upper Bracket Quarterfinal 4: FL vs SZ
+URL:https://www.twitch.tv/valorant_jpn
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T100000Z
+UID:pandascore-match-1846380@esport-ics
+DTSTART:20261205T100000Z
+DTEND:20261205T121500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_jpn
+SUMMARY:Upper Bracket Semifinal 2: QTD vs SZ
 URL;VALUE=URI:https://www.twitch.tv/valorant_jpn
 END:VEVENT
 END:VCALENDAR

@@ -1286,6 +1286,17 @@ CLASS:PUBLIC
 DESCRIPTION:CyberClash - Season 2 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/epl_pro
 SUMMARY:3rd Place Match: PCIFIC vs NTR
-URL;VALUE=URI:https://www.twitch.tv/epl_pro
+URL:https://www.twitch.tv/epl_pro
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T150000Z
+UID:pandascore-match-1818318@esport-ics
+DTSTART:20261205T150000Z
+DTEND:20261205T171500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #15 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs
+SUMMARY:Round of 16 Match 7: NTR vs maybe
+URL;VALUE=URI:https://kick.com/cct_cs
 END:VEVENT
 END:VCALENDAR

@@ -756,6 +756,17 @@ CLASS:PUBLIC
 DESCRIPTION:ROG Journey - Winter 2026 - Group D\nWatch: https://kick.com/ro
  g_journey
 SUMMARY:GL vs SAW
+URL:https://kick.com/rog_journey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T150000Z
+UID:pandascore-match-1818695@esport-ics
+DTSTART:20261204T150000Z
+DTEND:20261204T171500Z
+CLASS:PUBLIC
+DESCRIPTION:ROG Journey - Winter 2026 - Playoffs\nWatch: https://kick.com/r
+ og_journey
+SUMMARY:Quarterfinal 3: ENVY vs SAW
 URL;VALUE=URI:https://kick.com/rog_journey
 END:VEVENT
 END:VCALENDAR

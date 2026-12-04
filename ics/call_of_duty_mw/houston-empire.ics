@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Houston Empire
+SLUG:houston-empire
+BEGIN:VEVENT
+DTSTAMP:20261204T190000Z
+UID:pandascore-match-1834873@esport-ics
+DTSTART:20261204T190000Z
+DTEND:20261204T224500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group A\nWatch: ht
+ tps://www.youtube.com/@CODLeague/live
+SUMMARY:MH vs HOU
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T220000Z
+UID:pandascore-match-1845240@esport-ics
+DTSTART:20270115T220000Z
+DTEND:20270116T014500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Major 1 Qualifiers 2027 - Group Stage\nWa
+ tch: https://www.twitch.tv/callofduty_esports
+SUMMARY:HOU vs M80
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T203000Z
+UID:pandascore-match-1845246@esport-ics
+DTSTART:20270117T203000Z
+DTEND:20270118T001500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Major 1 Qualifiers 2027 - Group Stage\nWa
+ tch: https://www.twitch.tv/callofduty_esports
+SUMMARY:HOU vs C9.NY
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270122T203000Z
+UID:pandascore-match-1845250@esport-ics
+DTSTART:20270122T203000Z
+DTEND:20270123T001500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Major 1 Qualifiers 2027 - Group Stage\nWa
+ tch: https://www.twitch.tv/callofduty_esports
+SUMMARY:TEX vs HOU
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270123T220000Z
+UID:pandascore-match-1845254@esport-ics
+DTSTART:20270123T220000Z
+DTEND:20270124T014500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Major 1 Qualifiers 2027 - Group Stage\nWa
+ tch: https://www.twitch.tv/callofduty_esports
+SUMMARY:MH vs HOU
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270130T190000Z
+UID:pandascore-match-1845262@esport-ics
+DTSTART:20270130T190000Z
+DTEND:20270130T224500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Major 1 Qualifiers 2027 - Group Stage\nWa
+ tch: https://www.twitch.tv/callofduty_esports
+SUMMARY:TOR vs HOU
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270201T220000Z
+UID:pandascore-match-1845268@esport-ics
+DTSTART:20270201T220000Z
+DTEND:20270202T014500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Major 1 Qualifiers 2027 - Group Stage\nWa
+ tch: https://www.twitch.tv/callofduty_esports
+SUMMARY:HOU vs CRR
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270206T233000Z
+UID:pandascore-match-1845276@esport-ics
+DTSTART:20270206T233000Z
+DTEND:20270207T031500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Major 1 Qualifiers 2027 - Group Stage\nWa
+ tch: https://www.twitch.tv/callofduty_esports
+SUMMARY:LAT vs HOU
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+END:VCALENDAR

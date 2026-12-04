@@ -1625,6 +1625,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
  \nWatch: https://kick.com/ESLCS
 SUMMARY:33 vs G2.A
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T140000Z
+UID:pandascore-match-1848720@esport-ics
+DTSTART:20261204T140000Z
+DTEND:20261204T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
+ \nWatch: https://kick.com/ESLCS
+SUMMARY:Decider Match: INF vs G2.A
 URL;VALUE=URI:https://kick.com/ESLCS
 END:VEVENT
 END:VCALENDAR

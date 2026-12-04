@@ -1193,7 +1193,7 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Upper bracket quarterfinal 2: IC.A vs EAC
-URL;VALUE=URI:https://kick.com/united21_en
+URL:https://kick.com/united21_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261203T140000Z
@@ -1204,6 +1204,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group B
  \nWatch: https://kick.com/ESLCS
 SUMMARY:IC.A vs LVKD
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T090000Z
+UID:pandascore-match-1852550@esport-ics
+DTSTART:20261205T090000Z
+DTEND:20261205T111500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Lower Bracket Round 1 Match 1: TTBS vs IC.A
+URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR

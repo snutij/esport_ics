@@ -708,6 +708,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 1: TS vs AST
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T090000Z
+UID:pandascore-match-1817157@esport-ics
+DTSTART:20261204T090000Z
+DTEND:20261204T111500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
+ .tv/PGL
+SUMMARY:Round 3: FUT vs TS
 URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

@@ -952,6 +952,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 2: AUR vs NIP
-URL;VALUE=URI:https://www.twitch.tv/PGL
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T063000Z
+UID:pandascore-match-1817161@esport-ics
+DTSTART:20261204T063000Z
+DTEND:20261204T084500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
+ .tv/pgl_cs2
+SUMMARY:Round 3: FAL vs NIP
+URL;VALUE=URI:https://www.twitch.tv/pgl_cs2
 END:VEVENT
 END:VCALENDAR

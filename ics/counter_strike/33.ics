@@ -360,6 +360,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
  \nWatch: https://kick.com/ESLCS
 SUMMARY:33 vs G2.A
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T120000Z
+UID:pandascore-match-1818313@esport-ics
+DTSTART:20261204T120000Z
+DTEND:20261204T141500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #15 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs
+SUMMARY:Round of 16 Match 2: 33 vs HT
+URL;VALUE=URI:https://kick.com/cct_cs
 END:VEVENT
 END:VCALENDAR

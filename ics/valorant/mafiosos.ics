@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_br
 SUMMARY:Lower Bracket Quarterfinal 2: NEXT vs Mafiosos
+URL:https://www.twitch.tv/valorant_br
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T230000Z
+UID:pandascore-match-1830772@esport-ics
+DTSTART:20261204T230000Z
+DTEND:20261205T011500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_br
+SUMMARY:Lower Bracket Semifinal: TS vs Mafiosos
 URL;VALUE=URI:https://www.twitch.tv/valorant_br
 END:VEVENT
 END:VCALENDAR

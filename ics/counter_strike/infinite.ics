@@ -1086,6 +1086,28 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
  \nWatch: https://kick.com/ESLCS
 SUMMARY:INF vs VLQ
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T140000Z
+UID:pandascore-match-1848720@esport-ics
+DTSTART:20261204T140000Z
+DTEND:20261204T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
+ \nWatch: https://kick.com/ESLCS
+SUMMARY:Decider Match: INF vs G2.A
 URL;VALUE=URI:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T180000Z
+UID:pandascore-match-1818319@esport-ics
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #15 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs
+SUMMARY:Round of 16 Match 8: INF vs Noir Verse
+URL;VALUE=URI:https://kick.com/cct_cs
 END:VEVENT
 END:VCALENDAR

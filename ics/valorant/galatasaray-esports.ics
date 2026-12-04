@@ -133,6 +133,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_tur
 SUMMARY:Upper Bracket Final: EF vs GS
+URL:https://www.twitch.tv/valorant_tur
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T150000Z
+UID:pandascore-match-1834633@esport-ics
+DTSTART:20261206T150000Z
+DTEND:20261206T184500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_tur
+SUMMARY:Grand Final: GS vs TBD
 URL;VALUE=URI:https://www.twitch.tv/valorant_tur
 END:VEVENT
 END:VCALENDAR
