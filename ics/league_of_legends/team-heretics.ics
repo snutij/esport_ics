@@ -265,6 +265,105 @@ CLASS:PUBLIC
 DESCRIPTION:LEC - Summer 2026 - Regular Season\nWatch: https://www.twitch.t
  v/lec
 SUMMARY:MKOI vs TH
+URL:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270116T181500Z
+UID:pandascore-match-1853481@esport-ics
+DTSTART:20270116T181500Z
+DTEND:20270116T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:G2 vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270118T160000Z
+UID:pandascore-match-1853484@esport-ics
+DTSTART:20270118T160000Z
+DTEND:20270118T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:TH vs SHFT
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270123T181500Z
+UID:pandascore-match-1853491@esport-ics
+DTSTART:20270123T181500Z
+DTEND:20270123T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:TH vs MKOI
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270125T181500Z
+UID:pandascore-match-1853496@esport-ics
+DTSTART:20270125T181500Z
+DTEND:20270125T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:KC vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270128T181500Z
+UID:pandascore-match-1853498@esport-ics
+DTSTART:20270128T181500Z
+DTEND:20270128T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:FNC vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270201T160000Z
+UID:pandascore-match-1853506@esport-ics
+DTSTART:20270201T160000Z
+DTEND:20270201T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:TH vs SK
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270205T160000Z
+UID:pandascore-match-1853510@esport-ics
+DTSTART:20270205T160000Z
+DTEND:20270205T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:VIT vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270206T181500Z
+UID:pandascore-match-1853513@esport-ics
+DTSTART:20270206T181500Z
+DTEND:20270206T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:TH vs GX
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270208T181500Z
+UID:pandascore-match-1853518@esport-ics
+DTSTART:20270208T181500Z
+DTEND:20270208T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:Navi vs TH
 URL;VALUE=URI:https://www.twitch.tv/lec
 END:VEVENT
 END:VCALENDAR

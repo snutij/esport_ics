@@ -556,4 +556,81 @@ DESCRIPTION:Red Bull League of Its Own - 2026 - Group Stage\nWatch: https:/
 SUMMARY:T1 vs G2
 URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270116T181500Z
+UID:pandascore-match-1853481@esport-ics
+DTSTART:20270116T181500Z
+DTEND:20270116T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:G2 vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270123T160000Z
+UID:pandascore-match-1853490@esport-ics
+DTSTART:20270123T160000Z
+DTEND:20270123T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:GX vs G2
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270125T160000Z
+UID:pandascore-match-1853495@esport-ics
+DTSTART:20270125T160000Z
+DTEND:20270125T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:G2 vs SHFT
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270128T160000Z
+UID:pandascore-match-1853497@esport-ics
+DTSTART:20270128T160000Z
+DTEND:20270128T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:VIT vs G2
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270131T173000Z
+UID:pandascore-match-1853505@esport-ics
+DTSTART:20270131T173000Z
+DTEND:20270131T194500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:G2 vs FNC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270205T181500Z
+UID:pandascore-match-1853511@esport-ics
+DTSTART:20270205T181500Z
+DTEND:20270205T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:G2 vs SK
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270207T173000Z
+UID:pandascore-match-1853516@esport-ics
+DTSTART:20270207T173000Z
+DTEND:20270207T194500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:MKOI vs G2
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
 END:VCALENDAR

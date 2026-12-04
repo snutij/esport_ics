@@ -132,6 +132,61 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Group B\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:HKR vs old blood
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T150000Z
+UID:pandascore-match-1835012@esport-ics
+DTSTART:20261207T150000Z
+DTEND:20261207T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:4iki vs old blood
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T120000Z
+UID:pandascore-match-1835015@esport-ics
+DTSTART:20261208T120000Z
+DTEND:20261208T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:old blood vs Troll Division
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T150000Z
+UID:pandascore-match-1835020@esport-ics
+DTSTART:20261209T150000Z
+DTEND:20261209T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:TS vs old blood
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T120000Z
+UID:pandascore-match-1835023@esport-ics
+DTSTART:20261210T120000Z
+DTEND:20261210T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:HKR vs old blood
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T180000Z
+UID:pandascore-match-1835025@esport-ics
+DTSTART:20261210T180000Z
+DTEND:20261210T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:Amaru Gaming vs old blood
 URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

@@ -635,4 +635,81 @@ DESCRIPTION:Red Bull League of Its Own - 2026 - Group Stage\nWatch: https:/
 SUMMARY:T1 vs KC
 URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T181500Z
+UID:pandascore-match-1853479@esport-ics
+DTSTART:20270115T181500Z
+DTEND:20270115T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:MKOI vs KC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T181500Z
+UID:pandascore-match-1853483@esport-ics
+DTSTART:20270117T181500Z
+DTEND:20270117T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:KC vs FNC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270122T181500Z
+UID:pandascore-match-1853489@esport-ics
+DTSTART:20270122T181500Z
+DTEND:20270122T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:SK vs KC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270125T181500Z
+UID:pandascore-match-1853496@esport-ics
+DTSTART:20270125T181500Z
+DTEND:20270125T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:KC vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270130T181500Z
+UID:pandascore-match-1853502@esport-ics
+DTSTART:20270130T181500Z
+DTEND:20270130T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:Navi vs KC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270201T181500Z
+UID:pandascore-match-1853507@esport-ics
+DTSTART:20270201T181500Z
+DTEND:20270201T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:KC vs GX
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270208T160000Z
+UID:pandascore-match-1853517@esport-ics
+DTSTART:20270208T160000Z
+DTEND:20270208T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:KC vs SHFT
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
 END:VCALENDAR

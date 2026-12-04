@@ -707,7 +707,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Group A\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:TS vs V
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261203T150000Z
@@ -718,6 +718,61 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Group A\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:4iki vs TS
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T120000Z
+UID:pandascore-match-1835011@esport-ics
+DTSTART:20261207T120000Z
+DTEND:20261207T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:TS vs HKR
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T180000Z
+UID:pandascore-match-1835013@esport-ics
+DTSTART:20261207T180000Z
+DTEND:20261207T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:Amaru Gaming vs TS
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T090000Z
+UID:pandascore-match-1835014@esport-ics
+DTSTART:20261208T090000Z
+DTEND:20261208T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:TS vs 4iki
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T090000Z
+UID:pandascore-match-1835018@esport-ics
+DTSTART:20261209T090000Z
+DTEND:20261209T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:TS vs Troll Division
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T150000Z
+UID:pandascore-match-1835020@esport-ics
+DTSTART:20261209T150000Z
+DTEND:20261209T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
+ www.twitch.tv/epc_en
+SUMMARY:TS vs old blood
 URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

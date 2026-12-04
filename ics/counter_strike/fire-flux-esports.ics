@@ -1409,13 +1409,24 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Upper bracket quarterfinal 3: FF vs PSN.A
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T113000Z
+UID:pandascore-match-1852548@esport-ics
+DTSTART:20261206T113000Z
+DTEND:20261206T134500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Upper Bracket Semifinal 2: FF vs PCIFIC
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T190000Z
+DTSTAMP:20261206T160000Z
 UID:pandascore-match-1846626@esport-ics
-DTSTART:20261206T190000Z
-DTEND:20261206T211500Z
+DTSTART:20261206T160000Z
+DTEND:20261206T181500Z
 CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
 SUMMARY:Lower bracket round 4 match 3: FF vs Spirit Academy Green

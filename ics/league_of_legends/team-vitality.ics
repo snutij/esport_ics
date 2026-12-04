@@ -380,6 +380,83 @@ CLASS:PUBLIC
 DESCRIPTION:Demacia Cup Global Invitational - 2026 - Playoffs\nWatch: https
  ://www.twitch.tv/riotgames
 SUMMARY:Quarterfinal 2: KT vs VIT
-URL;VALUE=URI:https://www.twitch.tv/riotgames
+URL:https://www.twitch.tv/riotgames
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T160000Z
+UID:pandascore-match-1853478@esport-ics
+DTSTART:20270115T160000Z
+DTEND:20270115T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:VIT vs GX
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270122T160000Z
+UID:pandascore-match-1853488@esport-ics
+DTSTART:20270122T160000Z
+DTEND:20270122T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:VIT vs FNC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270124T173000Z
+UID:pandascore-match-1853494@esport-ics
+DTSTART:20270124T173000Z
+DTEND:20270124T194500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:MKOI vs VIT
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270128T160000Z
+UID:pandascore-match-1853497@esport-ics
+DTSTART:20270128T160000Z
+DTEND:20270128T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:VIT vs G2
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270129T160000Z
+UID:pandascore-match-1853499@esport-ics
+DTSTART:20270129T160000Z
+DTEND:20270129T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:SHFT vs VIT
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270205T160000Z
+UID:pandascore-match-1853510@esport-ics
+DTSTART:20270205T160000Z
+DTEND:20270205T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:VIT vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270207T130000Z
+UID:pandascore-match-1853514@esport-ics
+DTSTART:20270207T130000Z
+DTEND:20270207T151500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:SK vs VIT
+URL;VALUE=URI:https://www.twitch.tv/lec
 END:VEVENT
 END:VCALENDAR

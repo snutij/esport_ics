@@ -382,6 +382,83 @@ CLASS:PUBLIC
 DESCRIPTION:Demacia Cup Global Invitational - 2026 - Group Stage\nWatch: ht
  tps://www.twitch.tv/lplenglish
 SUMMARY:Round 4: Navi vs JDG
-URL;VALUE=URI:https://www.twitch.tv/lplenglish
+URL:https://www.twitch.tv/lplenglish
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270116T160000Z
+UID:pandascore-match-1853480@esport-ics
+DTSTART:20270116T160000Z
+DTEND:20270116T181500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:SHFT vs Navi
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270121T181500Z
+UID:pandascore-match-1853487@esport-ics
+DTSTART:20270121T181500Z
+DTEND:20270121T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:Navi vs GX
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270124T130000Z
+UID:pandascore-match-1853492@esport-ics
+DTSTART:20270124T130000Z
+DTEND:20270124T151500Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:SK vs Navi
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270130T181500Z
+UID:pandascore-match-1853502@esport-ics
+DTSTART:20270130T181500Z
+DTEND:20270130T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:Navi vs KC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270131T151500Z
+UID:pandascore-match-1853504@esport-ics
+DTSTART:20270131T151500Z
+DTEND:20270131T173000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:MKOI vs Navi
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270204T181500Z
+UID:pandascore-match-1853509@esport-ics
+DTSTART:20270204T181500Z
+DTEND:20270204T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:FNC vs Navi
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270208T181500Z
+UID:pandascore-match-1853518@esport-ics
+DTSTART:20270208T181500Z
+DTEND:20270208T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:Navi vs TH
+URL;VALUE=URI:https://www.twitch.tv/lec
 END:VEVENT
 END:VCALENDAR

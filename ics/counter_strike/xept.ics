@@ -135,6 +135,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Elitserien - Fall 2026 - Playoffs\nWatch: https://www.t
  witch.tv/elitserien
 SUMMARY:Upper Bracket Quarterfinals Match 4: Xept vs SKR
+URL:https://www.twitch.tv/elitserien
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T150000Z
+UID:pandascore-match-1846670@esport-ics
+DTSTART:20261204T150000Z
+DTEND:20261204T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Elitserien - Fall 2026 - Playoffs\nWatch: https://www.t
+ witch.tv/elitserien
+SUMMARY:Lower Bracket Round 1 Match 2: LEO vs Xept
 URL;VALUE=URI:https://www.twitch.tv/elitserien
 END:VEVENT
 END:VCALENDAR
