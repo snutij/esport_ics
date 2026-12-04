@@ -322,6 +322,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
  nWatch: https://www.twitch.tv/arenaofvalor
 SUMMARY:Round 1: DCG vs ONE
+URL:https://www.twitch.tv/arenaofvalor
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T100000Z
+UID:pandascore-match-1836946@esport-ics
+DTSTART:20261205T100000Z
+DTEND:20261205T121500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
+ nWatch: https://www.twitch.tv/arenaofvalor
+SUMMARY:Round 2: ANK Gaming vs ONE
 URL;VALUE=URI:https://www.twitch.tv/arenaofvalor
 END:VEVENT
 END:VCALENDAR

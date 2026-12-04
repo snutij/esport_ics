@@ -399,6 +399,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
  nWatch: https://www.twitch.tv/arenaofvalor
 SUMMARY:Round 1: FW vs BOX
+URL:https://www.twitch.tv/arenaofvalor
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T100000Z
+UID:pandascore-match-1836950@esport-ics
+DTSTART:20261206T100000Z
+DTEND:20261206T121500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
+ nWatch: https://www.twitch.tv/arenaofvalor
+SUMMARY:Round 2: DCG vs BOX
 URL;VALUE=URI:https://www.twitch.tv/arenaofvalor
 END:VEVENT
 END:VCALENDAR

@@ -1285,6 +1285,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group B
  \nWatch: https://kick.com/ESLCS
 SUMMARY:Decider Match: PRIV vs MOUZ.N
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T090000Z
+UID:pandascore-match-1832135@esport-ics
+DTSTART:20261205T090000Z
+DTEND:20261205T111500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 3: BAKS vs MOUZ.N
+URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

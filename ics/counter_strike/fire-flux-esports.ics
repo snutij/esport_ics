@@ -1431,4 +1431,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
 SUMMARY:Lower bracket round 4 match 3: FF vs Spirit Academy Green
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T113000Z
+UID:pandascore-match-1854542@esport-ics
+DTSTART:20261207T113000Z
+DTEND:20261207T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:FF vs GLT
+URL;VALUE=URI:https://kick.com/eplcs_en
+END:VEVENT
 END:VCALENDAR

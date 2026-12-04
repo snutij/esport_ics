@@ -1636,6 +1636,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group C
  \nWatch: https://kick.com/ESLCS
 SUMMARY:Decider Match: INF vs G2.A
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T090000Z
+UID:pandascore-match-1854546@esport-ics
+DTSTART:20261208T090000Z
+DTEND:20261208T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group D\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:G2.A vs Spirit Academy Green
+URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Gentle Pink
 SLUG:gentle-pink
 BEGIN:VEVENT
-DTSTAMP:20261204T203000Z
+DTSTAMP:20261204T224000Z
 UID:pandascore-match-1834877@esport-ics
-DTSTART:20261204T203000Z
-DTEND:20261205T001500Z
+DTSTART:20261204T224000Z
+DTEND:20261205T022500Z
 CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group B\nWatch: ht
- tps://www.youtube.com/@CODLeague/live
+ tps://www.youtube.com/watch?v=p707JkI6Ois
 SUMMARY:TOR vs GMP
-URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
+URL;VALUE=URI:https://www.youtube.com/watch?v=p707JkI6Ois
 END:VEVENT
 END:VCALENDAR

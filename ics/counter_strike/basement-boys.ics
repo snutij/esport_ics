@@ -1092,6 +1092,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs2
 SUMMARY:Round 2: BAKS vs BMB
+URL:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T150000Z
+UID:pandascore-match-1832137@esport-ics
+DTSTART:20261205T150000Z
+DTEND:20261205T171500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 3: BMB vs SPE
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

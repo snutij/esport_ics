@@ -832,6 +832,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
  .tv/pgl_cs2
 SUMMARY:Round 1: MOUZ vs FUT
-URL;VALUE=URI:https://www.twitch.tv/pgl_cs2
+URL:https://www.twitch.tv/pgl_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T083000Z
+UID:pandascore-match-1817170@esport-ics
+DTSTART:20261205T083000Z
+DTEND:20261205T104500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
+ .tv/PGL
+SUMMARY:Round 4: ONE vs MOUZ
+URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

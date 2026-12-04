@@ -58,6 +58,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Play-In
  \nWatch: https://kick.com/eplcs_en
 SUMMARY:Qualification match 1: BBP vs TLPR
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T113000Z
+UID:pandascore-match-1854532@esport-ics
+DTSTART:20261205T113000Z
+DTEND:20261205T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group A\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:LT vs TLPR
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

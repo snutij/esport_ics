@@ -839,6 +839,17 @@ SUMMARY:Round 2: maybe vs Nice Try
 URL:https://kick.com/cct_cs2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261205T120000Z
+UID:pandascore-match-1832136@esport-ics
+DTSTART:20261205T120000Z
+DTEND:20261205T141500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 3: ex-ASTRAL vs maybe
+URL;VALUE=URI:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261205T150000Z
 UID:pandascore-match-1818318@esport-ics
 DTSTART:20261205T150000Z

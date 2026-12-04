@@ -1142,6 +1142,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 59 2026 - Group D\nWatch: https://kick.com/un
  ited21_en
 SUMMARY:Decider Match: STA vs NAVI.J
-URL;VALUE=URI:https://kick.com/united21_en
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T113000Z
+UID:pandascore-match-1854547@esport-ics
+DTSTART:20261208T113000Z
+DTEND:20261208T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group D\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:NAVI.J vs PRE
+URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

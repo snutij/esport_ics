@@ -52,6 +52,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Elitserien - Fall 2026 - Playoffs\nWatch: https://www.t
  witch.tv/elitserien
 SUMMARY:Upper Bracket Semifinals Match 2: Coinstep United vs SKR
+URL:https://www.twitch.tv/elitserien
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T090000Z
+UID:pandascore-match-1846671@esport-ics
+DTSTART:20261205T090000Z
+DTEND:20261205T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Elitserien - Fall 2026 - Playoffs\nWatch: https://www.t
+ witch.tv/elitserien
+SUMMARY:Lower Bracket Quarterfinals Match 1: LILMIX vs Coinstep United
 URL;VALUE=URI:https://www.twitch.tv/elitserien
 END:VEVENT
 END:VCALENDAR

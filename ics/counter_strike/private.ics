@@ -211,6 +211,16 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group B
  \nWatch: https://kick.com/ESLCS
 SUMMARY:Decider Match: PRIV vs MOUZ.N
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T140000Z
+UID:pandascore-match-1848734@esport-ics
+DTSTART:20261205T140000Z
+DTEND:20261205T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Playoff
+ s
+SUMMARY:Semifinal 1: MGC vs PRIV
 END:VEVENT
 END:VCALENDAR
