@@ -386,6 +386,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/RedBull
 SUMMARY:Lower Bracket Semifinal: SRB vs OAFS
+URL:https://www.twitch.tv/RedBull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T220000Z
+UID:pandascore-match-1830683@esport-ics
+DTSTART:20261205T220000Z
+DTEND:20261206T014500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
+ \nWatch: https://www.twitch.tv/RedBull
+SUMMARY:Lower Bracket Final: NV vs SRB
 URL;VALUE=URI:https://www.twitch.tv/RedBull
 END:VEVENT
 END:VCALENDAR

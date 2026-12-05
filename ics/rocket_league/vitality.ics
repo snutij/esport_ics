@@ -311,6 +311,15 @@ CLASS:PUBLIC
 DESCRIPTION:RLCS World Championship - 2026 - Playoffs\nWatch: https://www.t
  witch.tv/rocketleague
 SUMMARY:Lower Bracket Round 1: SR vs VIT
-URL;VALUE=URI:https://www.twitch.tv/rocketleague
+URL:https://www.twitch.tv/rocketleague
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T210000Z
+UID:pandascore-match-1855704@esport-ics
+DTSTART:20261209T210000Z
+DTEND:20261210T004500Z
+CLASS:PUBLIC
+DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs
+SUMMARY:Upper Bracket Round 2 Match 4: VIT vs TBD
 END:VEVENT
 END:VCALENDAR

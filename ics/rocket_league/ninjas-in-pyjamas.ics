@@ -223,6 +223,15 @@ CLASS:PUBLIC
 DESCRIPTION:RLCS World Championship - 2026 - Group B\nWatch: https://www.tw
  itch.tv/rlesports
 SUMMARY:TWIS vs NIP
-URL;VALUE=URI:https://www.twitch.tv/rlesports
+URL:https://www.twitch.tv/rlesports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T220000Z
+UID:pandascore-match-1855702@esport-ics
+DTSTART:20261209T220000Z
+DTEND:20261210T014500Z
+CLASS:PUBLIC
+DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs
+SUMMARY:Upper Bracket Round 2 Match 2: NIP vs TBD
 END:VEVENT
 END:VCALENDAR

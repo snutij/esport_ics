@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group A\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:SPE vs cddx
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T090000Z
+UID:pandascore-match-1854533@esport-ics
+DTSTART:20261209T090000Z
+DTEND:20261209T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group A\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:Elimination match: cddx vs LT
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

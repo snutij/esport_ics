@@ -234,6 +234,15 @@ CLASS:PUBLIC
 DESCRIPTION:RLCS World Championship - 2026 - Playoffs\nWatch: https://www.t
  witch.tv/rocketleague
 SUMMARY:Grand Final: SSG vs FLCN
-URL;VALUE=URI:https://www.twitch.tv/rocketleague
+URL:https://www.twitch.tv/rocketleague
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T190000Z
+UID:pandascore-match-1855701@esport-ics
+DTSTART:20261209T190000Z
+DTEND:20261209T224500Z
+CLASS:PUBLIC
+DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs
+SUMMARY:Upper Bracket Round 2 Match 1: FLCN vs TBD
 END:VEVENT
 END:VCALENDAR

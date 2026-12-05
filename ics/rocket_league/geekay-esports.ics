@@ -89,6 +89,15 @@ CLASS:PUBLIC
 DESCRIPTION:RLCS EU - Paris: Open 6 2026 - Group A\nWatch: https://www.twit
  ch.tv/rocketleague
 SUMMARY:Upper bracket quarterfinal 3: GEE vs NOVO Esports
-URL;VALUE=URI:https://www.twitch.tv/rocketleague
+URL:https://www.twitch.tv/rocketleague
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T180000Z
+UID:pandascore-match-1855694@esport-ics
+DTSTART:20261209T180000Z
+DTEND:20261209T214500Z
+CLASS:PUBLIC
+DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs
+SUMMARY:Upper Bracket Round 1 Match 2: SSG vs GEE
 END:VEVENT
 END:VCALENDAR

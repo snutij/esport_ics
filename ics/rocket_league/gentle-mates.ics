@@ -331,6 +331,15 @@ CLASS:PUBLIC
 DESCRIPTION:RLCS World Championship - 2026 - Playoffs\nWatch: https://www.t
  witch.tv/rocketleague
 SUMMARY:Lower Bracket Round 2 Match 1: SSG vs M8
-URL;VALUE=URI:https://www.twitch.tv/rocketleague
+URL:https://www.twitch.tv/rocketleague
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T200000Z
+UID:pandascore-match-1855707@esport-ics
+DTSTART:20261209T200000Z
+DTEND:20261209T234500Z
+CLASS:PUBLIC
+DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs
+SUMMARY:Upper Bracket Round 2 Match 7: M8 vs TBD
 END:VEVENT
 END:VCALENDAR
