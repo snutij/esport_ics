@@ -540,7 +540,18 @@ CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group B\nWatch: ht
  tps://www.youtube.com/watch?v=p707JkI6Ois
 SUMMARY:TOR vs GMP
-URL;VALUE=URI:https://www.youtube.com/watch?v=p707JkI6Ois
+URL:https://www.youtube.com/watch?v=p707JkI6Ois
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T203000Z
+UID:pandascore-match-1834879@esport-ics
+DTSTART:20261205T203000Z
+DTEND:20261206T001500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group B\nWatch: ht
+ tps://www.youtube.com/@CODLeague/live
+SUMMARY:Winners match: TOR vs C9.NY
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20270116T203000Z

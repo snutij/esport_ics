@@ -386,7 +386,18 @@ CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group C\nWatch: ht
  tps://www.youtube.com/watch?v=p707JkI6Ois
 SUMMARY:RIYF vs VAN
-URL;VALUE=URI:https://www.youtube.com/watch?v=p707JkI6Ois
+URL:https://www.youtube.com/watch?v=p707JkI6Ois
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T220000Z
+UID:pandascore-match-1834885@esport-ics
+DTSTART:20261205T220000Z
+DTEND:20261206T014500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group C\nWatch: ht
+ tps://www.youtube.com/@CODLeague/live
+SUMMARY:Elimination match: OMiT Brooklyn vs VAN
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20270117T190000Z

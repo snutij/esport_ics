@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: LATAM North - Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/valorant_la
 SUMMARY:Upper Bracket Final: Leones vs FEO
+URL:https://www.twitch.tv/valorant_la
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T220000Z
+UID:pandascore-match-1838212@esport-ics
+DTSTART:20261206T220000Z
+DTEND:20261207T014500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: LATAM North - Qualifier 2027 - Playoffs
+ \nWatch: https://www.twitch.tv/valorant_la
+SUMMARY:Grand Final: Leones vs TBD
 URL;VALUE=URI:https://www.twitch.tv/valorant_la
 END:VEVENT
 END:VCALENDAR

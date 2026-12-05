@@ -770,6 +770,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2
 SUMMARY:Round 3: Na`Vi vs TS
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T143000Z
+UID:pandascore-match-1847905@esport-ics
+DTSTART:20261205T143000Z
+DTEND:20261205T164500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 4: TY vs Na`Vi
 URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

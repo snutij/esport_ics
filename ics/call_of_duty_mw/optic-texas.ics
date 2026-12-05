@@ -586,7 +586,18 @@ CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group C\nWatch: ht
  tps://www.youtube.com/watch?v=NyAACbHPJ8E
 SUMMARY:TEX vs OMiT Brooklyn
-URL;VALUE=URI:https://www.youtube.com/watch?v=NyAACbHPJ8E
+URL:https://www.youtube.com/watch?v=NyAACbHPJ8E
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T220000Z
+UID:pandascore-match-1834884@esport-ics
+DTSTART:20261205T220000Z
+DTEND:20261206T014500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group C\nWatch: ht
+ tps://www.youtube.com/@CODLeague/live
+SUMMARY:Winners match: TEX vs RIYF
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20270116T233000Z

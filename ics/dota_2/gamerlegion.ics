@@ -1037,6 +1037,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2storm
 SUMMARY:Round 3: PlayTime vs GL
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2storm
+URL:https://www.twitch.tv/esl_dota2storm
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T180000Z
+UID:pandascore-match-1847911@esport-ics
+DTSTART:20261205T180000Z
+DTEND:20261205T201500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 4: GL vs Froglings
+URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

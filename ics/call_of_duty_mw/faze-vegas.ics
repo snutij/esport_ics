@@ -584,7 +584,18 @@ CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group D\nWatch: ht
  tps://www.youtube.com/watch?v=p707JkI6Ois
 SUMMARY:FAZE.V vs GMG
-URL;VALUE=URI:https://www.youtube.com/watch?v=p707JkI6Ois
+URL:https://www.youtube.com/watch?v=p707JkI6Ois
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T233000Z
+UID:pandascore-match-1834890@esport-ics
+DTSTART:20261205T233000Z
+DTEND:20261206T031500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group D\nWatch: ht
+ tps://www.youtube.com/@CODLeague/live
+SUMMARY:Winners match: FAZE.V vs LAT
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20270115T190000Z
