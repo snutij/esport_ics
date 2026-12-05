@@ -867,6 +867,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 4: AUR vs FAL
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T083000Z
+UID:pandascore-match-1817172@esport-ics
+DTSTART:20261206T083000Z
+DTEND:20261206T104500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Stage 3\nWatch: https://www.twitch
+ .tv/PGL
+SUMMARY:Round 5: NAVI vs AUR
 URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

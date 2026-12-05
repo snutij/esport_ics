@@ -113,6 +113,17 @@ CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group A\nWatch: ht
  tps://www.youtube.com/@CODLeague/live
 SUMMARY:Elimination match: Huntsmen vs MH
+URL:https://www.youtube.com/@CODLeague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T190000Z
+UID:pandascore-match-1834876@esport-ics
+DTSTART:20261206T190000Z
+DTEND:20261206T224500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group A\nWatch: ht
+ tps://www.youtube.com/@CODLeague/live
+SUMMARY:Decider match: PAR vs Huntsmen
 URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 END:VCALENDAR
