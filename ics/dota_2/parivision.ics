@@ -1103,6 +1103,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2
 SUMMARY:Round 4: PARI vs 1W
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T143000Z
+UID:pandascore-match-1847916@esport-ics
+DTSTART:20261206T143000Z
+DTEND:20261206T164500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 5: PARI vs AUR
 URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

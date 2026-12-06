@@ -206,6 +206,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_br
 SUMMARY:Lower Bracket Final: ELE vs Mafiosos
+URL:https://www.twitch.tv/valorant_br
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T200000Z
+UID:pandascore-match-1830774@esport-ics
+DTSTART:20261206T200000Z
+DTEND:20261206T234500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_br
+SUMMARY:Grand Final: 2GAME vs ELE
 URL;VALUE=URI:https://www.twitch.tv/valorant_br
 END:VEVENT
 END:VCALENDAR

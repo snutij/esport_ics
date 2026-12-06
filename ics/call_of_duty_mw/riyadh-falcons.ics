@@ -487,7 +487,18 @@ CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group C\nWatch: ht
  tps://www.youtube.com/watch?v=ysLaUVk2oxc
 SUMMARY:Winners match: TEX vs RIYF
-URL;VALUE=URI:https://www.youtube.com/watch?v=ysLaUVk2oxc
+URL:https://www.youtube.com/watch?v=ysLaUVk2oxc
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T220000Z
+UID:pandascore-match-1834886@esport-ics
+DTSTART:20261206T220000Z
+DTEND:20261207T014500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group C\nWatch: ht
+ tps://www.youtube.com/@CODLeague/live
+SUMMARY:Decider match: RIYF vs VAN
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20270116T203000Z

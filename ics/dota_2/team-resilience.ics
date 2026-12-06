@@ -382,6 +382,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2earth
 SUMMARY:Round 4: TR vs LYNX
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2earth
+URL:https://www.twitch.tv/esl_dota2earth
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T180000Z
+UID:pandascore-match-1847923@esport-ics
+DTSTART:20261206T180000Z
+DTEND:20261206T201500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 5: TR vs Froglings
+URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR
