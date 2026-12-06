@@ -1031,6 +1031,15 @@ CLASS:PUBLIC
 DESCRIPTION:ROG Journey - Winter 2026 - Group A\nWatch: https://kick.com/ro
  g_journey
 SUMMARY:APG vs ALL
-URL;VALUE=URI:https://kick.com/rog_journey
+URL:https://kick.com/rog_journey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T140000Z
+UID:pandascore-match-1858428@esport-ics
+DTSTART:20261207T140000Z
+DTEND:20261207T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #14 season 52 2026 - Group C
+SUMMARY:LC vs ALL
 END:VEVENT
 END:VCALENDAR

@@ -1420,7 +1420,7 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Upper Bracket Semifinal 2: FF vs PCIFIC
-URL;VALUE=URI:https://kick.com/united21_en
+URL:https://kick.com/united21_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261206T163000Z
@@ -1432,6 +1432,17 @@ DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
 SUMMARY:Lower bracket round 4 match 3: FF vs Spirit Academy Green
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261207T090000Z
+UID:pandascore-match-1852552@esport-ics
+DTSTART:20261207T090000Z
+DTEND:20261207T111500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Lower Bracket Quarterfinal 1: FF vs TTBS
+URL;VALUE=URI:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261207T113000Z
 UID:pandascore-match-1854542@esport-ics
 DTSTART:20261207T113000Z
@@ -1441,5 +1452,14 @@ DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:FF vs GLT
 URL;VALUE=URI:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T190000Z
+UID:pandascore-match-1846629@esport-ics
+DTSTART:20261211T190000Z
+DTEND:20261211T211500Z
+CLASS:PUBLIC
+DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
+SUMMARY:Lower bracket quarterfinal 2: FF vs TBD
 END:VEVENT
 END:VCALENDAR

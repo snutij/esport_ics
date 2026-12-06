@@ -717,7 +717,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 9 2026 - Group B\nWatch: https://ww
  w.twitch.tv/lzrcats
 SUMMARY:LC vs NAVI.J
-URL;VALUE=URI:https://www.twitch.tv/lzrcats
+URL:https://www.twitch.tv/lzrcats
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261007T200000Z
@@ -728,6 +728,15 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 9 2026 - Group B\nWatch: https://ww
  w.twitch.tv/sinon__cs
 SUMMARY:FCF vs LC
-URL;VALUE=URI:https://www.twitch.tv/sinon__cs
+URL:https://www.twitch.tv/sinon__cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T140000Z
+UID:pandascore-match-1858428@esport-ics
+DTSTART:20261207T140000Z
+DTEND:20261207T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Cup #14 season 52 2026 - Group C
+SUMMARY:LC vs ALL
 END:VEVENT
 END:VCALENDAR
