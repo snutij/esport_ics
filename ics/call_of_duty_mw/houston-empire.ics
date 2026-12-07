@@ -28,6 +28,17 @@ SUMMARY:Winners match: PAR vs HOU
 URL:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261211T220000Z
+UID:pandascore-match-1834899@esport-ics
+DTSTART:20261211T220000Z
+DTEND:20261212T014500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Playoffs\nWatch: h
+ ttps://www.youtube.com/@CODLeague/live
+SUMMARY:Upper bracket quarterfinal 1: HOU vs M80
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20270115T220000Z
 UID:pandascore-match-1845240@esport-ics
 DTSTART:20270115T220000Z

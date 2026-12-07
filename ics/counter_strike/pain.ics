@@ -762,6 +762,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
  layoffs\nWatch: https://www.twitch.tv/vanfantv
 SUMMARY:Upper Bracket Semifinal 2: paiN vs TdP
-URL;VALUE=URI:https://www.twitch.tv/vanfantv
+URL:https://www.twitch.tv/vanfantv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T220000Z
+UID:pandascore-match-1848592@esport-ics
+DTSTART:20261208T220000Z
+DTEND:20261209T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
+ layoffs\nWatch: https://kick.com/ESLCS
+SUMMARY:Upper Bracket Final: SHIN vs paiN
+URL;VALUE=URI:https://kick.com/ESLCS
 END:VEVENT
 END:VCALENDAR

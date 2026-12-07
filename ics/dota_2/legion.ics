@@ -333,6 +333,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2
 SUMMARY:Round 5: TS vs LEGION
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T180000Z
+UID:pandascore-match-1847933@esport-ics
+DTSTART:20261207T180000Z
+DTEND:20261207T201500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
+ twitch.tv/esl_dota2
+SUMMARY:Round 6: HULIGANI vs LEGION
 URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

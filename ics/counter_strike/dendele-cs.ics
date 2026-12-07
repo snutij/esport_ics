@@ -353,6 +353,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
  layoffs\nWatch: https://kick.com/analyticvictor
 SUMMARY:Upper Bracket Semifinal 1: DEN vs SHIN
-URL;VALUE=URI:https://kick.com/analyticvictor
+URL:https://kick.com/analyticvictor
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T220000Z
+UID:pandascore-match-1848603@esport-ics
+DTSTART:20261207T220000Z
+DTEND:20261208T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
+ layoffs\nWatch: https://kick.com/ESLCS
+SUMMARY:Lower Bracket Quarterfinal 1: DEN vs ALKA
+URL;VALUE=URI:https://kick.com/ESLCS
 END:VEVENT
 END:VCALENDAR

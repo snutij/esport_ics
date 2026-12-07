@@ -408,7 +408,18 @@ CLASS:PUBLIC
 DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Group C\nWatch: ht
  tps://www.youtube.com/watch?v=SrA3UQodK9I
 SUMMARY:Decider match: RIYF vs VAN
-URL;VALUE=URI:https://www.youtube.com/watch?v=SrA3UQodK9I
+URL:https://www.youtube.com/watch?v=SrA3UQodK9I
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T203000Z
+UID:pandascore-match-1834898@esport-ics
+DTSTART:20261211T203000Z
+DTEND:20261212T001500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Playoffs\nWatch: h
+ ttps://www.youtube.com/@CODLeague/live
+SUMMARY:Upper bracket quarterfinal 2: FAZE.V vs VAN
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20270117T190000Z

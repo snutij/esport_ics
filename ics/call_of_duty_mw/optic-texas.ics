@@ -600,6 +600,17 @@ SUMMARY:Winners match: TEX vs RIYF
 URL:https://www.youtube.com/watch?v=ysLaUVk2oxc
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261211T233000Z
+UID:pandascore-match-1834900@esport-ics
+DTSTART:20261211T233000Z
+DTEND:20261212T031500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Playoffs\nWatch: h
+ ttps://www.youtube.com/@CODLeague/live
+SUMMARY:Upper bracket quarterfinal 4: TEX vs LAT
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20270116T233000Z
 UID:pandascore-match-1845244@esport-ics
 DTSTART:20270116T233000Z

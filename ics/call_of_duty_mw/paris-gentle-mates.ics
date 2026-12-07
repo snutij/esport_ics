@@ -622,6 +622,17 @@ SUMMARY:Decider match: PAR vs Huntsmen
 URL:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261211T190000Z
+UID:pandascore-match-1834897@esport-ics
+DTSTART:20261211T190000Z
+DTEND:20261211T224500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Kickoff Classic 2027 - Playoffs\nWatch: h
+ ttps://www.youtube.com/@CODLeague/live
+SUMMARY:Upper bracket quarterfinal 3: TOR vs PAR
+URL;VALUE=URI:https://www.youtube.com/@CODLeague/live
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20270115T190000Z
 UID:pandascore-match-1845238@esport-ics
 DTSTART:20270115T190000Z

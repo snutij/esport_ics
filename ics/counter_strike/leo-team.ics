@@ -1504,6 +1504,17 @@ SUMMARY:Round 3: JS vs Leo
 URL:https://kick.com/cct_cs2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261208T120000Z
+UID:pandascore-match-1832146@esport-ics
+DTSTART:20261208T120000Z
+DTEND:20261208T141500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 4: Nice Try vs Leo
+URL;VALUE=URI:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T090000Z
 UID:pandascore-match-1854538@esport-ics
 DTSTART:20261210T090000Z
