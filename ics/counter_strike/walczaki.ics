@@ -1095,6 +1095,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:WAL vs Noir Verse
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T090000Z
+UID:pandascore-match-1854543@esport-ics
+DTSTART:20261211T090000Z
+DTEND:20261211T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:Elimination match: WAL vs FF
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

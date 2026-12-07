@@ -14,6 +14,61 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Group A\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:TS vs V
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T150000Z
+UID:pandascore-match-1859694@esport-ics
+DTSTART:20261208T150000Z
+DTEND:20261208T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Z10 vs V
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T090000Z
+UID:pandascore-match-1859698@esport-ics
+DTSTART:20261210T090000Z
+DTEND:20261210T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:IAC vs V
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T180000Z
+UID:pandascore-match-1859705@esport-ics
+DTSTART:20261213T180000Z
+DTEND:20261213T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:KALMY vs V
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T150000Z
+UID:pandascore-match-1859707@esport-ics
+DTSTART:20261214T150000Z
+DTEND:20261214T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:V vs ICxI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T120000Z
+UID:pandascore-match-1859709@esport-ics
+DTSTART:20261215T120000Z
+DTEND:20261215T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Red John vs V
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

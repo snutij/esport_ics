@@ -930,7 +930,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group A\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:TS.A vs ICxI
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T130000Z
@@ -941,7 +941,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group A\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:4iki vs TS.A
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261114T100000Z
@@ -952,7 +952,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group A\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:TS.A vs Z10
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261117T160000Z
@@ -963,7 +963,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group A\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:TS.A vs ALL
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261118T100000Z
@@ -974,6 +974,61 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group A\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:angry birds vs TS.A
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T090000Z
+UID:pandascore-match-1859677@esport-ics
+DTSTART:20261208T090000Z
+DTEND:20261208T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS.A vs PckCp
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T120000Z
+UID:pandascore-match-1859679@esport-ics
+DTSTART:20261209T120000Z
+DTEND:20261209T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Legends Gaming vs TS.A
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+UID:pandascore-match-1859683@esport-ics
+DTSTART:20261210T150000Z
+DTEND:20261210T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS.A vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T150000Z
+UID:pandascore-match-1859685@esport-ics
+DTSTART:20261211T150000Z
+DTEND:20261211T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS vs TS.A
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T180000Z
+UID:pandascore-match-1859691@esport-ics
+DTSTART:20261214T180000Z
+DTEND:20261214T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS.A vs MODUS
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

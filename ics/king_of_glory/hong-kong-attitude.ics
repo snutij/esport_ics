@@ -322,6 +322,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
  nWatch: https://www.twitch.tv/arenaofvalor
 SUMMARY:Round 2: HKA vs eA
+URL:https://www.twitch.tv/arenaofvalor
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T140000Z
+UID:pandascore-match-1836955@esport-ics
+DTSTART:20261209T140000Z
+DTEND:20261209T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
+ nWatch: https://www.twitch.tv/arenaofvalor
+SUMMARY:Round 3: BMG vs HKA
 URL;VALUE=URI:https://www.twitch.tv/arenaofvalor
 END:VEVENT
 END:VCALENDAR

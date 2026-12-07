@@ -867,7 +867,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:IAC vs LYNX
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T100000Z
@@ -878,7 +878,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:IAC vs Red John
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261114T100000Z
@@ -889,7 +889,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:IAC vs TTS
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261114T130000Z
@@ -900,7 +900,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:IAC vs P-
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T100000Z
@@ -911,7 +911,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:TS vs IAC
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T143000Z
@@ -922,7 +922,7 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Division 2 season 5 2026 - Playoffs\nWatch: https
  ://www.twitch.tv/esl_dota2
 SUMMARY:Lower Bracket Round 1 match 4: TBD vs IAC
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2
+URL:https://www.twitch.tv/esl_dota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T130000Z
@@ -933,7 +933,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:IAC vs PR
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261117T190000Z
@@ -944,7 +944,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:IAC vs P-
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261119T100000Z
@@ -955,7 +955,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:TS vs IAC
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T160000Z
@@ -966,6 +966,61 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:PckCp vs IAC
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T090000Z
+UID:pandascore-match-1859696@esport-ics
+DTSTART:20261209T090000Z
+DTEND:20261209T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:KALMY vs IAC
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T090000Z
+UID:pandascore-match-1859698@esport-ics
+DTSTART:20261210T090000Z
+DTEND:20261210T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:IAC vs V
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T120000Z
+UID:pandascore-match-1859702@esport-ics
+DTSTART:20261212T120000Z
+DTEND:20261212T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:IAC vs ICxI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T090000Z
+UID:pandascore-match-1859706@esport-ics
+DTSTART:20261214T090000Z
+DTEND:20261214T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:IAC vs Red John
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T090000Z
+UID:pandascore-match-1859708@esport-ics
+DTSTART:20261215T090000Z
+DTEND:20261215T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Z10 vs IAC
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

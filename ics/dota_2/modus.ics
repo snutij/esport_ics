@@ -382,6 +382,61 @@ CLASS:PUBLIC
 DESCRIPTION:The International - Europe Closed Qualifier 2026 - Playoffs\nWa
  tch: https://www.twitch.tv/pgl_dota2
 SUMMARY:Lower bracket round 2 match 2: YeS vs MODUS
-URL;VALUE=URI:https://www.twitch.tv/pgl_dota2
+URL:https://www.twitch.tv/pgl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T180000Z
+UID:pandascore-match-1859681@esport-ics
+DTSTART:20261209T180000Z
+DTEND:20261209T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:MODUS vs TS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T120000Z
+UID:pandascore-match-1859682@esport-ics
+DTSTART:20261210T120000Z
+DTEND:20261210T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:MODUS vs Legends Gaming
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T090000Z
+UID:pandascore-match-1859684@esport-ics
+DTSTART:20261211T090000Z
+DTEND:20261211T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:LYNX vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T150000Z
+UID:pandascore-match-1859689@esport-ics
+DTSTART:20261213T150000Z
+DTEND:20261213T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:MODUS vs PckCp
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T180000Z
+UID:pandascore-match-1859691@esport-ics
+DTSTART:20261214T180000Z
+DTEND:20261214T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS.A vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

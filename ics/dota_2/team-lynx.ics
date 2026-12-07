@@ -1307,6 +1307,61 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2
 SUMMARY:Round 6: RISE vs LYNX
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T120000Z
+UID:pandascore-match-1859678@esport-ics
+DTSTART:20261208T120000Z
+DTEND:20261208T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:LYNX vs TS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T150000Z
+UID:pandascore-match-1859680@esport-ics
+DTSTART:20261209T150000Z
+DTEND:20261209T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:PckCp vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+UID:pandascore-match-1859683@esport-ics
+DTSTART:20261210T150000Z
+DTEND:20261210T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS.A vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T090000Z
+UID:pandascore-match-1859684@esport-ics
+DTSTART:20261211T090000Z
+DTEND:20261211T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:LYNX vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T090000Z
+UID:pandascore-match-1859686@esport-ics
+DTSTART:20261212T090000Z
+DTEND:20261212T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Legends Gaming vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

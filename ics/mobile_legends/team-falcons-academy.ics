@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Team Falcons Academy
+SLUG:team-falcons-academy
+BEGIN:VEVENT
+DTSTAMP:20261210T091000Z
+UID:pandascore-match-1859764@esport-ics
+DTSTART:20261210T091000Z
+DTEND:20261210T112500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group D\nWatch: https://www
+ .youtube.com/@MLBBeSports/live
+SUMMARY:FLC.A vs BTR.A
+URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T114000Z
+UID:pandascore-match-1859765@esport-ics
+DTSTART:20261210T114000Z
+DTEND:20261210T135500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group D\nWatch: https://www
+ .youtube.com/@MLBBeSports/live
+SUMMARY:FLC.A vs SRG.A
+URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+END:VCALENDAR

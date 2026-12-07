@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:3V Esports
+SLUG:3v-esports
+BEGIN:VEVENT
+DTSTAMP:20261209T101000Z
+UID:pandascore-match-1859755@esport-ics
+DTSTART:20261209T101000Z
+DTEND:20261209T105500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group B\nWatch: https://www
+ .youtube.com/@MLBBeSports/live
+SUMMARY:TEN vs 3V Esports
+URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T131000Z
+UID:pandascore-match-1859756@esport-ics
+DTSTART:20261209T131000Z
+DTEND:20261209T135500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group B\nWatch: https://www
+ .youtube.com/@MLBBeSports/live
+SUMMARY:EVIL vs 3V Esports
+URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+END:VCALENDAR

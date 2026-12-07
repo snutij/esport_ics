@@ -729,7 +729,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:TS vs HKR
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261207T180000Z
@@ -754,6 +754,17 @@ SUMMARY:TS vs 4iki
 URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261208T120000Z
+UID:pandascore-match-1859678@esport-ics
+DTSTART:20261208T120000Z
+DTEND:20261208T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:LYNX vs TS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261209T090000Z
 UID:pandascore-match-1835018@esport-ics
 DTSTART:20261209T090000Z
@@ -774,5 +785,49 @@ DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:TS vs old blood
 URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T180000Z
+UID:pandascore-match-1859681@esport-ics
+DTSTART:20261209T180000Z
+DTEND:20261209T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:MODUS vs TS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T150000Z
+UID:pandascore-match-1859685@esport-ics
+DTSTART:20261211T150000Z
+DTEND:20261211T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS vs TS.A
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T180000Z
+UID:pandascore-match-1859687@esport-ics
+DTSTART:20261212T180000Z
+DTEND:20261212T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS vs PckCp
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T120000Z
+UID:pandascore-match-1859688@esport-ics
+DTSTART:20261213T120000Z
+DTEND:20261213T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS vs Legends Gaming
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

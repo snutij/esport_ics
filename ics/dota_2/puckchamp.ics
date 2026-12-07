@@ -572,7 +572,7 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Division 2 season 5 2026 - Playoffs\nWatch: https
  ://www.twitch.tv/esl_dota2
 SUMMARY:Upper Bracket Quarterfinal 2: Froglings vs PckCp
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2
+URL:https://www.twitch.tv/esl_dota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T190000Z
@@ -583,7 +583,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group A\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:PckCp vs Z10
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T160000Z
@@ -594,7 +594,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:TS vs PckCp
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261118T160000Z
@@ -605,7 +605,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:PckCp vs PR
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261119T190000Z
@@ -616,7 +616,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:PckCp vs P-
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T160000Z
@@ -627,6 +627,61 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:PckCp vs IAC
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T090000Z
+UID:pandascore-match-1859677@esport-ics
+DTSTART:20261208T090000Z
+DTEND:20261208T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS.A vs PckCp
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T150000Z
+UID:pandascore-match-1859680@esport-ics
+DTSTART:20261209T150000Z
+DTEND:20261209T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:PckCp vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T180000Z
+UID:pandascore-match-1859687@esport-ics
+DTSTART:20261212T180000Z
+DTEND:20261212T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:TS vs PckCp
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T150000Z
+UID:pandascore-match-1859689@esport-ics
+DTSTART:20261213T150000Z
+DTEND:20261213T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:MODUS vs PckCp
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T120000Z
+UID:pandascore-match-1859690@esport-ics
+DTSTART:20261214T120000Z
+DTEND:20261214T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:PckCp vs Legends Gaming
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

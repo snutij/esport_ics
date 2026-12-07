@@ -306,4 +306,14 @@ DESCRIPTION:ESL Challenger League - North America Cup #4 season 52 2026 - P
  layoffs
 SUMMARY:Upper Bracket Semifinal 1: VOCA vs OT
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261208T020000Z
+UID:pandascore-match-1848685@esport-ics
+DTSTART:20261208T020000Z
+DTEND:20261208T041500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - North America Cup #4 season 52 2026 - P
+ layoffs
+SUMMARY:Lower Bracket Quarterfinal 1: OT vs REGAIN
+END:VEVENT
 END:VCALENDAR

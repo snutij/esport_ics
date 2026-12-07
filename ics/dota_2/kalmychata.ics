@@ -157,7 +157,7 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Eastern Europe Closed Qualifier season 30 2026 - 
  Playoffs\nWatch: https://www.youtube.com/watch?v=WJ3qrp6DidA
 SUMMARY:Grand Final: YeS vs KALMY
-URL;VALUE=URI:https://www.youtube.com/watch?v=WJ3qrp6DidA
+URL:https://www.youtube.com/watch?v=WJ3qrp6DidA
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261016T160000Z
@@ -191,5 +191,60 @@ DESCRIPTION:EPL Masters - Play-In season 3 2026 - Group B\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:KALMY vs TS.A
 URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T090000Z
+UID:pandascore-match-1859696@esport-ics
+DTSTART:20261209T090000Z
+DTEND:20261209T111500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:KALMY vs IAC
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T180000Z
+UID:pandascore-match-1859699@esport-ics
+DTSTART:20261210T180000Z
+DTEND:20261210T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Red John vs KALMY
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T120000Z
+UID:pandascore-match-1859700@esport-ics
+DTSTART:20261211T120000Z
+DTEND:20261211T141500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:ICxI vs KALMY
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T150000Z
+UID:pandascore-match-1859703@esport-ics
+DTSTART:20261212T150000Z
+DTEND:20261212T171500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Z10 vs KALMY
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T180000Z
+UID:pandascore-match-1859705@esport-ics
+DTSTART:20261213T180000Z
+DTEND:20261213T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:KALMY vs V
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

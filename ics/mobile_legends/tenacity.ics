@@ -210,6 +210,28 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Super League Thailand - Season 2 2026 - Playoffs\nWatch: h
  ttps://www.youtube.com/@MLBBTH/streams
 SUMMARY:Lower Bracket Finals: LEO vs TEN
-URL;VALUE=URI:https://www.youtube.com/@MLBBTH/streams
+URL:https://www.youtube.com/@MLBBTH/streams
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T071000Z
+UID:pandascore-match-1859754@esport-ics
+DTSTART:20261209T071000Z
+DTEND:20261209T075500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group B\nWatch: https://www
+ .youtube.com/@MLBBeSports/live
+SUMMARY:TEN vs EVIL
+URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T101000Z
+UID:pandascore-match-1859755@esport-ics
+DTSTART:20261209T101000Z
+DTEND:20261209T105500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group B\nWatch: https://www
+ .youtube.com/@MLBBeSports/live
+SUMMARY:TEN vs 3V Esports
+URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
 END:VEVENT
 END:VCALENDAR
