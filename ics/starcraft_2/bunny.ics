@@ -197,6 +197,17 @@ CLASS:PUBLIC
 DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier 2026 - Group C\nWatch: ht
  tps://www.sooplive.com/station/zodiactv
 SUMMARY:MaxPax vs Bunny
+URL:https://www.sooplive.com/station/zodiactv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T114500Z
+UID:pandascore-match-1861121@esport-ics
+DTSTART:20261209T114500Z
+DTEND:20261209T140000Z
+CLASS:PUBLIC
+DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Group B\nWatch:
+  https://www.sooplive.com/station/zodiactv
+SUMMARY:Bunny vs Maru
 URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
 END:VEVENT
 END:VCALENDAR

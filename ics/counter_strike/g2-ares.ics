@@ -1647,6 +1647,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group D\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:G2.A vs Spirit Academy Green
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T113000Z
+UID:pandascore-match-1854549@esport-ics
+DTSTART:20261212T113000Z
+DTEND:20261212T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group D\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:Winners match: G2.A vs TBD
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

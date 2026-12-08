@@ -320,6 +320,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Stage 2 2026 - Playoffs\nWatch: https://www.twit
  ch.tv/valorant_americas
 SUMMARY:Lower bracket quarterfinal 1: LEV vs G2
-URL;VALUE=URI:https://www.twitch.tv/valorant_americas
+URL:https://www.twitch.tv/valorant_americas
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T090000Z
+UID:pandascore-match-1858253@esport-ics
+DTSTART:20261210T090000Z
+DTEND:20261210T124500Z
+CLASS:PUBLIC
+DESCRIPTION:VALORANT Radiant International Invitational - 2026 - Playoffs\n
+ Watch: https://www.twitch.tv/valorantesports_cn
+SUMMARY:Semifinal 1: LEV vs TE
+URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

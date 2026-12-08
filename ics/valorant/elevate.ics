@@ -217,6 +217,28 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_br
 SUMMARY:Grand Final: 2GAME vs ELE
-URL;VALUE=URI:https://www.twitch.tv/valorant_br
+URL:https://www.twitch.tv/valorant_br
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T180000Z
+UID:pandascore-match-1861230@esport-ics
+DTSTART:20261217T180000Z
+DTEND:20261217T201500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stag
+ e\nWatch: https://www.twitch.tv/valorant_americas
+SUMMARY:YFP vs ELE
+URL;VALUE=URI:https://www.twitch.tv/valorant_americas
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T000000Z
+UID:pandascore-match-1861232@esport-ics
+DTSTART:20261218T000000Z
+DTEND:20261218T021500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stag
+ e\nWatch: https://www.twitch.tv/valorant_americas
+SUMMARY:TBD vs ELE
+URL;VALUE=URI:https://www.twitch.tv/valorant_americas
 END:VEVENT
 END:VCALENDAR
