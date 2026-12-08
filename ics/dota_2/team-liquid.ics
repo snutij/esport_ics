@@ -1180,6 +1180,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2
 SUMMARY:Round 6: Na`Vi vs Liquid
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T110000Z
+UID:pandascore-match-1847939@esport-ics
+DTSTART:20261210T110000Z
+DTEND:20261210T131500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Playoffs\nWatch: https://www.twi
+ tch.tv/esl_dota2
+SUMMARY:Upper Bracket Quarterfinal 4: Liquid vs LGD
 URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR

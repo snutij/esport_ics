@@ -678,6 +678,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs\nWatch: https:
  //www.twitch.tv/grimyrannarrcs
 SUMMARY:Lower bracket round 4 match 4: JUMBO vs VIT.A
-URL;VALUE=URI:https://www.twitch.tv/grimyrannarrcs
+URL:https://www.twitch.tv/grimyrannarrcs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T190000Z
+UID:pandascore-match-1846629@esport-ics
+DTSTART:20261211T190000Z
+DTEND:20261211T211500Z
+CLASS:PUBLIC
+DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
+SUMMARY:Lower bracket quarterfinal 2: FF vs JUMBO
 END:VEVENT
 END:VCALENDAR

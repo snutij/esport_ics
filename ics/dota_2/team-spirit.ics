@@ -1158,6 +1158,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2
 SUMMARY:Round 6: OG vs TS
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T180000Z
+UID:pandascore-match-1847938@esport-ics
+DTSTART:20261209T180000Z
+DTEND:20261209T201500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Playoffs\nWatch: https://www.twi
+ tch.tv/esl_dota2
+SUMMARY:Upper Bracket Quarterfinal 3: Na`Vi vs TS
 URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR
