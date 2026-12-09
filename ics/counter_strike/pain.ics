@@ -773,6 +773,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
  layoffs\nWatch: https://www.twitch.tv/kabrafps
 SUMMARY:Upper Bracket Final: SHIN vs paiN
-URL;VALUE=URI:https://www.twitch.tv/kabrafps
+URL:https://www.twitch.tv/kabrafps
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T220000Z
+UID:pandascore-match-1848606@esport-ics
+DTSTART:20261209T220000Z
+DTEND:20261210T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
+ layoffs\nWatch: https://kick.com/ESLCS
+SUMMARY:Lower Bracket Final: paiN vs DEN
+URL;VALUE=URI:https://kick.com/ESLCS
 END:VEVENT
 END:VCALENDAR
