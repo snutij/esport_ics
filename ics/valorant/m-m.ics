@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playof
  fs\nWatch: https://www.twitch.tv/valorant_pacific
 SUMMARY:Upper Bracket Quarterfinal 3: FCY vs M&M
+URL:https://www.twitch.tv/valorant_pacific
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T100000Z
+UID:pandascore-match-1856033@esport-ics
+DTSTART:20261209T100000Z
+DTEND:20261209T121500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playof
+ fs\nWatch: https://www.twitch.tv/valorant_pacific
+SUMMARY:Lower Bracket Round 1 Match 2: M&M vs SPE
 URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

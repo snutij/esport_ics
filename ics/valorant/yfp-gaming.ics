@@ -190,6 +190,28 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/RedBull
 SUMMARY:Grand Final: YFP vs SRB
-URL;VALUE=URI:https://www.twitch.tv/RedBull
+URL:https://www.twitch.tv/RedBull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T180000Z
+UID:pandascore-match-1861230@esport-ics
+DTSTART:20261217T180000Z
+DTEND:20261217T201500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stag
+ e\nWatch: https://www.twitch.tv/valorant_americas
+SUMMARY:YFP vs ELE
+URL;VALUE=URI:https://www.twitch.tv/valorant_americas
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T210000Z
+UID:pandascore-match-1861231@esport-ics
+DTSTART:20261217T210000Z
+DTEND:20261217T231500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stag
+ e\nWatch: https://www.twitch.tv/valorant_americas
+SUMMARY:TBD vs YFP
+URL;VALUE=URI:https://www.twitch.tv/valorant_americas
 END:VEVENT
 END:VCALENDAR

@@ -80,6 +80,17 @@ CLASS:PUBLIC
 DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs\nWatch: 
  https://www.twitch.tv/spikeseriesdach
 SUMMARY:Upper Bracket Final: CGN vs Enisorail
+URL:https://www.twitch.tv/spikeseriesdach
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T180000Z
+UID:pandascore-match-1844464@esport-ics
+DTSTART:20261209T180000Z
+DTEND:20261209T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - DACH 2026 - Playoffs\nWatch: 
+ https://www.twitch.tv/spikeseriesdach
+SUMMARY:Lower Bracket Final: Enisorail vs GSH
 URL;VALUE=URI:https://www.twitch.tv/spikeseriesdach
 END:VEVENT
 END:VCALENDAR

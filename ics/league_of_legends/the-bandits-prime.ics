@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME: The Bandits Prime
+SLUG:the-bandits-prime
+BEGIN:VEVENT
+DTSTAMP:20261208T170000Z
+UID:pandascore-match-1861420@esport-ics
+DTSTART:20261208T170000Z
+DTEND:20261208T204500Z
+CLASS:PUBLIC
+DESCRIPTION:Prime League 2nd Division - Fall 2026 - Playoffs\nWatch: https:
+ //www.twitch.tv/primeleague
+SUMMARY:Lower Bracket Semifinals: BAN vs BABO
+URL:https://www.twitch.tv/primeleague
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T170000Z
+UID:pandascore-match-1861421@esport-ics
+DTSTART:20261211T170000Z
+DTEND:20261211T204500Z
+CLASS:PUBLIC
+DESCRIPTION:Prime League 2nd Division - Fall 2026 - Playoffs\nWatch: https:
+ //www.twitch.tv/primeleague
+SUMMARY:Lower Bracket Final: DKB vs BAN
+URL;VALUE=URI:https://www.twitch.tv/primeleague
+END:VEVENT
+END:VCALENDAR
