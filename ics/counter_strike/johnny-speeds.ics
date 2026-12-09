@@ -1011,7 +1011,7 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
  .com/cct_cs2
 SUMMARY:Round 4: JS vs LT
-URL;VALUE=URI:https://kick.com/cct_cs2
+URL:https://kick.com/cct_cs2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261207T140000Z
@@ -1021,5 +1021,16 @@ DTEND:20261207T161500Z
 CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #14 season 52 2026 - Group A
 SUMMARY:VP vs JS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T150000Z
+UID:pandascore-match-1832150@esport-ics
+DTSTART:20261209T150000Z
+DTEND:20261209T171500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Group Stage\nWatch: https://kick
+ .com/cct_cs2
+SUMMARY:Round 5: JS vs SPE
+URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

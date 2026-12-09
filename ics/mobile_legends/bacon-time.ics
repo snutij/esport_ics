@@ -223,7 +223,7 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group C\nWatch: https://www
  .youtube.com/@MLBBeSports/live
 SUMMARY:FCON vs BT
-URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+URL:https://www.youtube.com/@MLBBeSports/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261209T141000Z
@@ -232,8 +232,8 @@ DTSTART:20261209T141000Z
 DTEND:20261209T145500Z
 CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group C\nWatch: https://www
- .youtube.com/@MLBBeSports/live
+ .youtube.com/watch?v=yBd2WnPe7A8
 SUMMARY:BT vs VA
-URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+URL;VALUE=URI:https://www.youtube.com/watch?v=yBd2WnPe7A8
 END:VEVENT
 END:VCALENDAR

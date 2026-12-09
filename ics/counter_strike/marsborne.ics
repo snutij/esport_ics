@@ -891,7 +891,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - North America Cup #4 season 52 2026 - P
  layoffs\nWatch: https://www.twitch.tv/marsbornegaming
 SUMMARY:Lower Bracket Semifinal: OT vs MARS
-URL;VALUE=URI:https://www.twitch.tv/marsbornegaming
+URL:https://www.twitch.tv/marsbornegaming
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T020000Z
+UID:pandascore-match-1848688@esport-ics
+DTSTART:20261210T020000Z
+DTEND:20261210T041500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - North America Cup #4 season 52 2026 - P
+ layoffs
+SUMMARY:Lower Bracket Final: VOCA vs MARS
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T230000Z

@@ -603,6 +603,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Oceania Cup #4 season 52 2026 - Playoff
  s\nWatch: https://kick.com/ESLCS
 SUMMARY:Lower Bracket Final: Abyssal vs RSTR
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T100000Z
+UID:pandascore-match-1848565@esport-ics
+DTSTART:20261210T100000Z
+DTEND:20261210T121500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Oceania Cup #4 season 52 2026 - Playoff
+ s\nWatch: https://kick.com/ESLCS
+SUMMARY:Grand Final: GZ vs Abyssal
 URL;VALUE=URI:https://kick.com/ESLCS
 END:VEVENT
 END:VCALENDAR

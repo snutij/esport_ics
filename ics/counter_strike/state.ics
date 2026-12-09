@@ -1486,6 +1486,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Lower Bracket Final: STA vs EAC
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T090000Z
+UID:pandascore-match-1852556@esport-ics
+DTSTART:20261210T090000Z
+DTEND:20261210T111500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Grand Final: PCIFIC vs STA
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR
