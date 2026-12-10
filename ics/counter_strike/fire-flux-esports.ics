@@ -1473,4 +1473,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
 SUMMARY:Lower bracket quarterfinal 2: FF vs JUMBO
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T090000Z
+UID:pandascore-match-1854545@esport-ics
+DTSTART:20261213T090000Z
+DTEND:20261213T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:Decider match: FF vs TBD
+URL;VALUE=URI:https://kick.com/eplcs_en
+END:VEVENT
 END:VCALENDAR

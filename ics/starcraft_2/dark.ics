@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Group B\nWatch:
   https://www.sooplive.com/station/zodiactv
 SUMMARY:herO vs Dark
+URL:https://www.sooplive.com/station/zodiactv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T144500Z
+UID:pandascore-match-1861134@esport-ics
+DTSTART:20261210T144500Z
+DTEND:20261210T153000Z
+CLASS:PUBLIC
+DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Wildcard Group\
+ nWatch: https://www.sooplive.com/station/zodiactv
+SUMMARY:Solar vs Dark
 URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
 END:VEVENT
 END:VCALENDAR

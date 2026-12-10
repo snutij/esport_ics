@@ -1139,4 +1139,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #14 season 52 2026 - Group A
 SUMMARY:Decider Match: INF vs ACE
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T150000Z
+UID:pandascore-match-1832158@esport-ics
+DTSTART:20261211T150000Z
+DTEND:20261211T171500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs2
+SUMMARY:Round of 16 Match 7: INF vs HT
+URL;VALUE=URI:https://kick.com/cct_cs2
+END:VEVENT
 END:VCALENDAR

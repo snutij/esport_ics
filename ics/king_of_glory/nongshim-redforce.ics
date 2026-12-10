@@ -36,6 +36,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - World Cup 2026 - Play-In Group B\nWatch: https
  ://www.youtube.com/watch?v=FYLyeP_bb3s
 SUMMARY:Decider match: NS vs TBD
-URL;VALUE=URI:https://www.youtube.com/watch?v=FYLyeP_bb3s
+URL:https://www.youtube.com/watch?v=FYLyeP_bb3s
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T100000Z
+UID:pandascore-match-1864199@esport-ics
+DTSTART:20261227T100000Z
+DTEND:20261227T134500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Group C\nWat
+ ch: https://www.twitch.tv/hok_esports
+SUMMARY:NS vs BTR
+URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR

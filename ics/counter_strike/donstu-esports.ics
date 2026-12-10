@@ -1371,4 +1371,15 @@ DESCRIPTION:European Pro League - Season 11 2026 - Group B\nWatch: https://
 SUMMARY:Elimination match: Leo vs DNT
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T180000Z
+UID:pandascore-match-1832159@esport-ics
+DTSTART:20261211T180000Z
+DTEND:20261211T201500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs2
+SUMMARY:Round of 16 Match 8: MZP vs DNT
+URL;VALUE=URI:https://kick.com/cct_cs2
+END:VEVENT
 END:VCALENDAR

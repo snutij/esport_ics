@@ -164,6 +164,50 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Stage 2 2026 - Play-In\nWatch: https://www.twitch
  .tv/valorant_pacific
 SUMMARY:Lower bracket round 2 match 2: DFM vs ZETA
-URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
+URL:https://www.twitch.tv/valorant_pacific
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T210000Z
+UID:pandascore-match-1864360@esport-ics
+DTSTART:20261210T210000Z
+DTEND:20261210T231500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:ZETA vs SEN
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T030000Z
+UID:pandascore-match-1864362@esport-ics
+DTSTART:20261211T030000Z
+DTEND:20261211T051500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:SRB vs ZETA
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T000000Z
+UID:pandascore-match-1864365@esport-ics
+DTSTART:20261212T000000Z
+DTEND:20261212T021500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:ZETA vs LOUD
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T030000Z
+UID:pandascore-match-1864367@esport-ics
+DTSTART:20261212T030000Z
+DTEND:20261212T051500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:ZETA vs 100T
+URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
 END:VCALENDAR

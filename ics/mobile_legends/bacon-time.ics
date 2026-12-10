@@ -234,6 +234,28 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group C\nWatch: https://www
  .youtube.com/watch?v=yBd2WnPe7A8
 SUMMARY:BT vs VA
-URL;VALUE=URI:https://www.youtube.com/watch?v=yBd2WnPe7A8
+URL:https://www.youtube.com/watch?v=yBd2WnPe7A8
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T071000Z
+UID:pandascore-match-1859778@esport-ics
+DTSTART:20261210T071000Z
+DTEND:20261210T075500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Last Chance Qualifier\nWatc
+ h: https://www.youtube.com/watch?v=5qaEF6g5hP0
+SUMMARY:ESB vs BT
+URL;VALUE=URI:https://www.youtube.com/watch?v=5qaEF6g5hP0
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T081000Z
+UID:pandascore-match-1859779@esport-ics
+DTSTART:20261210T081000Z
+DTEND:20261210T085500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Last Chance Qualifier\nWatc
+ h: https://www.youtube.com/watch?v=5qaEF6g5hP0
+SUMMARY:3V Esports vs BT
+URL;VALUE=URI:https://www.youtube.com/watch?v=5qaEF6g5hP0
 END:VEVENT
 END:VCALENDAR

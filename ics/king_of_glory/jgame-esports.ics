@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JGame Esports
+SLUG:jgame-esports
+BEGIN:VEVENT
+DTSTAMP:20261226T073000Z
+UID:pandascore-match-1864197@esport-ics
+DTSTART:20261226T073000Z
+DTEND:20261226T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Group B\nWat
+ ch: https://www.twitch.tv/hok_esports
+SUMMARY:JGE vs RORA
+URL;VALUE=URI:https://www.twitch.tv/hok_esports
+END:VEVENT
+END:VCALENDAR

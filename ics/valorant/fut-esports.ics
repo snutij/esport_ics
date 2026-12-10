@@ -397,6 +397,17 @@ CLASS:PUBLIC
 DESCRIPTION:Monsters Reloaded - 2026 - Playoffs\nWatch: https://www.twitch.
  tv/monsternotebook
 SUMMARY:Semifinal 1: FUT vs FF
-URL;VALUE=URI:https://www.twitch.tv/monsternotebook
+URL:https://www.twitch.tv/monsternotebook
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T100000Z
+UID:pandascore-match-1864400@esport-ics
+DTSTART:20261218T100000Z
+DTEND:20261218T121500Z
+CLASS:PUBLIC
+DESCRIPTION:Project Blender - Phase 3 2026 - Playoffs\nWatch: https://www.t
+ witch.tv/valorant_emea
+SUMMARY:Quarterfinal 4: FUT vs Aurora Gaming
+URL;VALUE=URI:https://www.twitch.tv/valorant_emea
 END:VEVENT
 END:VCALENDAR

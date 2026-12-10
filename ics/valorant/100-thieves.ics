@@ -373,6 +373,50 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Champions 2026 - Playoffs\nWatch: https://www.twitch.tv/v
  alorant
 SUMMARY:Lower Bracket Final: VIT vs 100T
-URL;VALUE=URI:https://www.twitch.tv/valorant
+URL:https://www.twitch.tv/valorant
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T180000Z
+UID:pandascore-match-1864359@esport-ics
+DTSTART:20261210T180000Z
+DTEND:20261210T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:SRB vs 100T
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T000000Z
+UID:pandascore-match-1864361@esport-ics
+DTSTART:20261211T000000Z
+DTEND:20261211T021500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:LOUD vs 100T
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T210000Z
+UID:pandascore-match-1864364@esport-ics
+DTSTART:20261211T210000Z
+DTEND:20261211T231500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:100T vs SEN
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T030000Z
+UID:pandascore-match-1864367@esport-ics
+DTSTART:20261212T030000Z
+DTEND:20261212T051500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:ZETA vs 100T
+URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
 END:VCALENDAR

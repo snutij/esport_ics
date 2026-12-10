@@ -102,6 +102,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
  nWatch: https://www.twitch.tv/arenaofvalor
 SUMMARY:Round 1: BOOM vs BMG
-URL;VALUE=URI:https://www.twitch.tv/arenaofvalor
+URL:https://www.twitch.tv/arenaofvalor
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T073000Z
+UID:pandascore-match-1864205@esport-ics
+DTSTART:20261227T073000Z
+DTEND:20261227T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Group D\nWat
+ ch: https://www.twitch.tv/hok_esports
+SUMMARY:INF vs BOOM
+URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR

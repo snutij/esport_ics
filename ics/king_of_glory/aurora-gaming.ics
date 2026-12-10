@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - World Cup 2026 - Playoffs\nWatch: https://www.
  twitch.tv/hok_esports
 SUMMARY:Quarterfinal 1: AG.AL vs RORA
+URL:https://www.twitch.tv/hok_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T073000Z
+UID:pandascore-match-1864197@esport-ics
+DTSTART:20261226T073000Z
+DTEND:20261226T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Group B\nWat
+ ch: https://www.twitch.tv/hok_esports
+SUMMARY:JGE vs RORA
 URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR

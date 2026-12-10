@@ -14,7 +14,7 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group A\nWatch: https://www
  .youtube.com/@MLBBeSports/live
 SUMMARY:ESB vs 189
-URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+URL:https://www.youtube.com/@MLBBeSports/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261209T091000Z
@@ -25,6 +25,28 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group A\nWatch: https://www
  .youtube.com/@MLBBeSports/live
 SUMMARY:ESB vs SGP
-URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+URL:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T061000Z
+UID:pandascore-match-1859777@esport-ics
+DTSTART:20261210T061000Z
+DTEND:20261210T065500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Last Chance Qualifier\nWatc
+ h: https://www.youtube.com/watch?v=5qaEF6g5hP0
+SUMMARY:ESB vs 3V Esports
+URL;VALUE=URI:https://www.youtube.com/watch?v=5qaEF6g5hP0
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T071000Z
+UID:pandascore-match-1859778@esport-ics
+DTSTART:20261210T071000Z
+DTEND:20261210T075500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Last Chance Qualifier\nWatc
+ h: https://www.youtube.com/watch?v=5qaEF6g5hP0
+SUMMARY:ESB vs BT
+URL;VALUE=URI:https://www.youtube.com/watch?v=5qaEF6g5hP0
 END:VEVENT
 END:VCALENDAR

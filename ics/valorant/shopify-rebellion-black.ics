@@ -408,6 +408,50 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs
  \nWatch: https://www.twitch.tv/RedBull
 SUMMARY:Grand Final: YFP vs SRB
-URL;VALUE=URI:https://www.twitch.tv/RedBull
+URL:https://www.twitch.tv/RedBull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T180000Z
+UID:pandascore-match-1864359@esport-ics
+DTSTART:20261210T180000Z
+DTEND:20261210T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:SRB vs 100T
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T030000Z
+UID:pandascore-match-1864362@esport-ics
+DTSTART:20261211T030000Z
+DTEND:20261211T051500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:SRB vs ZETA
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T180000Z
+UID:pandascore-match-1864363@esport-ics
+DTSTART:20261211T180000Z
+DTEND:20261211T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:SRB vs LOUD
+URL;VALUE=URI:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T000000Z
+UID:pandascore-match-1864366@esport-ics
+DTSTART:20261212T000000Z
+DTEND:20261212T021500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
+ itch.tv/redbull
+SUMMARY:SRB vs SEN
+URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
 END:VCALENDAR

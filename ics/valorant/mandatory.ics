@@ -386,6 +386,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Europe - Qualifier 2027 - Group A\nWatch: h
  ttps://www.twitch.tv/valorant_emea
 SUMMARY:Grand final: MDR vs CGN
+URL:https://www.twitch.tv/valorant_emea
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T130000Z
+UID:pandascore-match-1864399@esport-ics
+DTSTART:20261218T130000Z
+DTEND:20261218T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Project Blender - Phase 3 2026 - Playoffs\nWatch: https://www.t
+ witch.tv/valorant_emea
+SUMMARY:Quarterfinal 3: SGE vs MDR
 URL;VALUE=URI:https://www.twitch.tv/valorant_emea
 END:VEVENT
 END:VCALENDAR
