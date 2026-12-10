@@ -748,4 +748,59 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #14 season 52 2026 - Group C
 SUMMARY:Decider Match: LC vs WBT.A
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T090000Z
+UID:pandascore-match-1865596@esport-ics
+DTSTART:20261216T090000Z
+DTEND:20261216T094500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:LC vs REV
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T101500Z
+UID:pandascore-match-1865604@esport-ics
+DTSTART:20261216T101500Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:LC vs ASTR
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T113000Z
+UID:pandascore-match-1865608@esport-ics
+DTSTART:20261216T113000Z
+DTEND:20261216T121500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:LC vs NXT
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T124500Z
+UID:pandascore-match-1865610@esport-ics
+DTSTART:20261216T124500Z
+DTEND:20261216T133000Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:LC vs ZOTIX
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T140000Z
+UID:pandascore-match-1865612@esport-ics
+DTSTART:20261216T140000Z
+DTEND:20261216T144500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:LC vs WBT.A
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
 END:VCALENDAR

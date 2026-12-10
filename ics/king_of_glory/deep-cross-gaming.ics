@@ -487,6 +487,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
  nWatch: https://www.twitch.tv/arenaofvalor
 SUMMARY:Round 3: SOL vs DCG
+URL:https://www.twitch.tv/arenaofvalor
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T120000Z
+UID:pandascore-match-1836965@esport-ics
+DTSTART:20261212T120000Z
+DTEND:20261212T154500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
+ nWatch: https://www.twitch.tv/arenaofvalor
+SUMMARY:Round 4: TEN vs DCG
 URL;VALUE=URI:https://www.twitch.tv/arenaofvalor
 END:VEVENT
 END:VCALENDAR

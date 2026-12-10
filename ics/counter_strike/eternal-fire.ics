@@ -1168,6 +1168,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 2\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 4: FLY vs EF
-URL;VALUE=URI:https://www.twitch.tv/PGL
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865386@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T204500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group F\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:EF vs STA
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

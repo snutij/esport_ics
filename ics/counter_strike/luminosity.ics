@@ -285,6 +285,28 @@ CLASS:PUBLIC
 DESCRIPTION:Stake Ranked - Episode 6 2026 - Playoffs\nWatch: https://kick.c
  om/starladder
 SUMMARY:Upper Bracket Quarterfinal 2: GL vs LG
-URL;VALUE=URI:https://kick.com/starladder
+URL:https://kick.com/starladder
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T131500Z
+UID:pandascore-match-1865392@esport-ics
+DTSTART:20261215T131500Z
+DTEND:20261215T140000Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group H\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:LG vs MNTE
+URL;VALUE=URI:https://kick.com/draculancs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T201500Z
+UID:pandascore-match-1865394@esport-ics
+DTSTART:20261215T201500Z
+DTEND:20261215T210000Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group H\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:LG vs INF
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

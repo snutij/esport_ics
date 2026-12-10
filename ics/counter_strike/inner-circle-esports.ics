@@ -796,6 +796,17 @@ CLASS:PUBLIC
 DESCRIPTION:ROG Journey - Winter 2026 - Group C\nWatch: https://kick.com/bt
  ncs
 SUMMARY:ICE vs NXS
-URL;VALUE=URI:https://kick.com/btncs
+URL:https://kick.com/btncs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1865338@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T171500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group A\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:ICE vs ILLYR
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

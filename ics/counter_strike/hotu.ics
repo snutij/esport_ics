@@ -1058,6 +1058,28 @@ CLASS:PUBLIC
 DESCRIPTION:Moscow Cyber Games - 2026 - Playoffs\nWatch: https://www.twitch
  .tv/gluck_esports
 SUMMARY:Grand Final: HOTU vs 1WIN
-URL;VALUE=URI:https://www.twitch.tv/gluck_esports
+URL:https://www.twitch.tv/gluck_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1865623@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T171500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group C\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:HOTU vs 9INE
+URL;VALUE=URI:https://kick.com/draculancs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1865340@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T171500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group C\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:HOTU vs 9INE
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

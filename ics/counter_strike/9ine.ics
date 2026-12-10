@@ -691,6 +691,28 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #11 season 52 2026 - Playoff
  s\nWatch: https://www.kick.com/ESLCS
 SUMMARY:Semifinal 1: AIMC vs 9INE
-URL;VALUE=URI:https://www.kick.com/ESLCS
+URL:https://www.kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1865623@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T171500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group C\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:HOTU vs 9INE
+URL;VALUE=URI:https://kick.com/draculancs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1865340@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T171500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group C\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:HOTU vs 9INE
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

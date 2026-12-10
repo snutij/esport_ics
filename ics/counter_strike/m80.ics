@@ -786,6 +786,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 1\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 1: NIP vs M80
-URL;VALUE=URI:https://www.twitch.tv/PGL
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T110000Z
+UID:pandascore-match-1865615@esport-ics
+DTSTART:20261217T110000Z
+DTEND:20261217T131500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/roman
+SUMMARY:Upper bracket quarterfinal 1: M80 vs TBD
+URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR

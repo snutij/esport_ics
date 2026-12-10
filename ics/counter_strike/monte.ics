@@ -505,6 +505,28 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Contenders #10 2026 - Playoffs\nWatch: https://kic
  k.com/cct_cs5
 SUMMARY:Grand Final: MNTE vs prodigy
-URL;VALUE=URI:https://kick.com/cct_cs5
+URL:https://kick.com/cct_cs5
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T131500Z
+UID:pandascore-match-1865392@esport-ics
+DTSTART:20261215T131500Z
+DTEND:20261215T140000Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group H\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:LG vs MNTE
+URL;VALUE=URI:https://kick.com/draculancs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T164500Z
+UID:pandascore-match-1865393@esport-ics
+DTSTART:20261215T164500Z
+DTEND:20261215T173000Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group H\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:MNTE vs INF
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

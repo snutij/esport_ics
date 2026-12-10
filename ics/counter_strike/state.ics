@@ -1497,6 +1497,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 59 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Grand Final: PCIFIC vs STA
-URL;VALUE=URI:https://kick.com/united21_en
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865386@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T204500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group F\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:EF vs STA
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

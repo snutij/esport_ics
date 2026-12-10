@@ -100,6 +100,50 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Play-In
  \nWatch: https://kick.com/eplcs_en
 SUMMARY:Qualification match 4: ABT vs Spirit Academy Green
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T171500Z
+UID:pandascore-match-1865583@esport-ics
+DTSTART:20261216T171500Z
+DTEND:20261216T180000Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:ABT vs BIG.A
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865590@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T191500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:RBLS vs ABT
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T194500Z
+UID:pandascore-match-1865592@esport-ics
+DTSTART:20261216T194500Z
+DTEND:20261216T203000Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:FCF vs ABT
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T210000Z
+UID:pandascore-match-1865595@esport-ics
+DTSTART:20261216T210000Z
+DTEND:20261216T214500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:ABT vs SFE
+URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR

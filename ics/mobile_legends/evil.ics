@@ -14,7 +14,7 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group B\nWatch: https://www
  .youtube.com/@MLBBeSports/live
 SUMMARY:TEN vs EVIL
-URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+URL:https://www.youtube.com/@MLBBeSports/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261209T131000Z
@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Group B\nWatch: https://www
  .youtube.com/@MLBBeSports/live
 SUMMARY:EVIL vs 3V Esports
+URL:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T103000Z
+UID:pandascore-match-1859769@esport-ics
+DTSTART:20261211T103000Z
+DTEND:20261211T124500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Playoffs\nWatch: https://ww
+ w.youtube.com/@MLBBeSports/live
+SUMMARY:Upper Bracket Quarterfinal 3: EVIL vs VA
 URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
 END:VEVENT
 END:VCALENDAR

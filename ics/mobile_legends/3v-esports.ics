@@ -36,7 +36,7 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Last Chance Qualifier\nWatc
  h: https://www.youtube.com/watch?v=5qaEF6g5hP0
 SUMMARY:ESB vs 3V Esports
-URL;VALUE=URI:https://www.youtube.com/watch?v=5qaEF6g5hP0
+URL:https://www.youtube.com/watch?v=5qaEF6g5hP0
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T081000Z
@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Last Chance Qualifier\nWatc
  h: https://www.youtube.com/watch?v=5qaEF6g5hP0
 SUMMARY:3V Esports vs BT
-URL;VALUE=URI:https://www.youtube.com/watch?v=5qaEF6g5hP0
+URL:https://www.youtube.com/watch?v=5qaEF6g5hP0
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T082000Z
+UID:pandascore-match-1859768@esport-ics
+DTSTART:20261211T082000Z
+DTEND:20261211T103500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Playoffs\nWatch: https://ww
+ w.youtube.com/@MLBBeSports/live
+SUMMARY:Upper Bracket Quarterfinal 2: SGP vs 3V Esports
+URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
 END:VEVENT
 END:VCALENDAR

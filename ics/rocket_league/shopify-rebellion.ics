@@ -320,4 +320,15 @@ CLASS:PUBLIC
 DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs
 SUMMARY:Lower Bracket Round 1 Match 1: SR vs WES
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T222000Z
+UID:pandascore-match-1865018@esport-ics
+DTSTART:20261210T222000Z
+DTEND:20261211T020500Z
+CLASS:PUBLIC
+DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs\nWatch: https
+ ://www.twitch.tv/rocketleague
+SUMMARY:Lower Bracket Round 2 Match 1: SR vs GEE
+URL;VALUE=URI:https://www.twitch.tv/rocketleague
+END:VEVENT
 END:VCALENDAR

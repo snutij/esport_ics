@@ -74,6 +74,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #13 season 52 2026 - Group D
  \nWatch: https://kick.com/ESLCS
 SUMMARY:ACE vs BAL
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865349@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T204500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group E\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:ENVY vs BAL
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

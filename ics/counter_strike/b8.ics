@@ -913,6 +913,17 @@ CLASS:PUBLIC
 DESCRIPTION:ROG Journey - Winter 2026 - Playoffs\nWatch: https://kick.com/r
  og_journey
 SUMMARY:Semifinal 2: SAW vs B8
-URL;VALUE=URI:https://kick.com/rog_journey
+URL:https://kick.com/rog_journey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865387@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T204500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group G\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:B8 vs HT
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

@@ -778,6 +778,17 @@ CLASS:PUBLIC
 DESCRIPTION:ROG Journey - Winter 2026 - Playoffs\nWatch: https://kick.com/r
  og_journey
 SUMMARY:Semifinal 2: SAW vs B8
-URL;VALUE=URI:https://kick.com/rog_journey
+URL:https://kick.com/rog_journey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T110000Z
+UID:pandascore-match-1865618@esport-ics
+DTSTART:20261217T110000Z
+DTEND:20261217T131500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/roman
+SUMMARY:Upper bracket quarterfinal 4: SAW vs TBD
+URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR

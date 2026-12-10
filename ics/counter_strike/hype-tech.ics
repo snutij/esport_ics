@@ -82,4 +82,15 @@ DESCRIPTION:CCT Europe - Series #16 2026 - Playoffs\nWatch: https://kick.co
 SUMMARY:Round of 16 Match 7: INF vs HT
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865387@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T204500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group G\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:B8 vs HT
+URL;VALUE=URI:https://kick.com/draculancs
+END:VEVENT
 END:VCALENDAR

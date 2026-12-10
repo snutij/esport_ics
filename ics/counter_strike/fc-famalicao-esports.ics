@@ -749,6 +749,50 @@ CLASS:PUBLIC
 DESCRIPTION:Exort Fiesta - Closed Qualifier: Series #4 2026 - Group C\nWatc
  h: https://kick.com/fiesta_cs
 SUMMARY:Winners match: FCF vs evermore
-URL;VALUE=URI:https://kick.com/fiesta_cs
+URL:https://kick.com/fiesta_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T160000Z
+UID:pandascore-match-1865577@esport-ics
+DTSTART:20261216T160000Z
+DTEND:20261216T164500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:FCF vs SFE
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865591@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T191500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:FCF vs BIG.A
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T194500Z
+UID:pandascore-match-1865592@esport-ics
+DTSTART:20261216T194500Z
+DTEND:20261216T203000Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:FCF vs ABT
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T210000Z
+UID:pandascore-match-1865594@esport-ics
+DTSTART:20261216T210000Z
+DTEND:20261216T214500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:RBLS vs FCF
+URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR

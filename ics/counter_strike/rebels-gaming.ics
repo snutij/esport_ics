@@ -893,6 +893,50 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Cup #10 season 52 2026 - Playoff
  s\nWatch: https://kick.com/ESLCS
 SUMMARY:Semifinal 2: RBLS vs MELL
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T160000Z
+UID:pandascore-match-1865568@esport-ics
+DTSTART:20261216T160000Z
+DTEND:20261216T164500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:RBLS vs BIG.A
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T171500Z
+UID:pandascore-match-1865578@esport-ics
+DTSTART:20261216T171500Z
+DTEND:20261216T180000Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:RBLS vs SFE
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T183000Z
+UID:pandascore-match-1865590@esport-ics
+DTSTART:20261216T183000Z
+DTEND:20261216T191500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:RBLS vs ABT
+URL;VALUE=URI:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T210000Z
+UID:pandascore-match-1865594@esport-ics
+DTSTART:20261216T210000Z
+DTEND:20261216T214500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/roman
+SUMMARY:RBLS vs FCF
+URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR
