@@ -1462,13 +1462,13 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:Elimination match: WAL vs FF
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T190000Z
+DTSTAMP:20261211T150000Z
 UID:pandascore-match-1846629@esport-ics
-DTSTART:20261211T190000Z
-DTEND:20261211T211500Z
+DTSTART:20261211T150000Z
+DTEND:20261211T171500Z
 CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
 SUMMARY:Lower bracket quarterfinal 2: FF vs JUMBO

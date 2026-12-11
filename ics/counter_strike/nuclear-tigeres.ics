@@ -1341,6 +1341,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #16 2026 - Playoffs\nWatch: https://kick.co
  m/cct_cs2
 SUMMARY:Round of 16 Match 5: NTR vs BTF
+URL:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T180000Z
+UID:pandascore-match-1832163@esport-ics
+DTSTART:20261212T180000Z
+DTEND:20261212T201500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs2
+SUMMARY:Quarterfinal 4: ACE vs NTR
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

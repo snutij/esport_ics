@@ -102,6 +102,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_jpn
 SUMMARY:Upper Bracket Final: MRG vs QTD
+URL:https://www.twitch.tv/valorant_jpn
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T050000Z
+UID:pandascore-match-1846388@esport-ics
+DTSTART:20261212T050000Z
+DTEND:20261212T084500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
+ : https://www.twitch.tv/valorant_jpn
+SUMMARY:Grand Final: QTD vs MRG
 URL;VALUE=URI:https://www.twitch.tv/valorant_jpn
 END:VEVENT
 END:VCALENDAR

@@ -243,4 +243,15 @@ CLASS:PUBLIC
 DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs
 SUMMARY:Upper Bracket Quarterfinals 1: FLCN vs NIP
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261211T173000Z
+UID:pandascore-match-1866449@esport-ics
+DTSTART:20261211T173000Z
+DTEND:20261211T224500Z
+CLASS:PUBLIC
+DESCRIPTION:RLCS Club Championship - Kick-Off 2027 - Playoffs\nWatch: https
+ ://www.twitch.tv/rocketleague
+SUMMARY:Lower Bracket Round 3 Match 2: NIP vs FUT
+URL;VALUE=URI:https://www.twitch.tv/rocketleague
+END:VEVENT
 END:VCALENDAR

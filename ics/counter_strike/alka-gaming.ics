@@ -1115,7 +1115,9 @@ UID:pandascore-match-1859179@esport-ics
 DTSTART:20261211T190000Z
 DTEND:20261211T211500Z
 CLASS:PUBLIC
-DESCRIPTION:Gamers Club Liga Série A - December 2026 - Playoffs
-SUMMARY:Grand Final: ALKA vs TBD
+DESCRIPTION:Gamers Club Liga Série A - December 2026 - Playoffs\nWatch: ht
+ tps://www.twitch.tv/gamersclubcs
+SUMMARY:Grand Final: ALKA vs Rush
+URL;VALUE=URI:https://www.twitch.tv/gamersclubcs
 END:VEVENT
 END:VCALENDAR
