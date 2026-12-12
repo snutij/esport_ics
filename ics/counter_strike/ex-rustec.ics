@@ -1022,6 +1022,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Series #16 2026 - Playoffs\nWatch: https://kick.co
  m/cct_cs2
 SUMMARY:Quarterfinal 3: APG vs ex-RUSTEC
+URL:https://kick.com/cct_cs2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T110000Z
+UID:pandascore-match-1832167@esport-ics
+DTSTART:20261213T110000Z
+DTEND:20261213T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Series #16 2026 - Playoffs\nWatch: https://kick.co
+ m/cct_cs2
+SUMMARY:Semifinal 2: NTR vs ex-RUSTEC
 URL;VALUE=URI:https://kick.com/cct_cs2
 END:VEVENT
 END:VCALENDAR

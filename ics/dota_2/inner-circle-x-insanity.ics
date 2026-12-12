@@ -730,17 +730,6 @@ SUMMARY:ICxI vs Red John
 URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T130000Z
-UID:pandascore-match-1859702@esport-ics
-DTSTART:20261212T130000Z
-DTEND:20261212T151500Z
-CLASS:PUBLIC
-DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
- ick.com/epldota_en2
-SUMMARY:IAC vs ICxI
-URL;VALUE=URI:https://kick.com/epldota_en2
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261213T100000Z
 UID:pandascore-match-1859704@esport-ics
 DTSTART:20261213T100000Z
@@ -749,6 +738,17 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:ICxI vs Z10
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T100000Z
+UID:pandascore-match-1859702@esport-ics
+DTSTART:20261213T100000Z
+DTEND:20261213T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:IAC vs ICxI
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT

@@ -377,6 +377,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
  nWatch: https://www.twitch.tv/arenaofvalor
 SUMMARY:Round 4: BRU vs eA
-URL;VALUE=URI:https://www.twitch.tv/arenaofvalor
+URL:https://www.twitch.tv/arenaofvalor
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T090000Z
+UID:pandascore-match-1836967@esport-ics
+DTSTART:20261213T090000Z
+DTEND:20261213T124500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
+ nWatch: https://www.youtube.com/@LienQuanMobileSportsGarena
+SUMMARY:Round 5: TEN vs eA
+URL;VALUE=URI:https://www.youtube.com/@LienQuanMobileSportsGarena
 END:VEVENT
 END:VCALENDAR

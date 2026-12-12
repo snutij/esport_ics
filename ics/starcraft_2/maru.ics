@@ -245,6 +245,28 @@ CLASS:PUBLIC
 DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Playoffs\nWatch
  : https://www.sooplive.com/station/zodiactv
 SUMMARY:Quarterfinal 3: Maru vs Dark
+URL:https://www.sooplive.com/station/zodiactv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T123000Z
+UID:pandascore-match-1861142@esport-ics
+DTSTART:20261213T123000Z
+DTEND:20261213T144500Z
+CLASS:PUBLIC
+DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Playoffs\nWatch
+ : https://www.sooplive.com/station/zodiactv
+SUMMARY:Semifinal 2 Match 1: Maru vs ByuN
+URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T130000Z
+UID:pandascore-match-1866358@esport-ics
+DTSTART:20261213T130000Z
+DTEND:20261213T151500Z
+CLASS:PUBLIC
+DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Playoffs\nWatch
+ : https://www.sooplive.com/station/zodiactv
+SUMMARY:Semifinal 2 Match 2: Maru vs ByuN
 URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
 END:VEVENT
 END:VCALENDAR

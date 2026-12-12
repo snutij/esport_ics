@@ -845,6 +845,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/PGL
 SUMMARY:Semifinal 1: G2 vs NAVI
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T100000Z
+UID:pandascore-match-1817185@esport-ics
+DTSTART:20261213T100000Z
+DTEND:20261213T134500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/PGL
+SUMMARY:Grand final: NAVI vs FURIA
 URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

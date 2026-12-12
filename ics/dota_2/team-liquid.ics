@@ -1202,6 +1202,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Playoffs\nWatch: https://www.twi
  tch.tv/esl_dota2
 SUMMARY:Upper Bracket Final: TY vs Liquid
+URL:https://www.twitch.tv/esl_dota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T110000Z
+UID:pandascore-match-1847962@esport-ics
+DTSTART:20261213T110000Z
+DTEND:20261213T131500Z
+CLASS:PUBLIC
+DESCRIPTION:DreamLeague - Season 30 2026 - Playoffs\nWatch: https://www.twi
+ tch.tv/esl_dota2
+SUMMARY:Lower Bracket Final: Liquid vs 1W
 URL;VALUE=URI:https://www.twitch.tv/esl_dota2
 END:VEVENT
 END:VCALENDAR
