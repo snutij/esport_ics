@@ -1212,6 +1212,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Play-In
  \nWatch: https://kick.com/eplcs_en
 SUMMARY:Qualification match 3: GLT vs MSC
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T160000Z
+UID:pandascore-match-1868386@esport-ics
+DTSTART:20261216T160000Z
+DTEND:20261216T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Epicbet Open - Season 2 2026 - Group B\nWatch: https://www.twit
+ ch.tv/Epicbet1x2
+SUMMARY:MSC vs vsters
+URL;VALUE=URI:https://www.twitch.tv/Epicbet1x2
 END:VEVENT
 END:VCALENDAR

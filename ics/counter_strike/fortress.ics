@@ -830,7 +830,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Series 11 Closed Qualifier 2026 - Group B
  \nWatch: https://kick.com/eplcs_en
 SUMMARY:Decider match: FOR vs MSC
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T173000Z
@@ -840,5 +840,16 @@ DTEND:20261202T194500Z
 CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
 SUMMARY:Lower bracket round 3 match 4: FOR vs VIT.A
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T090000Z
+UID:pandascore-match-1868357@esport-ics
+DTSTART:20261212T090000Z
+DTEND:20261212T111500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 60 2026 - Group B\nWatch: https://kick.com/un
+ ited21_en
+SUMMARY:FOR vs XPANDA
+URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR

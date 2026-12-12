@@ -146,6 +146,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Elitserien - Fall 2026 - Playoffs\nWatch: https://www.t
  witch.tv/elitserien
 SUMMARY:Lower Bracket Round 1 Match 2: LEO vs Xept
-URL;VALUE=URI:https://www.twitch.tv/elitserien
+URL:https://www.twitch.tv/elitserien
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T160000Z
+UID:pandascore-match-1868379@esport-ics
+DTSTART:20261214T160000Z
+DTEND:20261214T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Epicbet Open - Season 2 2026 - Group A\nWatch: https://www.twit
+ ch.tv/Epicbet1x2
+SUMMARY:KOMANDA vs LEO
+URL;VALUE=URI:https://www.twitch.tv/Epicbet1x2
 END:VEVENT
 END:VCALENDAR

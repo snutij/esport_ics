@@ -1032,6 +1032,17 @@ SUMMARY:Upper bracket semifinal 1: BIG.A vs BLUEJAYS.de
 URL:https://www.twitch.tv/dachcs
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261212T180000Z
+UID:pandascore-match-1661664@esport-ics
+DTSTART:20261212T180000Z
+DTEND:20261212T201500Z
+CLASS:PUBLIC
+DESCRIPTION:DACH CS Masters - Season 6 2026 - Playoffs\nWatch: https://www.
+ twitch.tv/dachcs
+SUMMARY:Grand final: BIG.A vs TBD
+URL;VALUE=URI:https://www.twitch.tv/dachcs
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261216T160000Z
 UID:pandascore-match-1865568@esport-ics
 DTSTART:20261216T160000Z

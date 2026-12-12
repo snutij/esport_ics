@@ -1139,6 +1139,17 @@ CLASS:PUBLIC
 DESCRIPTION:Elisa Open Suomi - Season 14 2026 - Playoffs\nWatch: https://ww
  w.twitch.tv/elisaviihdesport
 SUMMARY:Lower Bracket Final: HAVU vs BJNG
-URL;VALUE=URI:https://www.twitch.tv/elisaviihdesport
+URL:https://www.twitch.tv/elisaviihdesport
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T130000Z
+UID:pandascore-match-1868394@esport-ics
+DTSTART:20261219T130000Z
+DTEND:20261219T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Epicbet Open - Season 2 2026 - Playoffs\nWatch: https://www.twi
+ tch.tv/Epicbet1x2
+SUMMARY:Semifinal 1: HAVU vs TBD
+URL;VALUE=URI:https://www.twitch.tv/Epicbet1x2
 END:VEVENT
 END:VCALENDAR

@@ -197,7 +197,7 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:ZETA vs LOUD
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261212T030000Z
@@ -208,6 +208,17 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:ZETA vs 100T
+URL:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T230000Z
+UID:pandascore-match-1864369@esport-ics
+DTSTART:20261212T230000Z
+DTEND:20261212T234500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Playoffs\nWatch: https://www.twit
+ ch.tv/redbull
+SUMMARY:Quarterfinal 2: G2 vs ZETA
 URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
 END:VCALENDAR

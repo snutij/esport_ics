@@ -244,7 +244,7 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:100T vs SEN
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261212T000000Z
@@ -255,6 +255,17 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:SRB vs SEN
+URL:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T030000Z
+UID:pandascore-match-1864371@esport-ics
+DTSTART:20261213T030000Z
+DTEND:20261213T051500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Playoffs\nWatch: https://www.twit
+ ch.tv/redbull
+SUMMARY:Semifinal 2: SEN vs TBD
 URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
 END:VCALENDAR

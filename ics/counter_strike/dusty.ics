@@ -34,6 +34,17 @@ CLASS:PUBLIC
 DESCRIPTION:Esports World Cup - Open Qualifier 2026 - Group 2\nWatch: https
  ://kick.com/michel
 SUMMARY:Decider match: FXW7 vs DUSTY
-URL;VALUE=URI:https://kick.com/michel
+URL:https://kick.com/michel
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T160000Z
+UID:pandascore-match-1868385@esport-ics
+DTSTART:20261216T160000Z
+DTEND:20261216T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Epicbet Open - Season 2 2026 - Group B\nWatch: https://www.twit
+ ch.tv/Epicbet1x2
+SUMMARY:KSM vs DUSTY
+URL;VALUE=URI:https://www.twitch.tv/Epicbet1x2
 END:VEVENT
 END:VCALENDAR

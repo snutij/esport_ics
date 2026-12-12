@@ -168,6 +168,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 59 2026 - Group B\nWatch: https://kick.com/un
  ited21_en
 SUMMARY:Decider Match: TheChampionGG vs PSN.A
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T113000Z
+UID:pandascore-match-1868398@esport-ics
+DTSTART:20261215T113000Z
+DTEND:20261215T134500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 60 2026 - Group A\nWatch: https://kick.com/un
+ ited21_en
+SUMMARY:Elimination match: TBD vs TheChampionGG
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR

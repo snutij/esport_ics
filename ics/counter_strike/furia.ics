@@ -921,6 +921,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/PGL
 SUMMARY:Quarterfinal 1: FURIA vs TS
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T120000Z
+UID:pandascore-match-1817178@esport-ics
+DTSTART:20261212T120000Z
+DTEND:20261212T141500Z
+CLASS:PUBLIC
+DESCRIPTION:PGL Major - Singapore 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/PGL
+SUMMARY:Semifinal 2: ONE vs FURIA
 URL;VALUE=URI:https://www.twitch.tv/PGL
 END:VEVENT
 END:VCALENDAR

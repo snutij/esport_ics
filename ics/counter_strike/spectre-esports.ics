@@ -104,4 +104,15 @@ DESCRIPTION:European Pro League - Season 11 2026 - Group A\nWatch: https://
 SUMMARY:Decider match: SPE vs LT
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T160000Z
+UID:pandascore-match-1868395@esport-ics
+DTSTART:20261219T160000Z
+DTEND:20261219T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Epicbet Open - Season 2 2026 - Playoffs\nWatch: https://www.twi
+ tch.tv/Epicbet1x2
+SUMMARY:Semifinal 2: SPE vs TBD
+URL;VALUE=URI:https://www.twitch.tv/Epicbet1x2
+END:VEVENT
 END:VCALENDAR

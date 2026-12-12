@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 52 2026 - Group B\nWatch: https://kick.com/un
  ited21_en
 SUMMARY:Elimination match: LEO vs Prestige Academy
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T140000Z
+UID:pandascore-match-1868373@esport-ics
+DTSTART:20261214T140000Z
+DTEND:20261214T161500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 60 2026 - Group D\nWatch: https://kick.com/un
+ ited21_en
+SUMMARY:Prestige Academy vs Invicta
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR

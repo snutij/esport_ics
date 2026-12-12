@@ -892,6 +892,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:Winners match: Noir Verse vs GLT
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T090000Z
+UID:pandascore-match-1854545@esport-ics
+DTSTART:20261213T090000Z
+DTEND:20261213T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
+ kick.com/eplcs_en
+SUMMARY:Decider match: FF vs Noir Verse
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR
