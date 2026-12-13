@@ -712,4 +712,26 @@ DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
 SUMMARY:KC vs SHFT
 URL;VALUE=URI:https://www.twitch.tv/lec
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270220T181500Z
+UID:pandascore-match-1871150@esport-ics
+DTSTART:20270220T181500Z
+DTEND:20270220T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:VIT vs KC
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270221T181500Z
+UID:pandascore-match-1871152@esport-ics
+DTSTART:20270221T181500Z
+DTEND:20270221T203000Z
+CLASS:PUBLIC
+DESCRIPTION:LEC - Winter 2027 - Regular Season\nWatch: https://www.twitch.t
+ v/lec
+SUMMARY:KC vs G2
+URL;VALUE=URI:https://www.twitch.tv/lec
+END:VEVENT
 END:VCALENDAR

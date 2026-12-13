@@ -168,6 +168,17 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Playoffs\nWatch: https://ww
  w.youtube.com/@MLBBeSports/live
 SUMMARY:Lower Bracket Final: VA vs FLC.A
-URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+URL:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T100000Z
+UID:pandascore-match-1859776@esport-ics
+DTSTART:20261213T100000Z
+DTEND:20261213T151500Z
+CLASS:PUBLIC
+DESCRIPTION:MLBB Championship Tour - SEA 2026 - Playoffs\nWatch: https://ww
+ w.youtube.com/watch?v=aD4iVyxmSJQ
+SUMMARY:Grand Final: FCON vs VA
+URL;VALUE=URI:https://www.youtube.com/watch?v=aD4iVyxmSJQ
 END:VEVENT
 END:VCALENDAR

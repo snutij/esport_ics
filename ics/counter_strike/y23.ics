@@ -41,4 +41,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESEA - Advanced Europe season 59 2026 - Playoffs
 SUMMARY:Lower bracket round 2 match 3: ESB vs Y23
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T190000Z
+UID:pandascore-match-1871224@esport-ics
+DTSTART:20261213T190000Z
+DTEND:20261213T211500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Contenders #12 2026 - Playoffs\nWatch: https://kic
+ k.com/cct_cs3
+SUMMARY:Upper Bracket Round 1 Match 8: Haze vs Y23
+URL;VALUE=URI:https://kick.com/cct_cs3
+END:VEVENT
 END:VCALENDAR

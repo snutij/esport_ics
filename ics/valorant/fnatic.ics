@@ -298,6 +298,17 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Playoffs\nWatch: https://www.twit
  ch.tv/redbull
 SUMMARY:Semifinal 1: FNC vs TBD
+URL:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T010000Z
+UID:pandascore-match-1864372@esport-ics
+DTSTART:20261214T010000Z
+DTEND:20261214T044500Z
+CLASS:PUBLIC
+DESCRIPTION:Red Bull Home Ground - 2026 - Playoffs\nWatch: https://www.twit
+ ch.tv/redbull
+SUMMARY:Grand final: FNC vs G2
 URL;VALUE=URI:https://www.twitch.tv/redbull
 END:VEVENT
 END:VCALENDAR
