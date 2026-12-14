@@ -146,6 +146,16 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
  layoffs\nWatch: https://kick.com/dutchboycasts
 SUMMARY:Lower Bracket Semifinal: DEN vs BAR
-URL;VALUE=URI:https://kick.com/dutchboycasts
+URL:https://kick.com/dutchboycasts
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T220000Z
+UID:pandascore-match-1871166@esport-ics
+DTSTART:20261217T220000Z
+DTEND:20261218T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Finals season 52 2026 - P
+ layoffs
+SUMMARY:Semifinal 2: BAR vs IMP
 END:VEVENT
 END:VCALENDAR

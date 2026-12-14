@@ -828,7 +828,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:TS vs Legends Gaming
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261213T180000Z
@@ -839,6 +839,116 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
 SUMMARY:Lower Bracket Round 1 match 1: TS vs Amaru Gaming
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T080000Z
+UID:pandascore-match-1872318@esport-ics
+DTSTART:20261214T080000Z
+DTEND:20261214T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:TS vs 4P
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T150000Z
+UID:pandascore-match-1867093@esport-ics
+DTSTART:20261214T150000Z
+DTEND:20261214T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.twitch.tv/epc_en
+SUMMARY:Lower Bracket Quarterfinal 1: Red John vs TS
 URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T080000Z
+UID:pandascore-match-1872330@esport-ics
+DTSTART:20261217T080000Z
+DTEND:20261217T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:TS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T170000Z
+UID:pandascore-match-1872337@esport-ics
+DTSTART:20261218T170000Z
+DTEND:20261218T191500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Mnsp vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T170000Z
+UID:pandascore-match-1872341@esport-ics
+DTSTART:20261219T170000Z
+DTEND:20261219T191500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Z10 vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T110000Z
+UID:pandascore-match-1872343@esport-ics
+DTSTART:20261220T110000Z
+DTEND:20261220T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:7Hope eSports vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T110000Z
+UID:pandascore-match-1872355@esport-ics
+DTSTART:20261223T110000Z
+DTEND:20261223T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:LVLUP vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T140000Z
+UID:pandascore-match-1872356@esport-ics
+DTSTART:20261223T140000Z
+DTEND:20261223T161500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:YeS vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T110000Z
+UID:pandascore-match-1872359@esport-ics
+DTSTART:20261224T110000Z
+DTEND:20261224T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:MODUS vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T080000Z
+UID:pandascore-match-1872362@esport-ics
+DTSTART:20261225T080000Z
+DTEND:20261225T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:TS.A vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

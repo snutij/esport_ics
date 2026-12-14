@@ -1482,6 +1482,15 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:Decider match: FF vs Noir Verse
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T140000Z
+UID:pandascore-match-1871174@esport-ics
+DTSTART:20261214T140000Z
+DTEND:20261214T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
+SUMMARY:Upper Bracket Round 1 match 3: MZP vs FF
 END:VEVENT
 END:VCALENDAR

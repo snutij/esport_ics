@@ -1047,6 +1047,16 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 2\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 3: IMP vs PV
-URL;VALUE=URI:https://www.twitch.tv/PGL
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T220000Z
+UID:pandascore-match-1871166@esport-ics
+DTSTART:20261217T220000Z
+DTEND:20261218T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Finals season 52 2026 - P
+ layoffs
+SUMMARY:Semifinal 2: BAR vs IMP
 END:VEVENT
 END:VCALENDAR

@@ -486,6 +486,16 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
  layoffs\nWatch: https://kick.com/tris_mara
 SUMMARY:Lower Bracket Quarterfinal 2: TdP vs BAR
-URL;VALUE=URI:https://kick.com/tris_mara
+URL:https://kick.com/tris_mara
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T220000Z
+UID:pandascore-match-1871165@esport-ics
+DTSTART:20261216T220000Z
+DTEND:20261217T001500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - South America Finals season 52 2026 - P
+ layoffs
+SUMMARY:Semifinal 1: DEN vs TdP
 END:VEVENT
 END:VCALENDAR

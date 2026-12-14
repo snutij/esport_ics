@@ -47,7 +47,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
 SUMMARY:Upper Bracket Semifinal 2: Legends Gaming vs V
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261213T190000Z
@@ -58,7 +58,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:KALMY vs V
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261214T160000Z
@@ -81,5 +81,16 @@ DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:Red John vs V
 URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T140000Z
+UID:pandascore-match-1867090@esport-ics
+DTSTART:20261215T140000Z
+DTEND:20261215T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.twitch.tv/epc_en
+SUMMARY:Upper Bracket Final: V vs Z10
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

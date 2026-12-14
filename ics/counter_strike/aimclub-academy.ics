@@ -11,8 +11,10 @@ UID:pandascore-match-1865341@esport-ics
 DTSTART:20261215T100000Z
 DTEND:20261215T104500Z
 CLASS:PUBLIC
-DESCRIPTION:DraculaN - Season 8 2026 - Group D
+DESCRIPTION:DraculaN - Season 8 2026 - Group D\nWatch: https://kick.com/dra
+ culancs
 SUMMARY:BBL vs AA
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261215T133000Z
@@ -20,7 +22,9 @@ UID:pandascore-match-1865342@esport-ics
 DTSTART:20261215T133000Z
 DTEND:20261215T141500Z
 CLASS:PUBLIC
-DESCRIPTION:DraculaN - Season 8 2026 - Group D
+DESCRIPTION:DraculaN - Season 8 2026 - Group D\nWatch: https://kick.com/dra
+ culancs
 SUMMARY:AA vs WBT
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

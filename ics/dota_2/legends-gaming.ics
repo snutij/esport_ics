@@ -102,7 +102,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
 SUMMARY:Upper Bracket Semifinal 2: Legends Gaming vs V
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261213T130000Z
@@ -113,7 +113,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:TS vs Legends Gaming
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261214T130000Z
@@ -125,5 +125,115 @@ DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:PckCp vs Legends Gaming
 URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261214T180000Z
+UID:pandascore-match-1867094@esport-ics
+DTSTART:20261214T180000Z
+DTEND:20261214T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.twitch.tv/epc_en
+SUMMARY:Lower Bracket Quarterfinal 2: Legends Gaming vs TBD
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T110000Z
+UID:pandascore-match-1872323@esport-ics
+DTSTART:20261215T110000Z
+DTEND:20261215T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:7Hope eSports vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T080000Z
+UID:pandascore-match-1872330@esport-ics
+DTSTART:20261217T080000Z
+DTEND:20261217T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:TS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T080000Z
+UID:pandascore-match-1872334@esport-ics
+DTSTART:20261218T080000Z
+DTEND:20261218T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:4P vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T080000Z
+UID:pandascore-match-1872338@esport-ics
+DTSTART:20261219T080000Z
+DTEND:20261219T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:LVLUP vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T080000Z
+UID:pandascore-match-1872342@esport-ics
+DTSTART:20261220T080000Z
+DTEND:20261220T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Mnsp vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T140000Z
+UID:pandascore-match-1872344@esport-ics
+DTSTART:20261220T140000Z
+DTEND:20261220T161500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:YeS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T110000Z
+UID:pandascore-match-1872347@esport-ics
+DTSTART:20261221T110000Z
+DTEND:20261221T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:MODUS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T080000Z
+UID:pandascore-match-1872354@esport-ics
+DTSTART:20261223T080000Z
+DTEND:20261223T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:TS.A vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T170000Z
+UID:pandascore-match-1872361@esport-ics
+DTSTART:20261224T170000Z
+DTEND:20261224T191500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Z10 vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

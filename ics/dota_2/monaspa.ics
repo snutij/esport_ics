@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Monaspa
+SLUG:monaspa
+BEGIN:VEVENT
+DTSTAMP:20261216T080000Z
+UID:pandascore-match-1872326@esport-ics
+DTSTART:20261216T080000Z
+DTEND:20261216T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:TS.A vs Mnsp
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T170000Z
+UID:pandascore-match-1872333@esport-ics
+DTSTART:20261217T170000Z
+DTEND:20261217T191500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Z10 vs Mnsp
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T170000Z
+UID:pandascore-match-1872337@esport-ics
+DTSTART:20261218T170000Z
+DTEND:20261218T191500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Mnsp vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T110000Z
+UID:pandascore-match-1872339@esport-ics
+DTSTART:20261219T110000Z
+DTEND:20261219T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:7Hope eSports vs Mnsp
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T140000Z
+UID:pandascore-match-1872340@esport-ics
+DTSTART:20261219T140000Z
+DTEND:20261219T161500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:YeS vs Mnsp
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T080000Z
+UID:pandascore-match-1872342@esport-ics
+DTSTART:20261220T080000Z
+DTEND:20261220T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Mnsp vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T080000Z
+UID:pandascore-match-1872346@esport-ics
+DTSTART:20261221T080000Z
+DTEND:20261221T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Mnsp vs LVLUP
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T080000Z
+UID:pandascore-match-1872350@esport-ics
+DTSTART:20261222T080000Z
+DTEND:20261222T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Mnsp vs 4P
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T110000Z
+UID:pandascore-match-1872351@esport-ics
+DTSTART:20261222T110000Z
+DTEND:20261222T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:MODUS vs Mnsp
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+END:VCALENDAR

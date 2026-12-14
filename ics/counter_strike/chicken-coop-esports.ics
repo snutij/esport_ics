@@ -434,6 +434,16 @@ CLASS:PUBLIC
 DESCRIPTION:CCT North America - Cup #1 2026 - Playoffs\nWatch: https://kick
  .com/cct_cs7
 SUMMARY:Semifinal 1: VOCA vs CCE
-URL;VALUE=URI:https://kick.com/cct_cs7
+URL:https://kick.com/cct_cs7
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T020000Z
+UID:pandascore-match-1871168@esport-ics
+DTSTART:20261217T020000Z
+DTEND:20261217T041500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - North America Finals season 52 2026 - P
+ layoffs
+SUMMARY:Semifinal 1: VOCA vs CCE
 END:VEVENT
 END:VCALENDAR

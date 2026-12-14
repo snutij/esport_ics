@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group C\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:Winners match: Noir Verse vs GLT
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T113000Z
+UID:pandascore-match-1856460@esport-ics
+DTSTART:20261217T113000Z
+DTEND:20261217T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
+ /kick.com/eplcs_en
+SUMMARY:Round of 16 Match 6: BTF vs GLT
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

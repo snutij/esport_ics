@@ -223,6 +223,24 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Japan - Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_jpn
 SUMMARY:Grand Final: QTD vs MRG
-URL;VALUE=URI:https://www.twitch.tv/valorant_jpn
+URL:https://www.twitch.tv/valorant_jpn
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T080000Z
+UID:pandascore-match-1872247@esport-ics
+DTSTART:20261219T080000Z
+DTEND:20261219T101500Z
+CLASS:PUBLIC
+DESCRIPTION:Gwangju Esports Series - 2026 - Group Stage
+SUMMARY:Gen.G vs QTD
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T080000Z
+UID:pandascore-match-1872249@esport-ics
+DTSTART:20261220T080000Z
+DTEND:20261220T101500Z
+CLASS:PUBLIC
+DESCRIPTION:Gwangju Esports Series - 2026 - Group Stage
+SUMMARY:NS vs QTD
 END:VEVENT
 END:VCALENDAR

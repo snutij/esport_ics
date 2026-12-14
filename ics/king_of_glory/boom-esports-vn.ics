@@ -212,6 +212,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Group Stage\
  nWatch: https://www.youtube.com/watch?v=Alv9qOq57hI
 SUMMARY:Round 4: FW vs BOOM Esports VN
-URL;VALUE=URI:https://www.youtube.com/watch?v=Alv9qOq57hI
+URL:https://www.youtube.com/watch?v=Alv9qOq57hI
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T090000Z
+UID:pandascore-match-1872458@esport-ics
+DTSTART:20261217T090000Z
+DTEND:20261217T124500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
+ tch: https://www.youtube.com/@LienQuanMobileSportsGarena
+SUMMARY:Upper bracket quarterfinal 2: HKA vs BOOM Esports VN
+URL;VALUE=URI:https://www.youtube.com/@LienQuanMobileSportsGarena
 END:VEVENT
 END:VCALENDAR
