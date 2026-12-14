@@ -124,7 +124,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group A\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:PckCp vs Legends Gaming
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261214T180000Z
@@ -134,14 +134,14 @@ DTEND:20261214T201500Z
 CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
-SUMMARY:Lower Bracket Quarterfinal 2: Legends Gaming vs TBD
+SUMMARY:Lower Bracket Quarterfinal 2: Legends Gaming vs 4iki
 URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T110000Z
+DTSTAMP:20261215T080000Z
 UID:pandascore-match-1872323@esport-ics
-DTSTART:20261215T110000Z
-DTEND:20261215T131500Z
+DTSTART:20261215T080000Z
+DTEND:20261215T101500Z
 CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2

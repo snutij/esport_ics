@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CasinOK
+SLUG:casinok
+BEGIN:VEVENT
+DTSTAMP:20261214T160000Z
+UID:pandascore-match-1859707@esport-ics
+DTSTART:20261214T160000Z
+DTEND:20261214T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:COK vs ICxI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T130000Z
+UID:pandascore-match-1867090@esport-ics
+DTSTART:20261215T130000Z
+DTEND:20261215T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.twitch.tv/epc_en
+SUMMARY:Upper Bracket Final: COK vs Z10
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T130000Z
+UID:pandascore-match-1859709@esport-ics
+DTSTART:20261215T130000Z
+DTEND:20261215T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
+ ick.com/epldota_en2
+SUMMARY:Red John vs COK
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+END:VCALENDAR

@@ -102,7 +102,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Group A\nWatch: https://
  kick.com/eplcs_en
 SUMMARY:Decider match: SPE vs LT
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261214T140000Z
@@ -112,6 +112,15 @@ DTEND:20261214T161500Z
 CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
 SUMMARY:Upper Bracket Round 1 match 6: WBT.A vs SPE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T140000Z
+UID:pandascore-match-1871185@esport-ics
+DTSTART:20261215T140000Z
+DTEND:20261215T161500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
+SUMMARY:Lower Bracket Round 1 Match 3: Y.TigeRES vs SPE
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261219T160000Z

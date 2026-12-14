@@ -560,7 +560,7 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:LVLUP vs 4P
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261214T170000Z
@@ -574,10 +574,10 @@ SUMMARY:7Hope eSports vs LVLUP
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T080000Z
+DTSTAMP:20261215T110000Z
 UID:pandascore-match-1872322@esport-ics
-DTSTART:20261215T080000Z
-DTEND:20261215T101500Z
+DTSTART:20261215T110000Z
+DTEND:20261215T131500Z
 CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
