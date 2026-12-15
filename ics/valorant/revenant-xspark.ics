@@ -223,6 +223,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: South Asia - Qualifier 2027 - Playoffs\n
  Watch: https://www.youtube.com/@VALORANTinsa/live
 SUMMARY:Grand Final: RXS vs KRY
-URL;VALUE=URI:https://www.youtube.com/@VALORANTinsa/live
+URL:https://www.youtube.com/@VALORANTinsa/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T080000Z
+UID:pandascore-match-1875597@esport-ics
+DTSTART:20261217T080000Z
+DTEND:20261217T101500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs\n
+ Watch: https://www.twitch.tv/valorant_pacific
+SUMMARY:Upper Bracket Semifinal 1: RXS vs SPE
+URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

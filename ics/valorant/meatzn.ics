@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Oceania - Qualifier 2027 - Playoffs\nWat
  ch: https://www.twitch.tv/wave_oce
 SUMMARY:Grand Final: BON vs MeatZn
-URL;VALUE=URI:https://www.twitch.tv/wave_oce
+URL:https://www.twitch.tv/wave_oce
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T100000Z
+UID:pandascore-match-1875598@esport-ics
+DTSTART:20261217T100000Z
+DTEND:20261217T121500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs\n
+ Watch: https://www.twitch.tv/valorant_pacific
+SUMMARY:Upper Bracket Semifinal 2: KRY vs MeatZn
+URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leon Esports TH
+SLUG:leon-esports-th
+BEGIN:VEVENT
+DTSTAMP:20261218T071000Z
+UID:pandascore-match-1875283@esport-ics
+DTSTART:20261218T071000Z
+DTEND:20261218T075500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:Leon Esports TH vs Aurevia Team
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T091000Z
+UID:pandascore-match-1875285@esport-ics
+DTSTART:20261218T091000Z
+DTEND:20261218T095500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:FUT vs Leon Esports TH
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T111000Z
+UID:pandascore-match-1875287@esport-ics
+DTSTART:20261218T111000Z
+DTEND:20261218T115500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:TEN vs Leon Esports TH
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T141000Z
+UID:pandascore-match-1875290@esport-ics
+DTSTART:20261218T141000Z
+DTEND:20261218T145500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:Leon Esports TH vs DFYG
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+END:VCALENDAR

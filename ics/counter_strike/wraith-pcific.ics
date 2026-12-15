@@ -899,6 +899,15 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
  \nWatch: https://kick.com/mominpk
 SUMMARY:Upper Bracket Quarterfinal 1: FNC vs PCIFIC
-URL;VALUE=URI:https://kick.com/mominpk
+URL:https://kick.com/mominpk
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T180000Z
+UID:pandascore-match-1871190@esport-ics
+DTSTART:20261215T180000Z
+DTEND:20261215T201500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
+SUMMARY:Lower Bracket Round 2 Match 4: PCIFIC vs TBD
 END:VEVENT
 END:VCALENDAR

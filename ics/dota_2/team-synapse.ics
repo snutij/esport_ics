@@ -864,6 +864,17 @@ SUMMARY:Lower Bracket Quarterfinal 1: Red John vs TS
 URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261215T160000Z
+UID:pandascore-match-1867095@esport-ics
+DTSTART:20261215T160000Z
+DTEND:20261215T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.twitch.tv/epc_en
+SUMMARY:Lower Bracket Semifinals: TS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261217T080000Z
 UID:pandascore-match-1872330@esport-ics
 DTSTART:20261217T080000Z

@@ -328,7 +328,16 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
  \nWatch: https://kick.com/dutchboycasts
 SUMMARY:Upper Bracket Quarterfinal 3: WBT.A vs MGC
-URL;VALUE=URI:https://kick.com/dutchboycasts
+URL:https://kick.com/dutchboycasts
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T180000Z
+UID:pandascore-match-1871188@esport-ics
+DTSTART:20261215T180000Z
+DTEND:20261215T201500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
+SUMMARY:Lower Bracket Round 2 Match 2: WBT.A vs TBD
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T090000Z

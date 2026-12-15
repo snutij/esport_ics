@@ -250,6 +250,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_tur
 SUMMARY:Lower Bracket Final: EF vs PCFIC
-URL;VALUE=URI:https://www.twitch.tv/valorant_tur
+URL:https://www.twitch.tv/valorant_tur
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1874451@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T184500Z
+CLASS:PUBLIC
+DESCRIPTION:TESFED Turkish Cup - 2026 - Group A\nWatch: https://www.twitch.
+ tv/tesfed
+SUMMARY:Decider Match: PCFIC vs FF
+URL;VALUE=URI:https://www.twitch.tv/tesfed
 END:VEVENT
 END:VCALENDAR

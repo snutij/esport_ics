@@ -316,6 +316,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Contenders #12 2026 - Playoffs\nWatch: https://kic
  k.com/cct_cs4
 SUMMARY:Upper Bracket Round 1 Match 2: YNG vs 1wing Lab
-URL;VALUE=URI:https://kick.com/cct_cs4
+URL:https://kick.com/cct_cs4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T214500Z
+UID:pandascore-match-1873577@esport-ics
+DTSTART:20261215T214500Z
+DTEND:20261216T000000Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Contenders #12 2026 - Playoffs\nWatch: https://kic
+ k.com/cct_cs3
+SUMMARY:Upper Bracket Quarterfinal 1: DNK vs YNG
+URL;VALUE=URI:https://kick.com/cct_cs3
 END:VEVENT
 END:VCALENDAR

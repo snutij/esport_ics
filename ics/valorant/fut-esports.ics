@@ -400,6 +400,17 @@ SUMMARY:Semifinal 1: FUT vs FF
 URL:https://www.twitch.tv/monsternotebook
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261217T143000Z
+UID:pandascore-match-1874459@esport-ics
+DTSTART:20261217T143000Z
+DTEND:20261217T164500Z
+CLASS:PUBLIC
+DESCRIPTION:TESFED Turkish Cup - 2026 - Playoffs\nWatch: https://www.twitch
+ .tv/tesfed
+SUMMARY:Upper Bracket Semifinal 1: FUT vs TBD
+URL;VALUE=URI:https://www.twitch.tv/tesfed
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261218T100000Z
 UID:pandascore-match-1864400@esport-ics
 DTSTART:20261218T100000Z

@@ -135,7 +135,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
 SUMMARY:Lower Bracket Quarterfinal 2: Legends Gaming vs 4iki
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261215T080000Z
@@ -146,7 +146,18 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:7Hope eSports vs Legends Gaming
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T160000Z
+UID:pandascore-match-1867095@esport-ics
+DTSTART:20261215T160000Z
+DTEND:20261215T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.twitch.tv/epc_en
+SUMMARY:Lower Bracket Semifinals: TS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261217T080000Z

@@ -375,6 +375,15 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Series 7 2026 - Group C\nWatch: https://k
  ick.com/eplcs_en
 SUMMARY:Decider match: aAa vs YN
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T183000Z
+UID:pandascore-match-1875125@esport-ics
+DTSTART:20261215T183000Z
+DTEND:20261215T204500Z
+CLASS:PUBLIC
+DESCRIPTION:ESEA - European Finals season 59 2026 - Playoffs
+SUMMARY:Round 1 match 3: aAa vs IST
 END:VEVENT
 END:VCALENDAR

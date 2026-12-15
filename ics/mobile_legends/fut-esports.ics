@@ -146,6 +146,50 @@ CLASS:PUBLIC
 DESCRIPTION:BetBoom Rise of Legends - Season 11 2026 - Group B\nWatch: http
  s://www.twitch.tv/betboom_esports
 SUMMARY:Aurevia Team vs FUT
-URL;VALUE=URI:https://www.twitch.tv/betboom_esports
+URL:https://www.twitch.tv/betboom_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T061000Z
+UID:pandascore-match-1875282@esport-ics
+DTSTART:20261218T061000Z
+DTEND:20261218T065500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:TEN vs FUT
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T091000Z
+UID:pandascore-match-1875285@esport-ics
+DTSTART:20261218T091000Z
+DTEND:20261218T095500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:FUT vs Leon Esports TH
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T121000Z
+UID:pandascore-match-1875288@esport-ics
+DTSTART:20261218T121000Z
+DTEND:20261218T125500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:FUT vs DFYG
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T151000Z
+UID:pandascore-match-1875291@esport-ics
+DTSTART:20261218T151000Z
+DTEND:20261218T155500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:FUT vs Aurevia Team
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
 END:VEVENT
 END:VCALENDAR

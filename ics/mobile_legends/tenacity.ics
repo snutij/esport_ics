@@ -243,6 +243,50 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Playoffs\nWatch: https://ww
  w.youtube.com/watch?v=_mk-AQvEFFs
 SUMMARY:Upper Bracket Quarterfinal 4: FCON vs TEN
-URL;VALUE=URI:https://www.youtube.com/watch?v=_mk-AQvEFFs
+URL:https://www.youtube.com/watch?v=_mk-AQvEFFs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T061000Z
+UID:pandascore-match-1875282@esport-ics
+DTSTART:20261218T061000Z
+DTEND:20261218T065500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:TEN vs FUT
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T081000Z
+UID:pandascore-match-1875284@esport-ics
+DTSTART:20261218T081000Z
+DTEND:20261218T085500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:TEN vs DFYG
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T111000Z
+UID:pandascore-match-1875287@esport-ics
+DTSTART:20261218T111000Z
+DTEND:20261218T115500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:TEN vs Leon Esports TH
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T131000Z
+UID:pandascore-match-1875289@esport-ics
+DTSTART:20261218T131000Z
+DTEND:20261218T135500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:TEN vs Aurevia Team
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
 END:VEVENT
 END:VCALENDAR

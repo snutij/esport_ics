@@ -47,6 +47,50 @@ CLASS:PUBLIC
 DESCRIPTION:Games of the Future - 2026 - Playoffs\nWatch: https://www.youtu
  be.com/watch?v=ieapIlTZWkc
 SUMMARY:Quarterfinal 2: ONIC vs DFYG
-URL;VALUE=URI:https://www.youtube.com/watch?v=ieapIlTZWkc
+URL:https://www.youtube.com/watch?v=ieapIlTZWkc
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T081000Z
+UID:pandascore-match-1875284@esport-ics
+DTSTART:20261218T081000Z
+DTEND:20261218T085500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:TEN vs DFYG
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T101000Z
+UID:pandascore-match-1875286@esport-ics
+DTSTART:20261218T101000Z
+DTEND:20261218T105500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:Aurevia Team vs DFYG
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T121000Z
+UID:pandascore-match-1875288@esport-ics
+DTSTART:20261218T121000Z
+DTEND:20261218T125500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:FUT vs DFYG
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T141000Z
+UID:pandascore-match-1875290@esport-ics
+DTSTART:20261218T141000Z
+DTEND:20261218T145500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
+ /www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:Leon Esports TH vs DFYG
+URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
 END:VEVENT
 END:VCALENDAR
