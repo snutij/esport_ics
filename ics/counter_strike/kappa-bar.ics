@@ -36,6 +36,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Group A\nWatch: https://www.twitch.tv/fr
  agbite
 SUMMARY:SKR vs KAPPA
+URL:https://www.twitch.tv/fragbite
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T150000Z
+UID:pandascore-match-1865078@esport-ics
+DTSTART:20261217T150000Z
+DTEND:20261217T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Cupen - 2026 - Group A\nWatch: https://www.twitch.tv/fr
+ agbite
+SUMMARY:Decider match: KAPPA vs TBD
 URL;VALUE=URI:https://www.twitch.tv/fragbite
 END:VEVENT
 END:VCALENDAR

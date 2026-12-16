@@ -631,6 +631,17 @@ CLASS:PUBLIC
 DESCRIPTION:DraculaN - Season 8 2026 - Playoffs\nWatch: https://kick.com/dr
  aculancsd
 SUMMARY:Upper Bracket Round 1 match 1: ICE vs PURE
-URL;VALUE=URI:https://kick.com/draculancsd
+URL:https://kick.com/draculancsd
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T153000Z
+UID:pandascore-match-1865419@esport-ics
+DTSTART:20261217T153000Z
+DTEND:20261217T174500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Playoffs\nWatch: https://kick.com/dr
+ aculancs
+SUMMARY:Lower Bracket Round 1 match 1: PURE vs HOTU
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

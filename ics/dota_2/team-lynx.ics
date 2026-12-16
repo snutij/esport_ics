@@ -1365,17 +1365,6 @@ SUMMARY:Legends Gaming vs LYNX
 URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261216T180000Z
-UID:pandascore-match-1876573@esport-ics
-DTSTART:20261216T180000Z
-DTEND:20261216T201500Z
-CLASS:PUBLIC
-DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
- epldota_en2
-SUMMARY:COK vs LYNX
-URL;VALUE=URI:https://kick.com/epldota_en2
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261218T190000Z
 UID:pandascore-match-1876578@esport-ics
 DTSTART:20261218T190000Z
@@ -1407,6 +1396,17 @@ DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:TS vs LYNX
 URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T130000Z
+UID:pandascore-match-1876573@esport-ics
+DTSTART:20261220T130000Z
+DTEND:20261220T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:COK vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T130000Z

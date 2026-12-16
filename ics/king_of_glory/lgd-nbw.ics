@@ -487,6 +487,61 @@ CLASS:PUBLIC
 DESCRIPTION:King Pro League - Grand Finals 2026 - Playoffs\nWatch: https://
  live.bilibili.com/21144080
 SUMMARY:Lower Bracket Semifinal: TTG vs LGD
-URL;VALUE=URI:https://live.bilibili.com/21144080
+URL:https://live.bilibili.com/21144080
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T090000Z
+UID:pandascore-match-1878572@esport-ics
+DTSTART:20270102T090000Z
+DTEND:20270102T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:LGD vs WB
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270106T060000Z
+UID:pandascore-match-1878574@esport-ics
+DTSTART:20270106T060000Z
+DTEND:20270106T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:LGD vs RW
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270110T120000Z
+UID:pandascore-match-1878578@esport-ics
+DTSTART:20270110T120000Z
+DTEND:20270110T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:WOL vs LGD
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270113T060000Z
+UID:pandascore-match-1878579@esport-ics
+DTSTART:20270113T060000Z
+DTEND:20270113T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:LGD vs EDG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T060000Z
+UID:pandascore-match-1878581@esport-ics
+DTSTART:20270115T060000Z
+DTEND:20270115T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:LGD vs UUG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
 END:VEVENT
 END:VCALENDAR

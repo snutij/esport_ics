@@ -454,6 +454,61 @@ CLASS:PUBLIC
 DESCRIPTION:KPL Growth League - Summer 2026 - Playoffs\nWatch: https://weib
  o.com/6723122187
 SUMMARY:Grand final: UUG vs Q9
-URL;VALUE=URI:https://weibo.com/6723122187
+URL:https://weibo.com/6723122187
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T090000Z
+UID:pandascore-match-1878586@esport-ics
+DTSTART:20261231T090000Z
+DTEND:20261231T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Q9 vs DRG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T090000Z
+UID:pandascore-match-1878591@esport-ics
+DTSTART:20270107T090000Z
+DTEND:20270107T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:DYG vs Q9
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270110T090000Z
+UID:pandascore-match-1878594@esport-ics
+DTSTART:20270110T090000Z
+DTEND:20270110T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Q9 vs WE
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270113T120000Z
+UID:pandascore-match-1878595@esport-ics
+DTSTART:20270113T120000Z
+DTEND:20270113T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Q9 vs KSG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T090000Z
+UID:pandascore-match-1878596@esport-ics
+DTSTART:20270115T090000Z
+DTEND:20270115T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Hero vs Q9
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
 END:VEVENT
 END:VCALENDAR

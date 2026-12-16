@@ -223,6 +223,61 @@ CLASS:PUBLIC
 DESCRIPTION:King Pro League - Summer 2026 - Stage 2 Group B\nWatch: https:/
  /live.bilibili.com/21144080
 SUMMARY:DYG vs WE
-URL;VALUE=URI:https://live.bilibili.com/21144080
+URL:https://live.bilibili.com/21144080
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T060000Z
+UID:pandascore-match-1878599@esport-ics
+DTSTART:20261230T060000Z
+DTEND:20261230T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:WE vs DYG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T060000Z
+UID:pandascore-match-1878587@esport-ics
+DTSTART:20270101T060000Z
+DTEND:20270101T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Hero vs WE
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270108T090000Z
+UID:pandascore-match-1878593@esport-ics
+DTSTART:20270108T090000Z
+DTEND:20270108T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:KSG vs WE
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270110T090000Z
+UID:pandascore-match-1878594@esport-ics
+DTSTART:20270110T090000Z
+DTEND:20270110T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Q9 vs WE
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270116T060000Z
+UID:pandascore-match-1878597@esport-ics
+DTSTART:20270116T060000Z
+DTEND:20270116T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:DRG vs WE
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
 END:VEVENT
 END:VCALENDAR

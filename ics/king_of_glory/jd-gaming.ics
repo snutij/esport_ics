@@ -498,6 +498,61 @@ CLASS:PUBLIC
 DESCRIPTION:King Pro League - Grand Finals 2026 - Playoffs\nWatch: https://
  live.bilibili.com/21144080
 SUMMARY:Grand Final: JDG vs WB
-URL;VALUE=URI:https://live.bilibili.com/21144080
+URL:https://live.bilibili.com/21144080
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T120000Z
+UID:pandascore-match-1878551@esport-ics
+DTSTART:20261231T120000Z
+DTEND:20261231T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:JDG vs ESP
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T120000Z
+UID:pandascore-match-1878553@esport-ics
+DTSTART:20270102T120000Z
+DTEND:20270102T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:JDG vs AG.SP
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T120000Z
+UID:pandascore-match-1878556@esport-ics
+DTSTART:20270107T120000Z
+DTEND:20270107T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:JDG vs TES.A
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270109T090000Z
+UID:pandascore-match-1878557@esport-ics
+DTSTART:20270109T090000Z
+DTEND:20270109T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:JDG vs RNG.M
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T120000Z
+UID:pandascore-match-1878561@esport-ics
+DTSTART:20270114T120000Z
+DTEND:20270114T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:JDG vs TTG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
 END:VEVENT
 END:VCALENDAR

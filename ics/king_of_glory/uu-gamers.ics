@@ -443,6 +443,61 @@ CLASS:PUBLIC
 DESCRIPTION:King Pro League - Spring 2027 - Promotion\nWatch: https://www.y
  outube.com/watch?v=TJ7cFZdLJ2Y
 SUMMARY:Grand Final: UUG vs SYG
-URL;VALUE=URI:https://www.youtube.com/watch?v=TJ7cFZdLJ2Y
+URL:https://www.youtube.com/watch?v=TJ7cFZdLJ2Y
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T060000Z
+UID:pandascore-match-1878570@esport-ics
+DTSTART:20261231T060000Z
+DTEND:20261231T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:EDG vs UUG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T120000Z
+UID:pandascore-match-1878573@esport-ics
+DTSTART:20270103T120000Z
+DTEND:20270103T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:WOL vs UUG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T060000Z
+UID:pandascore-match-1878575@esport-ics
+DTSTART:20270107T060000Z
+DTEND:20270107T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:WB vs UUG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270113T090000Z
+UID:pandascore-match-1878580@esport-ics
+DTSTART:20270113T090000Z
+DTEND:20270113T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:RW vs UUG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T060000Z
+UID:pandascore-match-1878581@esport-ics
+DTSTART:20270115T060000Z
+DTEND:20270115T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 2\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:LGD vs UUG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
 END:VEVENT
 END:VCALENDAR

@@ -25,7 +25,7 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Contenders #12 2026 - Playoffs\nWatch: https://kic
  k.com/cct_cs7
 SUMMARY:Lower Bracket Round 1 Match 2: Borealis vs BoysBand
-URL;VALUE=URI:https://kick.com/cct_cs7
+URL:https://kick.com/cct_cs7
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261217T183000Z
@@ -34,6 +34,6 @@ DTSTART:20261217T183000Z
 DTEND:20261217T204500Z
 CLASS:PUBLIC
 DESCRIPTION:ESEA - European Finals season 59 2026 - Playoffs
-SUMMARY:Round 3 match 1: Borealis vs TBD
+SUMMARY:Round 3 match 1: Borealis vs GG
 END:VEVENT
 END:VCALENDAR

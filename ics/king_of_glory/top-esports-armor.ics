@@ -410,6 +410,61 @@ CLASS:PUBLIC
 DESCRIPTION:King Pro League - Grand Finals 2026 - Playoffs\nWatch: https://
  live.bilibili.com/21144080
 SUMMARY:Lower Bracket Round 1 Match 1: TTG vs TES.A
-URL;VALUE=URI:https://live.bilibili.com/21144080
+URL:https://live.bilibili.com/21144080
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T090000Z
+UID:pandascore-match-1878550@esport-ics
+DTSTART:20261230T090000Z
+DTEND:20261230T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:AG.SP vs TES.A
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T120000Z
+UID:pandascore-match-1878556@esport-ics
+DTSTART:20270107T120000Z
+DTEND:20270107T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:JDG vs TES.A
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270110T060000Z
+UID:pandascore-match-1878559@esport-ics
+DTSTART:20270110T060000Z
+DTEND:20270110T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:ESP vs TES.A
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T060000Z
+UID:pandascore-match-1878560@esport-ics
+DTSTART:20270114T060000Z
+DTEND:20270114T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:TES.A vs RNG.M
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T090000Z
+UID:pandascore-match-1878563@esport-ics
+DTSTART:20270117T090000Z
+DTEND:20270117T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:TTG vs TES.A
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
 END:VEVENT
 END:VCALENDAR

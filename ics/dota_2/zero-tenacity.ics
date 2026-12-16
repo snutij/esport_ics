@@ -1432,17 +1432,6 @@ SUMMARY:HULIGANI vs Z10
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T170000Z
-UID:pandascore-match-1872333@esport-ics
-DTSTART:20261217T170000Z
-DTEND:20261217T191500Z
-CLASS:PUBLIC
-DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
- itch.tv/cisdota2
-SUMMARY:Z10 vs Mnsp
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261218T110000Z
 UID:pandascore-match-1872335@esport-ics
 DTSTART:20261218T110000Z
@@ -1517,6 +1506,17 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:Z10 vs TS.A
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T110000Z
+UID:pandascore-match-1872333@esport-ics
+DTSTART:20261222T110000Z
+DTEND:20261222T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Z10 vs Mnsp
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT

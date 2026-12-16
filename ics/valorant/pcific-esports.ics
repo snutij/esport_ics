@@ -264,6 +264,17 @@ SUMMARY:Decider Match: PCFIC vs FF
 URL:https://www.twitch.tv/tesfed
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261217T173000Z
+UID:pandascore-match-1874460@esport-ics
+DTSTART:20261217T173000Z
+DTEND:20261217T194500Z
+CLASS:PUBLIC
+DESCRIPTION:TESFED Turkish Cup - 2026 - Playoffs\nWatch: https://www.twitch
+ .tv/tesfed
+SUMMARY:Upper Bracket Semifinal 2: BBL vs PCFIC
+URL;VALUE=URI:https://www.twitch.tv/tesfed
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261220T150000Z
 UID:pandascore-match-1877215@esport-ics
 DTSTART:20261220T150000Z

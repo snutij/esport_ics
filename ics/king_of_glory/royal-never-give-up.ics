@@ -179,6 +179,61 @@ CLASS:PUBLIC
 DESCRIPTION:King Pro League - Summer 2026 - Seat Decider\nWatch: https://li
  ve.bilibili.com/21144080
 SUMMARY:Group A vs Group B: EDG vs RNG.M
-URL;VALUE=URI:https://live.bilibili.com/21144080
+URL:https://live.bilibili.com/21144080
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T120000Z
+UID:pandascore-match-1878552@esport-ics
+DTSTART:20270101T120000Z
+DTEND:20270101T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:TTG vs RNG.M
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270106T090000Z
+UID:pandascore-match-1878555@esport-ics
+DTSTART:20270106T090000Z
+DTEND:20270106T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:RNG.M vs ESP
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270109T090000Z
+UID:pandascore-match-1878557@esport-ics
+DTSTART:20270109T090000Z
+DTEND:20270109T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:JDG vs RNG.M
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T060000Z
+UID:pandascore-match-1878560@esport-ics
+DTSTART:20270114T060000Z
+DTEND:20270114T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:TES.A vs RNG.M
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T120000Z
+UID:pandascore-match-1878564@esport-ics
+DTSTART:20270117T120000Z
+DTEND:20270117T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 1\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:AG.SP vs RNG.M
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
 END:VEVENT
 END:VCALENDAR
