@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ghosts
+X-WR-CALNAME:Ghosts
 SLUG:ghosts
 BEGIN:VEVENT
 DTSTAMP:20260405T173000Z
@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCL - Türkiye: Birlik Stage 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/valorant_tur
 SUMMARY:GOS vs FUT.A
-URL;VALUE=URI:https://www.twitch.tv/valorant_tur
+URL:https://www.twitch.tv/valorant_tur
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1877216@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs\nWat
+ ch: https://www.twitch.tv/SpikeseriesTR
+SUMMARY:Lower Bracket Quarterfinals 1: MISA vs GOS
+URL;VALUE=URI:https://www.twitch.tv/SpikeseriesTR
 END:VEVENT
 END:VCALENDAR

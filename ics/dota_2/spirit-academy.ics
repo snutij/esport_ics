@@ -1051,7 +1051,7 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:TS.A vs LVLUP
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T080000Z
@@ -1076,6 +1076,28 @@ SUMMARY:7Hope eSports vs TS.A
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261219T160000Z
+UID:pandascore-match-1876593@esport-ics
+DTSTART:20261219T160000Z
+DTEND:20261219T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:TS.A vs DB
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T190000Z
+UID:pandascore-match-1876595@esport-ics
+DTSTART:20261220T190000Z
+DTEND:20261220T211500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:TS.A vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261221T170000Z
 UID:pandascore-match-1872349@esport-ics
 DTSTART:20261221T170000Z
@@ -1085,6 +1107,28 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:Z10 vs TS.A
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T190000Z
+UID:pandascore-match-1876597@esport-ics
+DTSTART:20261221T190000Z
+DTEND:20261221T211500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:TS.A vs ICxI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T100000Z
+UID:pandascore-match-1876598@esport-ics
+DTSTART:20261222T100000Z
+DTEND:20261222T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:YeS vs TS.A
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261222T140000Z
@@ -1107,6 +1151,17 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:TS.A vs Legends Gaming
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T100000Z
+UID:pandascore-match-1876601@esport-ics
+DTSTART:20261223T100000Z
+DTEND:20261223T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:KALMY vs TS.A
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261224T080000Z

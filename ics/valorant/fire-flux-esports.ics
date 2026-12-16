@@ -311,4 +311,15 @@ DESCRIPTION:TESFED Turkish Cup - 2026 - Group A\nWatch: https://www.twitch.
 SUMMARY:Decider Match: PCFIC vs FF
 URL;VALUE=URI:https://www.twitch.tv/tesfed
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T173000Z
+UID:pandascore-match-1877217@esport-ics
+DTSTART:20261216T173000Z
+DTEND:20261216T194500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs\nWat
+ ch: https://www.twitch.tv/SpikeseriesTR
+SUMMARY:Lower Bracket Quarterfinals 2: FF vs Snake Team
+URL;VALUE=URI:https://www.twitch.tv/SpikeseriesTR
+END:VEVENT
 END:VCALENDAR

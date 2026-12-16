@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Snake Team
+SLUG:snake-team
+BEGIN:VEVENT
+DTSTAMP:20261216T173000Z
+UID:pandascore-match-1877217@esport-ics
+DTSTART:20261216T173000Z
+DTEND:20261216T194500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs\nWat
+ ch: https://www.twitch.tv/SpikeseriesTR
+SUMMARY:Lower Bracket Quarterfinals 2: FF vs Snake Team
+URL;VALUE=URI:https://www.twitch.tv/SpikeseriesTR
+END:VEVENT
+END:VCALENDAR

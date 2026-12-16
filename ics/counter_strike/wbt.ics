@@ -563,7 +563,7 @@ CLASS:PUBLIC
 DESCRIPTION:DraculaN - Season 8 2026 - Group D\nWatch: https://kick.com/dra
  culancs
 SUMMARY:AA vs WBT
-URL;VALUE=URI:https://kick.com/draculancs
+URL:https://kick.com/draculancs
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261215T170000Z
@@ -574,6 +574,17 @@ CLASS:PUBLIC
 DESCRIPTION:DraculaN - Season 8 2026 - Group D\nWatch: https://kick.com/dra
  culancs
 SUMMARY:BBL vs WBT
+URL:https://kick.com/draculancs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T120000Z
+UID:pandascore-match-1865344@esport-ics
+DTSTART:20261216T120000Z
+DTEND:20261216T141500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Group D\nWatch: https://kick.com/dra
+ culancs
+SUMMARY:Decider match: WBT vs AA
 URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

@@ -470,7 +470,7 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:MODUS vs 4P
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T110000Z
@@ -484,6 +484,17 @@ SUMMARY:7Hope eSports vs MODUS
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261216T190000Z
+UID:pandascore-match-1876588@esport-ics
+DTSTART:20261216T190000Z
+DTEND:20261216T211500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:DB vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261217T110000Z
 UID:pandascore-match-1872331@esport-ics
 DTSTART:20261217T110000Z
@@ -493,6 +504,17 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:YeS vs MODUS
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T190000Z
+UID:pandascore-match-1876595@esport-ics
+DTSTART:20261220T190000Z
+DTEND:20261220T211500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:TS.A vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T110000Z
@@ -506,6 +528,17 @@ SUMMARY:MODUS vs Legends Gaming
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261221T160000Z
+UID:pandascore-match-1876596@esport-ics
+DTSTART:20261221T160000Z
+DTEND:20261221T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:YeS vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261222T110000Z
 UID:pandascore-match-1872351@esport-ics
 DTSTART:20261222T110000Z
@@ -515,6 +548,28 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:MODUS vs Mnsp
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T130000Z
+UID:pandascore-match-1876599@esport-ics
+DTSTART:20261222T130000Z
+DTEND:20261222T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:MODUS vs KALMY
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T130000Z
+UID:pandascore-match-1876602@esport-ics
+DTSTART:20261223T130000Z
+DTEND:20261223T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:ICxI vs MODUS
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261223T170000Z

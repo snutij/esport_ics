@@ -25,7 +25,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:COK vs ICxI
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261215T190000Z
@@ -36,6 +36,72 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:Red John vs COK
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T160000Z
+UID:pandascore-match-1876573@esport-ics
+DTSTART:20261216T160000Z
+DTEND:20261216T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:COK vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T160000Z
+UID:pandascore-match-1867097@esport-ics
+DTSTART:20261216T160000Z
+DTEND:20261216T194500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.twitch.tv/epc_en
+SUMMARY:Grand Final: COK vs TBD
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T100000Z
+UID:pandascore-match-1876576@esport-ics
+DTSTART:20261218T100000Z
+DTEND:20261218T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:TS vs COK
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T160000Z
+UID:pandascore-match-1876582@esport-ics
+DTSTART:20261220T160000Z
+DTEND:20261220T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:HULIGANI vs COK
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T100000Z
+UID:pandascore-match-1876583@esport-ics
+DTSTART:20261221T100000Z
+DTEND:20261221T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:CH vs COK
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T190000Z
+UID:pandascore-match-1876585@esport-ics
+DTSTART:20261222T190000Z
+DTEND:20261222T211500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:COK vs Z10
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

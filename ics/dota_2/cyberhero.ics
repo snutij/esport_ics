@@ -487,6 +487,61 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2ember
 SUMMARY:Round 6: Xtreme vs CH
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2ember
+URL:https://www.twitch.tv/esl_dota2ember
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T130000Z
+UID:pandascore-match-1876572@esport-ics
+DTSTART:20261216T130000Z
+DTEND:20261216T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:TS vs CH
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T130000Z
+UID:pandascore-match-1876574@esport-ics
+DTSTART:20261217T130000Z
+DTEND:20261217T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:Z10 vs CH
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T160000Z
+UID:pandascore-match-1876577@esport-ics
+DTSTART:20261218T160000Z
+DTEND:20261218T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:CH vs HULIGANI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T190000Z
+UID:pandascore-match-1876580@esport-ics
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:LYNX vs CH
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T100000Z
+UID:pandascore-match-1876583@esport-ics
+DTSTART:20261221T100000Z
+DTEND:20261221T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:CH vs COK
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

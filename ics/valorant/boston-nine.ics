@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:TESFED Turkish Cup - 2026 - Group B\nWatch: https://www.twitch.
  tv/tesfed
 SUMMARY:EF vs BN
+URL:https://www.twitch.tv/tesfed
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1874458@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T184500Z
+CLASS:PUBLIC
+DESCRIPTION:TESFED Turkish Cup - 2026 - Group B\nWatch: https://www.twitch.
+ tv/tesfed
+SUMMARY:Decider Match: EF vs BN
 URL;VALUE=URI:https://www.twitch.tv/tesfed
 END:VEVENT
 END:VCALENDAR

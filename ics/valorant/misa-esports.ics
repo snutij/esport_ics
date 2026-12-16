@@ -355,6 +355,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Group A\nWatch:
   https://www.twitch.tv/valorant_tur
 SUMMARY:Elimination match: MISA vs FF
-URL;VALUE=URI:https://www.twitch.tv/valorant_tur
+URL:https://www.twitch.tv/valorant_tur
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T150000Z
+UID:pandascore-match-1877216@esport-ics
+DTSTART:20261216T150000Z
+DTEND:20261216T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs\nWat
+ ch: https://www.twitch.tv/SpikeseriesTR
+SUMMARY:Lower Bracket Quarterfinals 1: MISA vs GOS
+URL;VALUE=URI:https://www.twitch.tv/SpikeseriesTR
 END:VEVENT
 END:VCALENDAR

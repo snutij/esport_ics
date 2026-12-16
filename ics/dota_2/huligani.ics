@@ -465,6 +465,61 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2storm
 SUMMARY:Round 6: HULIGANI vs LEGION
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2storm
+URL:https://www.twitch.tv/esl_dota2storm
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T100000Z
+UID:pandascore-match-1876571@esport-ics
+DTSTART:20261216T100000Z
+DTEND:20261216T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:HULIGANI vs TS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T160000Z
+UID:pandascore-match-1876575@esport-ics
+DTSTART:20261217T160000Z
+DTEND:20261217T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:HULIGANI vs Z10
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T160000Z
+UID:pandascore-match-1876577@esport-ics
+DTSTART:20261218T160000Z
+DTEND:20261218T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:CH vs HULIGANI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T160000Z
+UID:pandascore-match-1876582@esport-ics
+DTSTART:20261220T160000Z
+DTEND:20261220T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:HULIGANI vs COK
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T130000Z
+UID:pandascore-match-1876584@esport-ics
+DTSTART:20261221T130000Z
+DTEND:20261221T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:LYNX vs HULIGANI
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

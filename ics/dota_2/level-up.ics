@@ -593,18 +593,7 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:TS.A vs LVLUP
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261216T140000Z
-UID:pandascore-match-1872328@esport-ics
-DTSTART:20261216T140000Z
-DTEND:20261216T161500Z
-CLASS:PUBLIC
-DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
- itch.tv/cisdota2
-SUMMARY:YeS vs LVLUP
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261219T080000Z
@@ -648,6 +637,17 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:LVLUP vs TS
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T110000Z
+UID:pandascore-match-1872328@esport-ics
+DTSTART:20261225T110000Z
+DTEND:20261225T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:YeS vs LVLUP
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

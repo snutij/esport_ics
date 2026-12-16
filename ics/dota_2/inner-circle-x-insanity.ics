@@ -760,6 +760,61 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Play-In season 4 2026 - Group B\nWatch: https://k
  ick.com/epldota_en2
 SUMMARY:COK vs ICxI
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T100000Z
+UID:pandascore-match-1876589@esport-ics
+DTSTART:20261217T100000Z
+DTEND:20261217T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:KALMY vs ICxI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T130000Z
+UID:pandascore-match-1876591@esport-ics
+DTSTART:20261218T130000Z
+DTEND:20261218T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:ICxI vs DB
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T100000Z
+UID:pandascore-match-1876594@esport-ics
+DTSTART:20261220T100000Z
+DTEND:20261220T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:ICxI vs YeS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T190000Z
+UID:pandascore-match-1876597@esport-ics
+DTSTART:20261221T190000Z
+DTEND:20261221T211500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:TS.A vs ICxI
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T130000Z
+UID:pandascore-match-1876602@esport-ics
+DTSTART:20261223T130000Z
+DTEND:20261223T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:ICxI vs MODUS
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR
