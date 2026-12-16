@@ -40,17 +40,6 @@ URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T160000Z
-UID:pandascore-match-1876573@esport-ics
-DTSTART:20261216T160000Z
-DTEND:20261216T181500Z
-CLASS:PUBLIC
-DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
- epldota_en2
-SUMMARY:COK vs LYNX
-URL;VALUE=URI:https://kick.com/epldota_en2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261216T160000Z
 UID:pandascore-match-1867097@esport-ics
 DTSTART:20261216T160000Z
 DTEND:20261216T194500Z
@@ -58,7 +47,18 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
 SUMMARY:Grand Final: COK vs TBD
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T180000Z
+UID:pandascore-match-1876573@esport-ics
+DTSTART:20261216T180000Z
+DTEND:20261216T201500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:COK vs LYNX
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T100000Z

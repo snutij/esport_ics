@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LA FALCONETA
+SLUG:la-falconeta
+BEGIN:VEVENT
+DTSTAMP:20261219T160000Z
+UID:pandascore-match-1871769@esport-ics
+DTSTART:20261219T160000Z
+DTEND:20261219T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Punto Gamers Cup - Season 2 2026 - Playoffs\nWatch: https://www
+ .twitch.tv/puntogamers_
+SUMMARY:Upper Bracket Semifinal 1: 9z vs LFC
+URL;VALUE=URI:https://www.twitch.tv/puntogamers_
+END:VEVENT
+END:VCALENDAR

@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Group B\nWatch: https://www.twitch.tv/fr
  agbite
 SUMMARY:EYE vs BRBS
+URL:https://www.twitch.tv/fragbite
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T120000Z
+UID:pandascore-match-1865086@esport-ics
+DTSTART:20261217T120000Z
+DTEND:20261217T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Cupen - 2026 - Group B\nWatch: https://www.twitch.tv/fr
+ agbite
+SUMMARY:Elimination match: BRBS vs LILMIX
 URL;VALUE=URI:https://www.twitch.tv/fragbite
 END:VEVENT
 END:VCALENDAR

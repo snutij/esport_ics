@@ -875,17 +875,6 @@ SUMMARY:Lower Bracket Semifinals: TS vs Legends Gaming
 URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261216T100000Z
-UID:pandascore-match-1876571@esport-ics
-DTSTART:20261216T100000Z
-DTEND:20261216T121500Z
-CLASS:PUBLIC
-DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
- epldota_en2
-SUMMARY:HULIGANI vs TS
-URL;VALUE=URI:https://kick.com/epldota_en2
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261216T120000Z
 UID:pandascore-match-1867096@esport-ics
 DTSTART:20261216T120000Z
@@ -894,7 +883,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
 SUMMARY:Lower Bracket Final: Z10 vs TS
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T130000Z
@@ -905,7 +894,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:TS vs CH
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261217T080000Z
@@ -982,7 +971,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:TS vs LYNX
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261223T110000Z
@@ -1005,6 +994,17 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:YeS vs TS
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T160000Z
+UID:pandascore-match-1876571@esport-ics
+DTSTART:20261223T160000Z
+DTEND:20261223T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:HULIGANI vs TS
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261224T110000Z

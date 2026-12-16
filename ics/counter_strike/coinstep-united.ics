@@ -74,6 +74,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Group A\nWatch: https://www.twitch.tv/fr
  agbite
 SUMMARY:ALL vs Coinstep United
+URL:https://www.twitch.tv/fragbite
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T090000Z
+UID:pandascore-match-1865077@esport-ics
+DTSTART:20261217T090000Z
+DTEND:20261217T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Cupen - 2026 - Group A\nWatch: https://www.twitch.tv/fr
+ agbite
+SUMMARY:Elimination match: Coinstep United vs SKR
 URL;VALUE=URI:https://www.twitch.tv/fragbite
 END:VEVENT
 END:VCALENDAR

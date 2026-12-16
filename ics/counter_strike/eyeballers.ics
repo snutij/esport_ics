@@ -740,6 +740,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Group B\nWatch: https://www.twitch.tv/fr
  agbite
 SUMMARY:EYE vs BRBS
+URL:https://www.twitch.tv/fragbite
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T190000Z
+UID:pandascore-match-1865085@esport-ics
+DTSTART:20261216T190000Z
+DTEND:20261216T211500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Cupen - 2026 - Group B\nWatch: https://www.twitch.tv/fr
+ agbite
+SUMMARY:Winners match: EYE vs JS
 URL;VALUE=URI:https://www.twitch.tv/fragbite
 END:VEVENT
 END:VCALENDAR

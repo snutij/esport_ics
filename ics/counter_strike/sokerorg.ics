@@ -434,7 +434,7 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Group A\nWatch: https://www.twitch.tv/fr
  agbite
 SUMMARY:SKR vs KAPPA
-URL;VALUE=URI:https://www.twitch.tv/fragbite
+URL:https://www.twitch.tv/fragbite
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T140000Z
@@ -444,5 +444,25 @@ DTEND:20261216T161500Z
 CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
 SUMMARY:Lower Bracket Round 3 Match 2: SKR vs PCIFIC
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261216T180000Z
+UID:pandascore-match-1871196@esport-ics
+DTSTART:20261216T180000Z
+DTEND:20261216T201500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - Europe Finals season 52 2026 - Playoffs
+SUMMARY:Lower Bracket Quarterfinal 2: NEM vs SKR
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T090000Z
+UID:pandascore-match-1865077@esport-ics
+DTSTART:20261217T090000Z
+DTEND:20261217T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Cupen - 2026 - Group A\nWatch: https://www.twitch.tv/fr
+ agbite
+SUMMARY:Elimination match: Coinstep United vs SKR
+URL;VALUE=URI:https://www.twitch.tv/fragbite
 END:VEVENT
 END:VCALENDAR
