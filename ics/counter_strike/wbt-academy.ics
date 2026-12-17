@@ -348,7 +348,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
  ww.twitch.tv/roman
 SUMMARY:NXT vs WBT.A
-URL;VALUE=URI:https://www.twitch.tv/roman
+URL:https://www.twitch.tv/roman
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T101500Z
@@ -359,7 +359,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
  ww.twitch.tv/roman
 SUMMARY:WBT.A vs ZOTIX
-URL;VALUE=URI:https://www.twitch.tv/roman
+URL:https://www.twitch.tv/roman
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T113000Z
@@ -370,7 +370,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
  ww.twitch.tv/roman
 SUMMARY:WBT.A vs ASTR
-URL;VALUE=URI:https://www.twitch.tv/roman
+URL:https://www.twitch.tv/roman
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T124500Z
@@ -381,7 +381,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
  ww.twitch.tv/roman
 SUMMARY:REV vs WBT.A
-URL;VALUE=URI:https://www.twitch.tv/roman
+URL:https://www.twitch.tv/roman
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T140000Z
@@ -401,6 +401,17 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group A\nWatch: https://w
  ww.twitch.tv/roman
 SUMMARY:LC vs WBT.A
+URL:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T140000Z
+UID:pandascore-match-1865616@esport-ics
+DTSTART:20261217T140000Z
+DTEND:20261217T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/roman
+SUMMARY:Upper bracket quarterfinal 2: WBT.A vs BIG.A
 URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR

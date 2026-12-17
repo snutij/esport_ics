@@ -111,7 +111,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
  ww.twitch.tv/tavarescs2
 SUMMARY:ABT vs BIG.A
-URL;VALUE=URI:https://www.twitch.tv/tavarescs2
+URL:https://www.twitch.tv/tavarescs2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T193000Z
@@ -122,7 +122,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
  ww.twitch.tv/roman
 SUMMARY:RBLS vs ABT
-URL;VALUE=URI:https://www.twitch.tv/roman
+URL:https://www.twitch.tv/roman
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T204500Z
@@ -142,6 +142,17 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
  ww.twitch.tv/oguitcho
 SUMMARY:ABT vs SFE
-URL;VALUE=URI:https://www.twitch.tv/oguitcho
+URL:https://www.twitch.tv/oguitcho
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T110000Z
+UID:pandascore-match-1865618@esport-ics
+DTSTART:20261217T110000Z
+DTEND:20261217T131500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/roman
+SUMMARY:Upper bracket quarterfinal 4: SAW vs ABT
+URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR

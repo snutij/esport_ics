@@ -1051,7 +1051,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
  ww.twitch.tv/roman
 SUMMARY:RBLS vs BIG.A
-URL;VALUE=URI:https://www.twitch.tv/roman
+URL:https://www.twitch.tv/roman
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T191500Z
@@ -1062,7 +1062,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
  ww.twitch.tv/tavarescs2
 SUMMARY:ABT vs BIG.A
-URL;VALUE=URI:https://www.twitch.tv/tavarescs2
+URL:https://www.twitch.tv/tavarescs2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T193000Z
@@ -1073,7 +1073,7 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://w
  ww.twitch.tv/tavarescs2
 SUMMARY:FCF vs BIG.A
-URL;VALUE=URI:https://www.twitch.tv/tavarescs2
+URL:https://www.twitch.tv/tavarescs2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261216T204500Z
@@ -1084,6 +1084,17 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Group B\nWatch: https://k
  ick.com/cryck
 SUMMARY:BIG.A vs SFE
-URL;VALUE=URI:https://kick.com/cryck
+URL:https://kick.com/cryck
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T140000Z
+UID:pandascore-match-1865616@esport-ics
+DTSTART:20261217T140000Z
+DTEND:20261217T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/roman
+SUMMARY:Upper bracket quarterfinal 2: WBT.A vs BIG.A
+URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR
