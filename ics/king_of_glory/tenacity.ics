@@ -399,6 +399,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
  tch: https://www.youtube.com/watch?v=NKX4waZaZtQ
 SUMMARY:Upper bracket quarterfinal 1: ANK Gaming vs TEN
-URL;VALUE=URI:https://www.youtube.com/watch?v=NKX4waZaZtQ
+URL:https://www.youtube.com/watch?v=NKX4waZaZtQ
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T123000Z
+UID:pandascore-match-1872462@esport-ics
+DTSTART:20261217T123000Z
+DTEND:20261217T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
+ tch: https://www.youtube.com/@LienQuanMobileSportsGarena
+SUMMARY:Lower bracket round 1 match 1: TEN vs TBD
+URL;VALUE=URI:https://www.youtube.com/@LienQuanMobileSportsGarena
 END:VEVENT
 END:VCALENDAR
