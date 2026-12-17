@@ -1056,7 +1056,8 @@ DTSTART:20261217T220000Z
 DTEND:20261218T001500Z
 CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Finals season 52 2026 - P
- layoffs
+ layoffs\nWatch: https://www.twitch.tv/eslcs
 SUMMARY:Semifinal 2: BAR vs IMP
+URL;VALUE=URI:https://www.twitch.tv/eslcs
 END:VEVENT
 END:VCALENDAR

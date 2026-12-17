@@ -762,6 +762,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Group B\nWatch: https://www.twitch.tv/fr
  agbite
 SUMMARY:Decider match: EYE vs LILMIX
+URL:https://www.twitch.tv/fragbite
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T193000Z
+UID:pandascore-match-1865089@esport-ics
+DTSTART:20261218T193000Z
+DTEND:20261218T214500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Cupen - 2026 - Playoffs\nWatch: https://www.twitch.tv/f
+ ragbite
+SUMMARY:Semifinal 2: ALL vs EYE
 URL;VALUE=URI:https://www.twitch.tv/fragbite
 END:VEVENT
 END:VCALENDAR

@@ -382,7 +382,7 @@ CLASS:PUBLIC
 DESCRIPTION:TESFED Turkish Cup - 2026 - Playoffs\nWatch: https://www.twitch
  .tv/tesfed
 SUMMARY:Upper Bracket Semifinal 2: BBL vs PCFIC
-URL;VALUE=URI:https://www.twitch.tv/tesfed
+URL:https://www.twitch.tv/tesfed
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T190000Z
@@ -394,5 +394,16 @@ DESCRIPTION:Project Blender - Phase 3 2026 - Playoffs\nWatch: https://www.t
  witch.tv/valorant_emea
 SUMMARY:Quarterfinal 2: BBL vs M8
 URL;VALUE=URI:https://www.twitch.tv/valorant_emea
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T143000Z
+UID:pandascore-match-1874461@esport-ics
+DTSTART:20261221T143000Z
+DTEND:20261221T164500Z
+CLASS:PUBLIC
+DESCRIPTION:TESFED Turkish Cup - 2026 - Playoffs\nWatch: https://www.twitch
+ .tv/tesfed
+SUMMARY:Upper Bracket Final: FUT vs BBL
+URL;VALUE=URI:https://www.twitch.tv/tesfed
 END:VEVENT
 END:VCALENDAR
