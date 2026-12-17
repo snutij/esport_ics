@@ -36,6 +36,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
  /kick.com/eplcs_en
 SUMMARY:Round of 16 Match 6: BTF vs GLT
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T090000Z
+UID:pandascore-match-1856464@esport-ics
+DTSTART:20261220T090000Z
+DTEND:20261220T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
+ /kick.com/eplcs_en
+SUMMARY:Quarterfinal 3: PHA vs GLT
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

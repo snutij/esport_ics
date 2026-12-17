@@ -506,6 +506,17 @@ CLASS:PUBLIC
 DESCRIPTION:PGL Major - Singapore 2026 - Stage 1\nWatch: https://www.twitch
  .tv/PGL
 SUMMARY:Round 1: TL vs BCG
-URL;VALUE=URI:https://www.twitch.tv/PGL
+URL:https://www.twitch.tv/PGL
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T050000Z
+UID:pandascore-match-1876559@esport-ics
+DTSTART:20261219T050000Z
+DTEND:20261219T054500Z
+CLASS:PUBLIC
+DESCRIPTION:eXTREMESLAND - Stage 2 2026 - Group B\nWatch: https://www.twitc
+ h.tv/extremeslandasia
+SUMMARY:BCG vs 6yuBoJlbl
+URL;VALUE=URI:https://www.twitch.tv/extremeslandasia
 END:VEVENT
 END:VCALENDAR

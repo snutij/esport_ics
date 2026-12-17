@@ -1073,7 +1073,7 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:7Hope eSports vs TS.A
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261219T160000Z
@@ -1083,7 +1083,7 @@ DTEND:20261219T181500Z
 CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
  epldota_en2
-SUMMARY:TS.A vs DB
+SUMMARY:TS.A vs PckCp
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT

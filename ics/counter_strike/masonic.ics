@@ -1223,6 +1223,17 @@ CLASS:PUBLIC
 DESCRIPTION:Epicbet Open - Season 2 2026 - Group B\nWatch: https://www.twit
  ch.tv/Epicbet1x2
 SUMMARY:MSC vs vsters
+URL:https://www.twitch.tv/Epicbet1x2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T190000Z
+UID:pandascore-match-1868393@esport-ics
+DTSTART:20261218T190000Z
+DTEND:20261218T211500Z
+CLASS:PUBLIC
+DESCRIPTION:Epicbet Open - Season 2 2026 - Playoffs\nWatch: https://www.twi
+ tch.tv/Epicbet1x2
+SUMMARY:Quarterfinal 2: MSC vs KOMANDA
 URL;VALUE=URI:https://www.twitch.tv/Epicbet1x2
 END:VEVENT
 END:VCALENDAR

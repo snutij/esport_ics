@@ -583,6 +583,17 @@ CLASS:PUBLIC
 DESCRIPTION:eXTREMESLAND - Stage 1 2026 - Group A\nWatch: https://www.twitc
  h.tv/extremeslandasia
 SUMMARY:Winners match: FLY vs 100RA
+URL:https://www.twitch.tv/extremeslandasia
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T040000Z
+UID:pandascore-match-1876553@esport-ics
+DTSTART:20261218T040000Z
+DTEND:20261218T044500Z
+CLASS:PUBLIC
+DESCRIPTION:eXTREMESLAND - Stage 2 2026 - Group A\nWatch: https://www.twitc
+ h.tv/extremeslandasia
+SUMMARY:FLY vs Stallions
 URL;VALUE=URI:https://www.twitch.tv/extremeslandasia
 END:VEVENT
 END:VCALENDAR

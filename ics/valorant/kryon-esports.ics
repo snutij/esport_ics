@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs\n
  Watch: https://www.twitch.tv/valorant_pacific
 SUMMARY:Upper Bracket Semifinal 2: KRY vs MeatZn
+URL:https://www.twitch.tv/valorant_pacific
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T100000Z
+UID:pandascore-match-1875600@esport-ics
+DTSTART:20261218T100000Z
+DTEND:20261218T121500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs\n
+ Watch: https://www.twitch.tv/valorant_pacific
+SUMMARY:Lower Bracket Semifinals: RXS vs KRY
 URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

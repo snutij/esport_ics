@@ -800,6 +800,17 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
  www.twitch.tv/roman
 SUMMARY:Upper bracket quarterfinal 3: FCF vs LC
+URL:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T110000Z
+UID:pandascore-match-1865629@esport-ics
+DTSTART:20261218T110000Z
+DTEND:20261218T131500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/roman
+SUMMARY:Lower bracket round 1 match 2: ABT vs FCF
 URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR
