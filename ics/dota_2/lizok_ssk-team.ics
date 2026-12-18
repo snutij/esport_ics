@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lizok_ssk Team
+SLUG:lizok_ssk-team
+BEGIN:VEVENT
+DTSTAMP:20261219T120000Z
+UID:pandascore-match-1882249@esport-ics
+DTSTART:20261219T120000Z
+DTEND:20261219T141500Z
+CLASS:PUBLIC
+DESCRIPTION:1win Streamers League - #4 2026 - Group A\nWatch: https://www.t
+ witch.tv/1win_dota_ru
+SUMMARY:Winners Match: Stray vs Lizok_ssk Team
+URL;VALUE=URI:https://www.twitch.tv/1win_dota_ru
+END:VEVENT
+END:VCALENDAR

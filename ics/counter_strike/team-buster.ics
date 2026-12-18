@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Team Buster
+X-WR-CALNAME:Team buster
 SLUG:team-buster
 BEGIN:VEVENT
 DTSTAMP:20261112T123000Z
@@ -40,5 +40,38 @@ DTEND:20261115T153000Z
 CLASS:PUBLIC
 DESCRIPTION:Winline Star Series - Season 4 2026 - Group A
 SUMMARY:Team Buster vs Team leva2k
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T190000Z
+UID:pandascore-match-1882362@esport-ics
+DTSTART:20261219T190000Z
+DTEND:20261219T211500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:CHO vs buster
+URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T150000Z
+UID:pandascore-match-1882363@esport-ics
+DTSTART:20261220T150000Z
+DTEND:20261220T171500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:buster vs Team VladRagovsky
+URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T180000Z
+UID:pandascore-match-1882364@esport-ics
+DTSTART:20261221T180000Z
+DTEND:20261221T201500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:buster vs Shadowkek
+URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
 END:VEVENT
 END:VCALENDAR

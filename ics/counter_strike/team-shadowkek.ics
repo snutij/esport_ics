@@ -14,7 +14,7 @@ CLASS:PUBLIC
 DESCRIPTION:BetBoom Streamers Battle - Season 5 2026 - Group B\nWatch: http
  s://www.twitch.tv/betboom_sb_cs
 SUMMARY:Shadowkek vs SHOKE
-URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+URL:https://www.twitch.tv/betboom_sb_cs
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260701T180000Z
@@ -25,6 +25,39 @@ CLASS:PUBLIC
 DESCRIPTION:BetBoom Streamers Battle - Season 5 2026 - Group B\nWatch: http
  s://www.twitch.tv/betboom_sb_cs
 SUMMARY:zoneR vs Shadowkek
+URL:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T120000Z
+UID:pandascore-match-1882360@esport-ics
+DTSTART:20261219T120000Z
+DTEND:20261219T141500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:Shadowkek vs Team VladRagovsky
+URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T160000Z
+UID:pandascore-match-1882361@esport-ics
+DTSTART:20261219T160000Z
+DTEND:20261219T181500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:CHO vs Shadowkek
+URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T180000Z
+UID:pandascore-match-1882364@esport-ics
+DTSTART:20261221T180000Z
+DTEND:20261221T201500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:buster vs Shadowkek
 URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
 END:VEVENT
 END:VCALENDAR

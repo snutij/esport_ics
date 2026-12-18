@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Team VladRagovsky
+SLUG:team-vladragovsky
+BEGIN:VEVENT
+DTSTAMP:20261219T120000Z
+UID:pandascore-match-1882360@esport-ics
+DTSTART:20261219T120000Z
+DTEND:20261219T141500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:Shadowkek vs Team VladRagovsky
+URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T150000Z
+UID:pandascore-match-1882363@esport-ics
+DTSTART:20261220T150000Z
+DTEND:20261220T171500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
+ s://www.twitch.tv/betboom_sb_cs
+SUMMARY:buster vs Team VladRagovsky
+URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+END:VCALENDAR
