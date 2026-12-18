@@ -941,7 +941,7 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - North America Finals season 52 2026 - P
  layoffs\nWatch: https://www.twitch.tv/eslcs
 SUMMARY:Semifinal 2: LAG vs MARS
-URL;VALUE=URI:https://www.twitch.tv/eslcs
+URL:https://www.twitch.tv/eslcs
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T234500Z
@@ -961,6 +961,6 @@ DTSTART:20261219T013000Z
 DTEND:20261219T034500Z
 CLASS:PUBLIC
 DESCRIPTION:ESEA - North American Finals season 59 2026 - Playoffs
-SUMMARY:Quarterfinal 1: MARS vs TBD
+SUMMARY:Quarterfinal 1: MARS vs SP
 END:VEVENT
 END:VCALENDAR

@@ -822,7 +822,7 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - North America Finals season 52 2026 - P
  layoffs\nWatch: https://www.twitch.tv/eslcs
 SUMMARY:Semifinal 2: LAG vs MARS
-URL;VALUE=URI:https://www.twitch.tv/eslcs
+URL:https://www.twitch.tv/eslcs
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261219T013000Z
@@ -831,6 +831,16 @@ DTSTART:20261219T013000Z
 DTEND:20261219T034500Z
 CLASS:PUBLIC
 DESCRIPTION:ESEA - North American Finals season 59 2026 - Playoffs
-SUMMARY:Quarterfinal 4: LAG vs TBD
+SUMMARY:Quarterfinal 4: LAG vs kairo
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T020000Z
+UID:pandascore-match-1871170@esport-ics
+DTSTART:20261219T020000Z
+DTEND:20261219T054500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger League - North America Finals season 52 2026 - P
+ layoffs
+SUMMARY:Grand Final: VOCA vs LAG
 END:VEVENT
 END:VCALENDAR

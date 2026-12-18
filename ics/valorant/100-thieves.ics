@@ -406,7 +406,7 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:100T vs SEN
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261212T030000Z
@@ -417,6 +417,39 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:ZETA vs 100T
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T033000Z
+UID:pandascore-match-1881136@esport-ics
+DTSTART:20261219T033000Z
+DTEND:20261219T054500Z
+CLASS:PUBLIC
+DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
+ ube.com/@Sentinels/featured
+SUMMARY:FNC vs 100T
+URL;VALUE=URI:https://www.youtube.com/@Sentinels/featured
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T010000Z
+UID:pandascore-match-1881140@esport-ics
+DTSTART:20261220T010000Z
+DTEND:20261220T031500Z
+CLASS:PUBLIC
+DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
+ ube.com/@Sentinels/featured
+SUMMARY:LOUD vs 100T
+URL;VALUE=URI:https://www.youtube.com/@Sentinels/featured
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T033000Z
+UID:pandascore-match-1881141@esport-ics
+DTSTART:20261220T033000Z
+DTEND:20261220T054500Z
+CLASS:PUBLIC
+DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
+ ube.com/@Sentinels/featured
+SUMMARY:SEN vs 100T
+URL;VALUE=URI:https://www.youtube.com/@Sentinels/featured
 END:VEVENT
 END:VCALENDAR

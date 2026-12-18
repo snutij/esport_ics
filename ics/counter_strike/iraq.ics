@@ -32,4 +32,15 @@ CLASS:PUBLIC
 DESCRIPTION:IESF World Championship - 2026 - Group A
 SUMMARY:KAZ vs IQ
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T074500Z
+UID:pandascore-match-1881104@esport-ics
+DTSTART:20261218T074500Z
+DTEND:20261218T100000Z
+CLASS:PUBLIC
+DESCRIPTION:IESF World Championship - 2026 - Playoffs\nWatch: https://www.y
+ outube.com/watch?v=lgrLZqaXV9E
+SUMMARY:Quarterfinal 2: Mongolia vs IQ
+URL;VALUE=URI:https://www.youtube.com/watch?v=lgrLZqaXV9E
+END:VEVENT
 END:VCALENDAR

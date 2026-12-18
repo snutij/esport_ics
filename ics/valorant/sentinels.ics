@@ -266,6 +266,39 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Playoffs\nWatch: https://www.twit
  ch.tv/redbull
 SUMMARY:Semifinal 2: SEN vs TBD
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T010000Z
+UID:pandascore-match-1881135@esport-ics
+DTSTART:20261219T010000Z
+DTEND:20261219T031500Z
+CLASS:PUBLIC
+DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
+ ube.com/@Sentinels/featured
+SUMMARY:SEN vs LOUD
+URL;VALUE=URI:https://www.youtube.com/@Sentinels/featured
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T223000Z
+UID:pandascore-match-1881139@esport-ics
+DTSTART:20261219T223000Z
+DTEND:20261220T004500Z
+CLASS:PUBLIC
+DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
+ ube.com/@Sentinels/featured
+SUMMARY:SEN vs FNC
+URL;VALUE=URI:https://www.youtube.com/@Sentinels/featured
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T033000Z
+UID:pandascore-match-1881141@esport-ics
+DTSTART:20261220T033000Z
+DTEND:20261220T054500Z
+CLASS:PUBLIC
+DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
+ ube.com/@Sentinels/featured
+SUMMARY:SEN vs 100T
+URL;VALUE=URI:https://www.youtube.com/@Sentinels/featured
 END:VEVENT
 END:VCALENDAR
