@@ -186,6 +186,17 @@ CLASS:PUBLIC
 DESCRIPTION:DraculaN - Season 8 2026 - Playoffs\nWatch: https://kick.com/dr
  aculancsb
 SUMMARY:Upper Bracket Quarterfinal 2: ENVY vs B8
-URL;VALUE=URI:https://kick.com/draculancsb
+URL:https://kick.com/draculancsb
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T120000Z
+UID:pandascore-match-1865424@esport-ics
+DTSTART:20261218T120000Z
+DTEND:20261218T141500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Playoffs\nWatch: https://kick.com/dr
+ aculancs
+SUMMARY:Lower Bracket Round 2 match 3: ENVY vs 9INE
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

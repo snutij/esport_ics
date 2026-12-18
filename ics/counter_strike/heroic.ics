@@ -900,6 +900,17 @@ CLASS:PUBLIC
 DESCRIPTION:DraculaN - Season 8 2026 - Playoffs\nWatch: https://kick.com/dr
  aculancsc
 SUMMARY:Upper Bracket Quarterfinal 3: HERO vs BBL
-URL;VALUE=URI:https://kick.com/draculancsc
+URL:https://kick.com/draculancsc
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T153000Z
+UID:pandascore-match-1865417@esport-ics
+DTSTART:20261218T153000Z
+DTEND:20261218T174500Z
+CLASS:PUBLIC
+DESCRIPTION:DraculaN - Season 8 2026 - Playoffs\nWatch: https://kick.com/dr
+ aculancs
+SUMMARY:Upper Bracket Semifinal 2: HERO vs STA
+URL;VALUE=URI:https://kick.com/draculancs
 END:VEVENT
 END:VCALENDAR

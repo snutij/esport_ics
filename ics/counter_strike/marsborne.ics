@@ -939,8 +939,9 @@ DTSTART:20261218T020000Z
 DTEND:20261218T041500Z
 CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - North America Finals season 52 2026 - P
- layoffs
+ layoffs\nWatch: https://www.twitch.tv/eslcs
 SUMMARY:Semifinal 2: LAG vs MARS
+URL;VALUE=URI:https://www.twitch.tv/eslcs
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T234500Z
