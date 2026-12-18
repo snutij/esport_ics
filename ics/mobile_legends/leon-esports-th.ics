@@ -25,7 +25,7 @@ CLASS:PUBLIC
 DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
  /www.youtube.com/watch?v=houZ0vvtc3M
 SUMMARY:FUT vs Leon Esports TH
-URL;VALUE=URI:https://www.youtube.com/watch?v=houZ0vvtc3M
+URL:https://www.youtube.com/watch?v=houZ0vvtc3M
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T111000Z
@@ -36,7 +36,7 @@ CLASS:PUBLIC
 DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
  /www.youtube.com/@mlbbesportsofficial/live
 SUMMARY:TEN vs Leon Esports TH
-URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+URL:https://www.youtube.com/@mlbbesportsofficial/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261218T141000Z
@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:World Championship - M8 2026 - Wildcard Group B\nWatch: https:/
  /www.youtube.com/@mlbbesportsofficial/live
 SUMMARY:Leon Esports TH vs DFYG
+URL:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T081500Z
+UID:pandascore-match-1875342@esport-ics
+DTSTART:20261219T081500Z
+DTEND:20261219T120000Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Playoffs\nWatch: https:
+ //www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:Semifinal 1: SGP vs Leon Esports TH
 URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
 END:VEVENT
 END:VCALENDAR

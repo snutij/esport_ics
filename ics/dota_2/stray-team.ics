@@ -325,6 +325,17 @@ CLASS:PUBLIC
 DESCRIPTION:Media Eleague - Season 5 2026 - Group Stage\nWatch: https://www
  .twitch.tv/fonbet_media_eleague
 SUMMARY:rostikfacekid TEAM vs Stray
-URL;VALUE=URI:https://www.twitch.tv/fonbet_media_eleague
+URL:https://www.twitch.tv/fonbet_media_eleague
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T100000Z
+UID:pandascore-match-1882249@esport-ics
+DTSTART:20261219T100000Z
+DTEND:20261219T121500Z
+CLASS:PUBLIC
+DESCRIPTION:1win Streamers League - #4 2026 - Group A\nWatch: https://www.t
+ witch.tv/1win_dota_ru
+SUMMARY:Winners Match: Stray vs TBD
+URL;VALUE=URI:https://www.twitch.tv/1win_dota_ru
 END:VEVENT
 END:VCALENDAR

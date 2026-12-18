@@ -91,6 +91,17 @@ CLASS:PUBLIC
 DESCRIPTION:World Championship - M8 2026 - Wildcard Group A\nWatch: https:/
  /www.youtube.com/@mlbbesportsofficial/live
 SUMMARY:SGP vs LYON
+URL:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T081500Z
+UID:pandascore-match-1875342@esport-ics
+DTSTART:20261219T081500Z
+DTEND:20261219T120000Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Wildcard Playoffs\nWatch: https:
+ //www.youtube.com/@mlbbesportsofficial/live
+SUMMARY:Semifinal 1: SGP vs Leon Esports TH
 URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
 END:VEVENT
 END:VCALENDAR

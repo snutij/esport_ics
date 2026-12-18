@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:1win Streamers League - #3 2026 - Playoffs\nWatch: https://www.
  twitch.tv/1win_sl_dota
 SUMMARY:Grand Final: Gorgc vs TBD
-URL;VALUE=URI:https://www.twitch.tv/1win_sl_dota
+URL:https://www.twitch.tv/1win_sl_dota
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T160000Z
+UID:pandascore-match-1882256@esport-ics
+DTSTART:20261219T160000Z
+DTEND:20261219T181500Z
+CLASS:PUBLIC
+DESCRIPTION:1win Streamers League - #4 2026 - Group B\nWatch: https://www.t
+ witch.tv/1win_dota_ru
+SUMMARY:Decider Match: SBT vs Gorgc
+URL;VALUE=URI:https://www.twitch.tv/1win_dota_ru
 END:VEVENT
 END:VCALENDAR

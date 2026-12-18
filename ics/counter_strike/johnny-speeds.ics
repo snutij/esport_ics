@@ -1075,6 +1075,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Playoffs\nWatch: https://www.twitch.tv/f
  ragbite
 SUMMARY:Semifinal 1: JS vs KAPPA
+URL:https://www.twitch.tv/fragbite
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T170000Z
+UID:pandascore-match-1865090@esport-ics
+DTSTART:20261219T170000Z
+DTEND:20261219T204500Z
+CLASS:PUBLIC
+DESCRIPTION:Svenska Cupen - 2026 - Playoffs\nWatch: https://www.twitch.tv/f
+ ragbite
+SUMMARY:Grand Final: JS vs TBD
 URL;VALUE=URI:https://www.twitch.tv/fragbite
 END:VEVENT
 END:VCALENDAR

@@ -553,6 +553,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
  tch: https://www.youtube.com/watch?v=YmHSv7zAutk
 SUMMARY:Upper bracket quarterfinal 4: BRU vs FS
-URL;VALUE=URI:https://www.youtube.com/watch?v=YmHSv7zAutk
+URL:https://www.youtube.com/watch?v=YmHSv7zAutk
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T060000Z
+UID:pandascore-match-1872467@esport-ics
+DTSTART:20261220T060000Z
+DTEND:20261220T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
+ tch: https://www.youtube.com/@LienQuanMobileSportsGarena
+SUMMARY:Lower bracket quarterfinal 2: BRU vs TBD
+URL;VALUE=URI:https://www.youtube.com/@LienQuanMobileSportsGarena
 END:VEVENT
 END:VCALENDAR
