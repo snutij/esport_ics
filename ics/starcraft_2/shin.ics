@@ -638,7 +638,7 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:Clem vs SHIN
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261219T213000Z
@@ -648,7 +648,7 @@ DTEND:20261220T011500Z
 CLASS:PUBLIC
 DESCRIPTION:Stellar Fest 2 - Lunar Cup 2026 - Playoffs\nWatch: https://twit
  ch.tv/UrsaTV_eSports
-SUMMARY:Lower Bracket Quarterfinal 1: TBD vs SHIN
+SUMMARY:Lower Bracket Quarterfinal 1: Solar vs SHIN
 URL;VALUE=URI:https://twitch.tv/UrsaTV_eSports
 END:VEVENT
 END:VCALENDAR

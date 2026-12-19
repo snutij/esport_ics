@@ -889,6 +889,17 @@ CLASS:PUBLIC
 DESCRIPTION:Punto Gamers Cup - Season 2 2026 - Playoffs\nWatch: https://www
  .twitch.tv/puntogamers_
 SUMMARY:Upper Bracket Semifinal 1: 9z vs LFC
+URL:https://www.twitch.tv/puntogamers_
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T230000Z
+UID:pandascore-match-1871771@esport-ics
+DTSTART:20261219T230000Z
+DTEND:20261220T011500Z
+CLASS:PUBLIC
+DESCRIPTION:Punto Gamers Cup - Season 2 2026 - Playoffs\nWatch: https://www
+ .twitch.tv/puntogamers_
+SUMMARY:Upper Bracket Final: 9z vs TBD
 URL;VALUE=URI:https://www.twitch.tv/puntogamers_
 END:VEVENT
 END:VCALENDAR
