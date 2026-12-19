@@ -328,6 +328,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs\n
  Watch: https://www.twitch.tv/valorant_pacific
 SUMMARY:Lower Bracket Final: SPE vs KRY
+URL:https://www.twitch.tv/valorant_pacific
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T080000Z
+UID:pandascore-match-1875602@esport-ics
+DTSTART:20261220T080000Z
+DTEND:20261220T114500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs\n
+ Watch: https://www.twitch.tv/valorant_pacific
+SUMMARY:Grand Final: MeatZn vs SPE
 URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

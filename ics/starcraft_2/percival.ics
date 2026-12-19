@@ -311,6 +311,61 @@ CLASS:PUBLIC
 DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Playoffs\nWatch
  : https://www.sooplive.com/station/zodiactv
 SUMMARY:Quarterfinal 4: Percival vs ByuN
-URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
+URL:https://www.sooplive.com/station/zodiactv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T120000Z
+UID:pandascore-match-1883224@esport-ics
+DTSTART:20261220T120000Z
+DTEND:20261220T141500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Nicoract vs Percival
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T124000Z
+UID:pandascore-match-1883227@esport-ics
+DTSTART:20261220T124000Z
+DTEND:20261220T145500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Shameless vs Percival
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T132000Z
+UID:pandascore-match-1883229@esport-ics
+DTSTART:20261220T132000Z
+DTEND:20261220T153500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Percival vs Rogue
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T144000Z
+UID:pandascore-match-1883233@esport-ics
+DTSTART:20261220T144000Z
+DTEND:20261220T165500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Percival vs Zoun
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T160000Z
+UID:pandascore-match-1883235@esport-ics
+DTSTART:20261220T160000Z
+DTEND:20261220T181500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Percival
+URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

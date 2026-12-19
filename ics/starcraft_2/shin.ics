@@ -630,6 +630,17 @@ SUMMARY:Quarterfinal 2: SHIN vs herO
 URL:https://play.sooplive.com/zodiactv/299240681
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261219T164000Z
+UID:pandascore-match-1883223@esport-ics
+DTSTART:20261219T164000Z
+DTEND:20261219T185500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Clem vs SHIN
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261219T213000Z
 UID:pandascore-match-1883189@esport-ics
 DTSTART:20261219T213000Z

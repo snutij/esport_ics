@@ -652,6 +652,61 @@ CLASS:PUBLIC
 DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Group C\nWatch:
   https://www.sooplive.com/station/zodiactv
 SUMMARY:Rogue vs Zoun
-URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
+URL:https://www.sooplive.com/station/zodiactv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T124000Z
+UID:pandascore-match-1883226@esport-ics
+DTSTART:20261220T124000Z
+DTEND:20261220T145500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Nicoract vs Rogue
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T132000Z
+UID:pandascore-match-1883229@esport-ics
+DTSTART:20261220T132000Z
+DTEND:20261220T153500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Percival vs Rogue
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T140000Z
+UID:pandascore-match-1883231@esport-ics
+DTSTART:20261220T140000Z
+DTEND:20261220T161500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Zoun vs Rogue
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T144000Z
+UID:pandascore-match-1883232@esport-ics
+DTSTART:20261220T144000Z
+DTEND:20261220T165500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Rogue vs Shameless
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T164000Z
+UID:pandascore-match-1883236@esport-ics
+DTSTART:20261220T164000Z
+DTEND:20261220T185500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Rogue
+URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

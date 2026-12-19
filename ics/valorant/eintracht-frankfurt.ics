@@ -399,6 +399,17 @@ CLASS:PUBLIC
 DESCRIPTION:Project Blender - Phase 3 2026 - Playoffs\nWatch: https://www.t
  witch.tv/valorant_emea
 SUMMARY:Semifinal 2: SGE vs FUT
+URL:https://www.twitch.tv/valorant_emea
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T160000Z
+UID:pandascore-match-1864403@esport-ics
+DTSTART:20261220T160000Z
+DTEND:20261220T194500Z
+CLASS:PUBLIC
+DESCRIPTION:Project Blender - Phase 3 2026 - Playoffs\nWatch: https://www.t
+ witch.tv/valorant_emea
+SUMMARY:Grand final: SGE vs TBD
 URL;VALUE=URI:https://www.twitch.tv/valorant_emea
 END:VEVENT
 END:VCALENDAR

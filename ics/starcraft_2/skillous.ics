@@ -179,6 +179,36 @@ CLASS:PUBLIC
 DESCRIPTION:HomeStory Cup - XXIX 2026 - Playoffs\nWatch: https://www.twitch
  .tv/taketv
 SUMMARY:Upper bracket quarterfinal 1: Serral vs SKillous
-URL;VALUE=URI:https://www.twitch.tv/taketv
+URL:https://www.twitch.tv/taketv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T140000Z
+UID:pandascore-match-1883213@esport-ics
+DTSTART:20261222T140000Z
+DTEND:20261222T161500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
+SUMMARY:SKillous vs ShoWTimE
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T144000Z
+UID:pandascore-match-1883214@esport-ics
+DTSTART:20261222T144000Z
+DTEND:20261222T165500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
+SUMMARY:SKillous vs MilkiCow
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T152000Z
+UID:pandascore-match-1883215@esport-ics
+DTSTART:20261222T152000Z
+DTEND:20261222T173500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
+SUMMARY:SKillous vs youngYakov
+URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

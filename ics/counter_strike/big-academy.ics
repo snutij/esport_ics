@@ -1128,6 +1128,17 @@ CLASS:PUBLIC
 DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
  www.twitch.tv/roman
 SUMMARY:Lower bracket final: WBT.A vs BIG.A
+URL:https://www.twitch.tv/roman
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T160000Z
+UID:pandascore-match-1865622@esport-ics
+DTSTART:20261219T160000Z
+DTEND:20261219T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Roman Imperium Cup - Season 10 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/roman
+SUMMARY:Grand final: SAW vs BIG.A
 URL;VALUE=URI:https://www.twitch.tv/roman
 END:VEVENT
 END:VCALENDAR

@@ -336,6 +336,17 @@ CLASS:PUBLIC
 DESCRIPTION:1win Streamers League - #4 2026 - Group A\nWatch: https://www.t
  witch.tv/1win_dota_ru
 SUMMARY:Winners Match: Stray vs Lizok_ssk Team
-URL;VALUE=URI:https://www.twitch.tv/1win_dota_ru
+URL:https://www.twitch.tv/1win_dota_ru
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T100000Z
+UID:pandascore-match-1882304@esport-ics
+DTSTART:20261220T100000Z
+DTEND:20261220T121500Z
+CLASS:PUBLIC
+DESCRIPTION:1win Streamers League - #4 2026 - Playoffs\nWatch: https://www.
+ twitch.tv/1win_sl_dota
+SUMMARY:Upper Bracket Semifinal 1: Stray vs TBD
+URL;VALUE=URI:https://www.twitch.tv/1win_sl_dota
 END:VEVENT
 END:VCALENDAR

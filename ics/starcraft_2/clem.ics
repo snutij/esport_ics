@@ -600,6 +600,17 @@ SUMMARY:Semifinal 2: Clem vs herO
 URL:https://live.bilibili.com/4670738
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261219T164000Z
+UID:pandascore-match-1883223@esport-ics
+DTSTART:20261219T164000Z
+DTEND:20261219T185500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Clem vs SHIN
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261219T200000Z
 UID:pandascore-match-1883181@esport-ics
 DTSTART:20261219T200000Z

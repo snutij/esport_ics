@@ -135,6 +135,61 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - Championship Not-Summer 2026 - Playoffs\nWatch: https
  ://www.twitch.tv/wardiii
 SUMMARY:Lower bracket round 1 match 1: Lambo vs Shameless
+URL:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T120000Z
+UID:pandascore-match-1883225@esport-ics
+DTSTART:20261220T120000Z
+DTEND:20261220T141500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Zoun vs Shameless
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T124000Z
+UID:pandascore-match-1883227@esport-ics
+DTSTART:20261220T124000Z
+DTEND:20261220T145500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Shameless vs Percival
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T140000Z
+UID:pandascore-match-1883230@esport-ics
+DTSTART:20261220T140000Z
+DTEND:20261220T161500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Nicoract vs Shameless
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T144000Z
+UID:pandascore-match-1883232@esport-ics
+DTSTART:20261220T144000Z
+DTEND:20261220T165500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Rogue vs Shameless
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T172000Z
+UID:pandascore-match-1883237@esport-ics
+DTSTART:20261220T172000Z
+DTEND:20261220T193500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Shameless
 URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

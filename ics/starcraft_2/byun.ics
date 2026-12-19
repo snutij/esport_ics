@@ -532,4 +532,59 @@ DESCRIPTION:Stellar Fest 2 - Lunar Cup 2026 - Playoffs\nWatch: https://twit
 SUMMARY:Lower Bracket Round 2 Match 2: trigger vs ByuN
 URL;VALUE=URI:https://twitch.tv/UrsaTV_eSports
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T152000Z
+UID:pandascore-match-1883234@esport-ics
+DTSTART:20261220T152000Z
+DTEND:20261220T173500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Nicoract
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T160000Z
+UID:pandascore-match-1883235@esport-ics
+DTSTART:20261220T160000Z
+DTEND:20261220T181500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Percival
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T164000Z
+UID:pandascore-match-1883236@esport-ics
+DTSTART:20261220T164000Z
+DTEND:20261220T185500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Rogue
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T172000Z
+UID:pandascore-match-1883237@esport-ics
+DTSTART:20261220T172000Z
+DTEND:20261220T193500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Shameless
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T180000Z
+UID:pandascore-match-1883238@esport-ics
+DTSTART:20261220T180000Z
+DTEND:20261220T201500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Zoun
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
 END:VCALENDAR
