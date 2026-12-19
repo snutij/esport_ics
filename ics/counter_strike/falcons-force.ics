@@ -1225,7 +1225,9 @@ UID:pandascore-match-1875139@esport-ics
 DTSTART:20261219T183000Z
 DTEND:20261219T204500Z
 CLASS:PUBLIC
-DESCRIPTION:ESEA - European Finals season 59 2026 - Playoffs
+DESCRIPTION:ESEA - European Finals season 59 2026 - Playoffs\nWatch: https:
+ //www.twitch.tv/misterhenrybatt
 SUMMARY:Semifinal 1: FAL.F vs VP.P
+URL;VALUE=URI:https://www.twitch.tv/misterhenrybatt
 END:VEVENT
 END:VCALENDAR

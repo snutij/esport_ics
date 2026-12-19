@@ -43,6 +43,17 @@ CLASS:PUBLIC
 DESCRIPTION:eXTREMESLAND - Stage 2 2026 - Group B\nWatch: https://www.twitc
  h.tv/extremeslandasia
 SUMMARY:LVG vs 100RA
+URL:https://www.twitch.tv/extremeslandasia
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T110000Z
+UID:pandascore-match-1876562@esport-ics
+DTSTART:20261219T110000Z
+DTEND:20261219T131500Z
+CLASS:PUBLIC
+DESCRIPTION:eXTREMESLAND - Stage 2 2026 - Group B\nWatch: https://www.twitc
+ h.tv/extremeslandasia
+SUMMARY:Decider match: 100RA vs TBD
 URL;VALUE=URI:https://www.twitch.tv/extremeslandasia
 END:VEVENT
 END:VCALENDAR

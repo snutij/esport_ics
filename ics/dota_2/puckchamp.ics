@@ -707,6 +707,17 @@ SUMMARY:ICxI vs PckCp
 URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261219T130000Z
+UID:pandascore-match-1876600@esport-ics
+DTSTART:20261219T130000Z
+DTEND:20261219T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:PckCp vs KALMY
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261219T160000Z
 UID:pandascore-match-1876593@esport-ics
 DTSTART:20261219T160000Z
@@ -715,17 +726,6 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:TS.A vs PckCp
-URL;VALUE=URI:https://kick.com/epldota_en2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261222T160000Z
-UID:pandascore-match-1876600@esport-ics
-DTSTART:20261222T160000Z
-DTEND:20261222T181500Z
-CLASS:PUBLIC
-DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
- epldota_en2
-SUMMARY:PckCp vs KALMY
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

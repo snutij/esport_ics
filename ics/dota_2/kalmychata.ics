@@ -267,6 +267,17 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:YeS vs KALMY
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T130000Z
+UID:pandascore-match-1876600@esport-ics
+DTSTART:20261219T130000Z
+DTEND:20261219T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
+ epldota_en2
+SUMMARY:PckCp vs KALMY
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
@@ -278,17 +289,6 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:MODUS vs KALMY
-URL;VALUE=URI:https://kick.com/epldota_en2
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261222T160000Z
-UID:pandascore-match-1876600@esport-ics
-DTSTART:20261222T160000Z
-DTEND:20261222T181500Z
-CLASS:PUBLIC
-DESCRIPTION:EPL Masters - Season 4 2026 - Group B\nWatch: https://kick.com/
- epldota_en2
-SUMMARY:PckCp vs KALMY
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT

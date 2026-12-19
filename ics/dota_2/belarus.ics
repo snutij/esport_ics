@@ -70,6 +70,17 @@ CLASS:PUBLIC
 DESCRIPTION:IESF World Championship - 2026 - Playoffs\nWatch: https://www.t
  witch.tv/IESF_DOTA2
 SUMMARY:Semifinal 2: MGL vs BLR
+URL:https://www.twitch.tv/IESF_DOTA2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T030000Z
+UID:pandascore-match-1876440@esport-ics
+DTSTART:20261220T030000Z
+DTEND:20261220T051500Z
+CLASS:PUBLIC
+DESCRIPTION:IESF World Championship - 2026 - Playoffs\nWatch: https://www.t
+ witch.tv/IESF_DOTA2
+SUMMARY:Grand final: INA vs BLR
 URL;VALUE=URI:https://www.twitch.tv/IESF_DOTA2
 END:VEVENT
 END:VCALENDAR
