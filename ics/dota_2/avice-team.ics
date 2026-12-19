@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:avice Team
+X-WR-CALNAME:Avice Team
 SLUG:avice-team
 BEGIN:VEVENT
 DTSTAMP:20260727T184500Z
@@ -135,6 +135,17 @@ CLASS:PUBLIC
 DESCRIPTION:BetBoom Streamers Battle - Season 15 2026 - Playoffs\nWatch: ht
  tps://www.twitch.tv/betboom_sb_dota
 SUMMARY:Lower Bracket Quarterfinal 1: AVI vs CAKE
-URL;VALUE=URI:https://www.twitch.tv/betboom_sb_dota
+URL:https://www.twitch.tv/betboom_sb_dota
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T150000Z
+UID:pandascore-match-1882251@esport-ics
+DTSTART:20261219T150000Z
+DTEND:20261219T171500Z
+CLASS:PUBLIC
+DESCRIPTION:1win Streamers League - #4 2026 - Group A\nWatch: https://www.t
+ witch.tv/1win_dota_ru
+SUMMARY:Decider Match: Avice Team vs TBD
+URL;VALUE=URI:https://www.twitch.tv/1win_dota_ru
 END:VEVENT
 END:VCALENDAR

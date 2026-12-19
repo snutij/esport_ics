@@ -952,7 +952,7 @@ CLASS:PUBLIC
 DESCRIPTION:NSTLGA League - Black Pearl Cup 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/nstlga_gg
 SUMMARY:Grand Final: WaR vs MARS
-URL;VALUE=URI:https://www.twitch.tv/nstlga_gg
+URL:https://www.twitch.tv/nstlga_gg
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261219T013000Z
@@ -962,5 +962,14 @@ DTEND:20261219T034500Z
 CLASS:PUBLIC
 DESCRIPTION:ESEA - North American Finals season 59 2026 - Playoffs
 SUMMARY:Quarterfinal 1: MARS vs SP
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T013000Z
+UID:pandascore-match-1877805@esport-ics
+DTSTART:20261220T013000Z
+DTEND:20261220T034500Z
+CLASS:PUBLIC
+DESCRIPTION:ESEA - North American Finals season 59 2026 - Playoffs
+SUMMARY:Semifinal 1: MARS vs TBD
 END:VEVENT
 END:VCALENDAR

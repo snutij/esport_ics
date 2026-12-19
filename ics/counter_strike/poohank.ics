@@ -36,6 +36,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT Europe - Contenders #12 2026 - Playoffs\nWatch: https://kic
  k.com/cct_cs4
 SUMMARY:Upper Bracket Semifinal 2: POOHANK vs Haze
-URL;VALUE=URI:https://kick.com/cct_cs4
+URL:https://kick.com/cct_cs4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T220000Z
+UID:pandascore-match-1873592@esport-ics
+DTSTART:20261219T220000Z
+DTEND:20261220T001500Z
+CLASS:PUBLIC
+DESCRIPTION:CCT Europe - Contenders #12 2026 - Playoffs\nWatch: https://kic
+ k.com/cct_cs3
+SUMMARY:Lower Bracket Quarterfinal 2: ENCELADE vs POOHANK
+URL;VALUE=URI:https://kick.com/cct_cs3
 END:VEVENT
 END:VCALENDAR
