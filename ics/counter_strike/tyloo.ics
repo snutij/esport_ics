@@ -943,6 +943,17 @@ CLASS:PUBLIC
 DESCRIPTION:eXTREMESLAND - Stage 2 2026 - Playoffs\nWatch: https://www.twit
  ch.tv/extremeslandasia
 SUMMARY:Semifinal 1: TYLOO vs 100RA
+URL:https://www.twitch.tv/extremeslandasia
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T100000Z
+UID:pandascore-match-1876568@esport-ics
+DTSTART:20261220T100000Z
+DTEND:20261220T121500Z
+CLASS:PUBLIC
+DESCRIPTION:eXTREMESLAND - Stage 2 2026 - Playoffs\nWatch: https://www.twit
+ ch.tv/extremeslandasia
+SUMMARY:Grand final: TYLOO vs TBD
 URL;VALUE=URI:https://www.twitch.tv/extremeslandasia
 END:VEVENT
 END:VCALENDAR
