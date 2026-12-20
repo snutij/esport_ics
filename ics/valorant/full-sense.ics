@@ -252,6 +252,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Stage 2 2026 - Play-In\nWatch: https://www.twitch
  .tv/valorant_pacific
 SUMMARY:Lower bracket round 2 match 1: OSG vs FS
+URL:https://www.twitch.tv/valorant_pacific
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T130000Z
+UID:pandascore-match-1885006@esport-ics
+DTSTART:20270114T130000Z
+DTEND:20270114T151500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff 2027 - Playoffs\nWatch: https://www.twitc
+ h.tv/valorant_pacific
+SUMMARY:Upper Bracket Quarterfinal 4: FS vs TBD
 URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

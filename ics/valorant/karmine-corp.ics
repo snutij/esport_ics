@@ -283,6 +283,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Champions 2026 - Group D\nWatch: https://www.twitch.tv/va
  lorant
 SUMMARY:Decider Match: KC vs NS
-URL;VALUE=URI:https://www.twitch.tv/valorant
+URL:https://www.twitch.tv/valorant
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T190000Z
+UID:pandascore-match-1885065@esport-ics
+DTSTART:20270117T190000Z
+DTEND:20270117T211500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - EMEA Kickoff 2027 - Playoffs\nWatch: https://www.twitch.t
+ v/valorant_emea
+SUMMARY:Upper Bracket Quarterfinal 4: KC vs TBD
+URL;VALUE=URI:https://www.twitch.tv/valorant_emea
 END:VEVENT
 END:VCALENDAR

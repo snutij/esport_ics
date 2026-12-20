@@ -327,6 +327,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs\nWatch
  : https://www.twitch.tv/valorant_br
 SUMMARY:Grand Final: 2GAME vs ELE
-URL;VALUE=URI:https://www.twitch.tv/valorant_br
+URL:https://www.twitch.tv/valorant_br
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T230000Z
+UID:pandascore-match-1885094@esport-ics
+DTSTART:20270114T230000Z
+DTEND:20270115T011500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff 2027 - Playoffs\nWatch: https://www.kick
+ .com/valorant_americas
+SUMMARY:Upper Bracket Round 1 match 2: 9z vs 2GAME
+URL;VALUE=URI:https://www.kick.com/valorant_americas
 END:VEVENT
 END:VCALENDAR

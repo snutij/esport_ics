@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pandilo Brothers
+SLUG:pandilo-brothers
+BEGIN:VEVENT
+DTSTAMP:20261222T180000Z
+UID:pandascore-match-1885033@esport-ics
+DTSTART:20261222T180000Z
+DTEND:20261222T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS.A vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T150000Z
+UID:pandascore-match-1885036@esport-ics
+DTSTART:20261224T150000Z
+DTEND:20261224T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T150000Z
+UID:pandascore-match-1885038@esport-ics
+DTSTART:20261225T150000Z
+DTEND:20261225T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:LYNX vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T180000Z
+UID:pandascore-match-1885039@esport-ics
+DTSTART:20261225T180000Z
+DTEND:20261225T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:Legends Gaming vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+END:VCALENDAR

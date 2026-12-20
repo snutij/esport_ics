@@ -41,4 +41,48 @@ CLASS:PUBLIC
 DESCRIPTION:Winline Star Series - Season 4 2026 - Group B
 SUMMARY:NS Club vs Recrent Club
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T130000Z
+UID:pandascore-match-1885161@esport-ics
+DTSTART:20261221T130000Z
+DTEND:20261221T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:Stariy Bog Club vs Recrent Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T130000Z
+UID:pandascore-match-1885164@esport-ics
+DTSTART:20261223T130000Z
+DTEND:20261223T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:GPK Club vs Recrent Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T160000Z
+UID:pandascore-match-1885165@esport-ics
+DTSTART:20261223T160000Z
+DTEND:20261223T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:Recrent Club vs Rostikfacekid Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T190000Z
+UID:pandascore-match-1885169@esport-ics
+DTSTART:20261224T190000Z
+DTEND:20261224T211500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:Recrent Club vs Stray Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
 END:VCALENDAR

@@ -201,13 +201,13 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:Mnsp vs Legends Gaming
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261220T140000Z
+DTSTAMP:20261220T150000Z
 UID:pandascore-match-1872344@esport-ics
-DTSTART:20261220T140000Z
-DTEND:20261220T161500Z
+DTSTART:20261220T150000Z
+DTEND:20261220T171500Z
 CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
@@ -226,6 +226,17 @@ SUMMARY:MODUS vs Legends Gaming
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261222T090000Z
+UID:pandascore-match-1885032@esport-ics
+DTSTART:20261222T090000Z
+DTEND:20261222T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261223T080000Z
 UID:pandascore-match-1872354@esport-ics
 DTSTART:20261223T080000Z
@@ -237,6 +248,17 @@ SUMMARY:TS.A vs Legends Gaming
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261223T120000Z
+UID:pandascore-match-1885040@esport-ics
+DTSTART:20261223T120000Z
+DTEND:20261223T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:LYNX vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261224T170000Z
 UID:pandascore-match-1872361@esport-ics
 DTSTART:20261224T170000Z
@@ -246,5 +268,27 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:Z10 vs Legends Gaming
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T120000Z
+UID:pandascore-match-1885037@esport-ics
+DTSTART:20261225T120000Z
+DTEND:20261225T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS.A vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T180000Z
+UID:pandascore-match-1885039@esport-ics
+DTSTART:20261225T180000Z
+DTEND:20261225T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:Legends Gaming vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

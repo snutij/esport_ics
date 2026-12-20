@@ -339,6 +339,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs\n
  Watch: https://www.twitch.tv/valorant_pacific
 SUMMARY:Grand Final: MeatZn vs SPE
+URL:https://www.twitch.tv/valorant_pacific
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270112T130000Z
+UID:pandascore-match-1885002@esport-ics
+DTSTART:20270112T130000Z
+DTEND:20270112T151500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff 2027 - Playoffs\nWatch: https://www.twitc
+ h.tv/valorant_pacific
+SUMMARY:Upper Bracket Round 1 match 4: SPE vs XE
 URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

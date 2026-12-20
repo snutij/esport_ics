@@ -200,7 +200,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 3 2026 - Playoffs\nWatch: https:/
  /www.twitch.tv/epc_en
 SUMMARY:Upper bracket quarterfinal 3: P- vs TS
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T130000Z
@@ -211,7 +211,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:ALL vs P-
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261114T130000Z
@@ -222,7 +222,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:IAC vs P-
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T160000Z
@@ -233,7 +233,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:Red John vs P-
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T190000Z
@@ -244,7 +244,7 @@ CLASS:PUBLIC
 DESCRIPTION:Asgard Championship - Season 2 2026 - Group B\nWatch: https://w
  ww.twitch.tv/asgard_championship2
 SUMMARY:P- vs CH
-URL;VALUE=URI:https://www.twitch.tv/asgard_championship2
+URL:https://www.twitch.tv/asgard_championship2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261117T190000Z
@@ -255,7 +255,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:IAC vs P-
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261119T190000Z
@@ -266,7 +266,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:PckCp vs P-
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T130000Z
@@ -277,7 +277,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:P- vs TS
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261121T100000Z
@@ -288,6 +288,39 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 41 2026 - Group B\nWatch: https://
  kick.com/epldota_en2
 SUMMARY:PR vs P-
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T150000Z
+UID:pandascore-match-1885049@esport-ics
+DTSTART:20261222T150000Z
+DTEND:20261222T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:P- vs V
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T150000Z
+UID:pandascore-match-1885051@esport-ics
+DTSTART:20261223T150000Z
+DTEND:20261223T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:CH vs P-
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T090000Z
+UID:pandascore-match-1885052@esport-ics
+DTSTART:20261224T090000Z
+DTEND:20261224T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:Z10 vs P-
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

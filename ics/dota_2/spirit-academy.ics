@@ -1142,6 +1142,17 @@ SUMMARY:YeS vs TS.A
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261222T180000Z
+UID:pandascore-match-1885033@esport-ics
+DTSTART:20261222T180000Z
+DTEND:20261222T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS.A vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261223T080000Z
 UID:pandascore-match-1872354@esport-ics
 DTSTART:20261223T080000Z
@@ -1164,6 +1175,17 @@ SUMMARY:KALMY vs TS.A
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261223T180000Z
+UID:pandascore-match-1885034@esport-ics
+DTSTART:20261223T180000Z
+DTEND:20261223T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs TS.A
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261224T080000Z
 UID:pandascore-match-1872358@esport-ics
 DTSTART:20261224T080000Z
@@ -1175,6 +1197,17 @@ SUMMARY:TS.A vs 4P
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261224T120000Z
+UID:pandascore-match-1885035@esport-ics
+DTSTART:20261224T120000Z
+DTEND:20261224T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:LYNX vs TS.A
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T080000Z
 UID:pandascore-match-1872362@esport-ics
 DTSTART:20261225T080000Z
@@ -1184,5 +1217,16 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:TS.A vs GGS
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T120000Z
+UID:pandascore-match-1885037@esport-ics
+DTSTART:20261225T120000Z
+DTEND:20261225T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS.A vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

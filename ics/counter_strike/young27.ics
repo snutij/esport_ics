@@ -105,6 +105,17 @@ SUMMARY:Lower Bracket Round 2 Match 3: Y27 vs TPE
 URL:https://kick.com/cct_cs3
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261223T060000Z
+UID:pandascore-match-1885399@esport-ics
+DTSTART:20261223T060000Z
+DTEND:20261223T064500Z
+CLASS:PUBLIC
+DESCRIPTION:LG UltraGear Cup - 2026 - Group B\nWatch: https://www.twitch.tv
+ /myskill_top
+SUMMARY:WW vs Y27
+URL;VALUE=URI:https://www.twitch.tv/myskill_top
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T150000Z
 UID:pandascore-match-1884276@esport-ics
 DTSTART:20261225T150000Z

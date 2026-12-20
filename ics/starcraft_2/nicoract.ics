@@ -157,7 +157,7 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:Nicoract vs Percival
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261220T124000Z
@@ -168,7 +168,7 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:Nicoract vs Rogue
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261220T132000Z
@@ -176,10 +176,8 @@ UID:pandascore-match-1883228@esport-ics
 DTSTART:20261220T132000Z
 DTEND:20261220T153500Z
 CLASS:PUBLIC
-DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
- wardiii
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2
 SUMMARY:Nicoract vs Zoun
-URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261220T140000Z

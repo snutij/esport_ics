@@ -1406,7 +1406,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:COK vs LYNX
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T130000Z
@@ -1418,5 +1418,49 @@ DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:LYNX vs HULIGANI
 URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T180000Z
+UID:pandascore-match-1885031@esport-ics
+DTSTART:20261221T180000Z
+DTEND:20261221T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs LYNX
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T120000Z
+UID:pandascore-match-1885040@esport-ics
+DTSTART:20261223T120000Z
+DTEND:20261223T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:LYNX vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T120000Z
+UID:pandascore-match-1885035@esport-ics
+DTSTART:20261224T120000Z
+DTEND:20261224T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:LYNX vs TS.A
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T150000Z
+UID:pandascore-match-1885038@esport-ics
+DTSTART:20261225T150000Z
+DTEND:20261225T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:LYNX vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

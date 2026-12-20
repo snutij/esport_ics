@@ -299,6 +299,28 @@ CLASS:PUBLIC
 DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
  ube.com/@Sentinels
 SUMMARY:SEN vs 100T
-URL;VALUE=URI:https://www.youtube.com/@Sentinels
+URL:https://www.youtube.com/@Sentinels
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T200000Z
+UID:pandascore-match-1881142@esport-ics
+DTSTART:20261220T200000Z
+DTEND:20261220T221500Z
+CLASS:PUBLIC
+DESCRIPTION:SEN City Classic - 2026 - Playoffs\nWatch: https://www.youtube.
+ com/@Sentinels/live
+SUMMARY:Semifinals: SEN vs FNC
+URL;VALUE=URI:https://www.youtube.com/@Sentinels/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T230000Z
+UID:pandascore-match-1885096@esport-ics
+DTSTART:20270115T230000Z
+DTEND:20270116T011500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff 2027 - Playoffs\nWatch: https://www.kick
+ .com/valorant_americas
+SUMMARY:Upper Bracket Round 1 match 4: SRB vs SEN
+URL;VALUE=URI:https://www.kick.com/valorant_americas
 END:VEVENT
 END:VCALENDAR

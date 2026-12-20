@@ -426,7 +426,7 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Brimstone\nWatch: https://w
  ww.twitch.tv/redbull
 SUMMARY:T1 vs FNC
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261212T030000Z
@@ -437,6 +437,17 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Brimstone\nWatch: https://w
  ww.twitch.tv/redbull
 SUMMARY:T1 vs YFP
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270113T100000Z
+UID:pandascore-match-1885003@esport-ics
+DTSTART:20270113T100000Z
+DTEND:20270113T121500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff 2027 - Playoffs\nWatch: https://www.twitc
+ h.tv/valorant_pacific
+SUMMARY:Upper Bracket Quarterfinal 1: T1 vs TBD
+URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
 END:VEVENT
 END:VCALENDAR

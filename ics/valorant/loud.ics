@@ -395,6 +395,17 @@ CLASS:PUBLIC
 DESCRIPTION:SEN City Classic - 2026 - Group  Stage\nWatch: https://www.yout
  ube.com/watch?v=Oq7iFj0j_pU
 SUMMARY:LOUD vs 100T
-URL;VALUE=URI:https://www.youtube.com/watch?v=Oq7iFj0j_pU
+URL:https://www.youtube.com/watch?v=Oq7iFj0j_pU
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T230000Z
+UID:pandascore-match-1885100@esport-ics
+DTSTART:20270117T230000Z
+DTEND:20270118T011500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff 2027 - Playoffs\nWatch: https://www.kick
+ .com/valorant_americas
+SUMMARY:Upper Bracket Quarterfinal 4: LOUD vs TBD
+URL;VALUE=URI:https://www.kick.com/valorant_americas
 END:VEVENT
 END:VCALENDAR

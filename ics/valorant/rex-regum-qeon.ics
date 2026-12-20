@@ -263,4 +263,15 @@ CLASS:PUBLIC
 DESCRIPTION:Gwangju Esports Series - 2026 - Group Stage
 SUMMARY:Gen.G vs RRQ
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270112T100000Z
+UID:pandascore-match-1885001@esport-ics
+DTSTART:20270112T100000Z
+DTEND:20270112T121500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff 2027 - Playoffs\nWatch: https://www.twitc
+ h.tv/valorant_pacific
+SUMMARY:Upper Bracket Round 1 match 3: RRQ vs GAM
+URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
+END:VEVENT
 END:VCALENDAR

@@ -441,7 +441,7 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:SRB vs LOUD
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261212T000000Z
@@ -452,6 +452,17 @@ CLASS:PUBLIC
 DESCRIPTION:Red Bull Home Ground - 2026 - Group Sage\nWatch: https://www.tw
  itch.tv/redbull
 SUMMARY:SRB vs SEN
-URL;VALUE=URI:https://www.twitch.tv/redbull
+URL:https://www.twitch.tv/redbull
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T230000Z
+UID:pandascore-match-1885096@esport-ics
+DTSTART:20270115T230000Z
+DTEND:20270116T011500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Americas Kickoff 2027 - Playoffs\nWatch: https://www.kick
+ .com/valorant_americas
+SUMMARY:Upper Bracket Round 1 match 4: SRB vs SEN
+URL;VALUE=URI:https://www.kick.com/valorant_americas
 END:VEVENT
 END:VCALENDAR

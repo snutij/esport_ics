@@ -91,7 +91,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:4iki vs Troll Division
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T150000Z
@@ -102,6 +102,39 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 4 2026 - Decider\nWatch: https://
  www.twitch.tv/epc_en
 SUMMARY:Amaru Gaming vs Troll Division
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T120000Z
+UID:pandascore-match-1885047@esport-ics
+DTSTART:20261221T120000Z
+DTEND:20261221T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:Troll Division vs V
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T090000Z
+UID:pandascore-match-1885050@esport-ics
+DTSTART:20261223T090000Z
+DTEND:20261223T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:Z10 vs Troll Division
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T180000Z
+UID:pandascore-match-1885053@esport-ics
+DTSTART:20261224T180000Z
+DTEND:20261224T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:CH vs Troll Division
 URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

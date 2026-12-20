@@ -117,4 +117,37 @@ CLASS:PUBLIC
 DESCRIPTION:Winline Star Series - Season 4 2026 - Playoffs
 SUMMARY:Upper Bracket Semifinal 2: Rostikfacekid Club vs Stariy Bog Club
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T160000Z
+UID:pandascore-match-1885165@esport-ics
+DTSTART:20261223T160000Z
+DTEND:20261223T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:Recrent Club vs Rostikfacekid Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T190000Z
+UID:pandascore-match-1885166@esport-ics
+DTSTART:20261223T190000Z
+DTEND:20261223T211500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:Rostikfacekid Club vs Stray Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T130000Z
+UID:pandascore-match-1885167@esport-ics
+DTSTART:20261224T130000Z
+DTEND:20261224T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:GPK Club vs Rostikfacekid Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
 END:VCALENDAR

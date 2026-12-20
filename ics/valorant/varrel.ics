@@ -220,4 +220,15 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Korea Closed Qualifier 2027 - Playoffs
 SUMMARY:Grand Final: NS vs VARREL
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270113T130000Z
+UID:pandascore-match-1885004@esport-ics
+DTSTART:20270113T130000Z
+DTEND:20270113T151500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - Pacific Kickoff 2027 - Playoffs\nWatch: https://www.twitc
+ h.tv/valorant_pacific
+SUMMARY:Upper Bracket Quarterfinal 2: VARREL vs TBD
+URL;VALUE=URI:https://www.twitch.tv/valorant_pacific
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GPK Club
+SLUG:gpk-club
+BEGIN:VEVENT
+DTSTAMP:20261221T160000Z
+UID:pandascore-match-1885162@esport-ics
+DTSTART:20261221T160000Z
+DTEND:20261221T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:GPK Club vs Stariy Bog Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T130000Z
+UID:pandascore-match-1885164@esport-ics
+DTSTART:20261223T130000Z
+DTEND:20261223T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:GPK Club vs Recrent Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T130000Z
+UID:pandascore-match-1885167@esport-ics
+DTSTART:20261224T130000Z
+DTEND:20261224T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:GPK Club vs Rostikfacekid Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T160000Z
+UID:pandascore-match-1885168@esport-ics
+DTSTART:20261224T160000Z
+DTEND:20261224T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:GPK Club vs Stray Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+END:VCALENDAR

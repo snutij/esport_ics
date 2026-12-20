@@ -963,6 +963,28 @@ SUMMARY:TS vs LYNX
 URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261221T180000Z
+UID:pandascore-match-1885031@esport-ics
+DTSTART:20261221T180000Z
+DTEND:20261221T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs LYNX
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T090000Z
+UID:pandascore-match-1885032@esport-ics
+DTSTART:20261222T090000Z
+DTEND:20261222T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs Legends Gaming
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261222T160000Z
 UID:pandascore-match-1876579@esport-ics
 DTSTART:20261222T160000Z
@@ -1007,6 +1029,17 @@ SUMMARY:HULIGANI vs TS
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261223T180000Z
+UID:pandascore-match-1885034@esport-ics
+DTSTART:20261223T180000Z
+DTEND:20261223T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs TS.A
+URL;VALUE=URI:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261224T110000Z
 UID:pandascore-match-1872359@esport-ics
 DTSTART:20261224T110000Z
@@ -1016,6 +1049,17 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:MODUS vs TS
 URL:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T150000Z
+UID:pandascore-match-1885036@esport-ics
+DTSTART:20261224T150000Z
+DTEND:20261224T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
+ h: https://www.twitch.tv/epc_en
+SUMMARY:TS vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T080000Z

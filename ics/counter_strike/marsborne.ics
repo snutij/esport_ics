@@ -978,7 +978,9 @@ UID:pandascore-match-1877807@esport-ics
 DTSTART:20261221T013000Z
 DTEND:20261221T034500Z
 CLASS:PUBLIC
-DESCRIPTION:ESEA - North American Finals season 59 2026 - Playoffs
+DESCRIPTION:ESEA - North American Finals season 59 2026 - Playoffs\nWatch: 
+ https://www.twitch.tv/endiez
 SUMMARY:Grand Final: MARS vs FV
+URL;VALUE=URI:https://www.twitch.tv/endiez
 END:VEVENT
 END:VCALENDAR
