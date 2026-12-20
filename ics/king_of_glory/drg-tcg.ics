@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DRG TCG
+SLUG:drg-tcg
+BEGIN:VEVENT
+DTSTAMP:20261231T090000Z
+UID:pandascore-match-1878586@esport-ics
+DTSTART:20261231T090000Z
+DTEND:20261231T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Q9 vs DRG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270106T120000Z
+UID:pandascore-match-1878590@esport-ics
+DTSTART:20270106T120000Z
+DTEND:20270106T154500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:KSG vs DRG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270108T060000Z
+UID:pandascore-match-1878592@esport-ics
+DTSTART:20270108T060000Z
+DTEND:20270108T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:Hero vs DRG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T090000Z
+UID:pandascore-match-1878600@esport-ics
+DTSTART:20270114T090000Z
+DTEND:20270114T124500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:DYG vs DRG
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270116T060000Z
+UID:pandascore-match-1878597@esport-ics
+DTSTART:20270116T060000Z
+DTEND:20270116T094500Z
+CLASS:PUBLIC
+DESCRIPTION:King Pro League - Spring 2027 - Stage 1 Group 3\nWatch: https:/
+ /www.twitch.tv/hok_esports_kpl
+SUMMARY:DRG vs WE
+URL;VALUE=URI:https://www.twitch.tv/hok_esports_kpl
+END:VEVENT
+END:VCALENDAR

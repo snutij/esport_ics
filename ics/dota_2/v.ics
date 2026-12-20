@@ -102,7 +102,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Group A\nWatch: https://kick.com/
  epldota_en2
 SUMMARY:HULIGANI vs V
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T100000Z
@@ -116,10 +116,10 @@ SUMMARY:CH vs V
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261221T150000Z
 UID:pandascore-match-1885047@esport-ics
-DTSTART:20261221T120000Z
-DTEND:20261221T141500Z
+DTSTART:20261221T150000Z
+DTEND:20261221T171500Z
 CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
  h: https://www.twitch.tv/epc_en
@@ -134,7 +134,7 @@ DTEND:20261222T141500Z
 CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
  h: https://www.twitch.tv/epc_en
-SUMMARY:CH vs V
+SUMMARY:ECP vs V
 URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT

@@ -929,4 +929,15 @@ DESCRIPTION:CCT Europe - Contenders #12 2026 - Playoffs\nWatch: https://kic
 SUMMARY:Lower Bracket Semifinal: FOR vs ENCELADE
 URL;VALUE=URI:https://kick.com/cct_cs3
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T113000Z
+UID:pandascore-match-1885228@esport-ics
+DTSTART:20261221T113000Z
+DTEND:20261221T134500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Upper Bracket Round 1 match 2: FOR vs KOMANDA
+URL;VALUE=URI:https://kick.com/united21_en
+END:VEVENT
 END:VCALENDAR

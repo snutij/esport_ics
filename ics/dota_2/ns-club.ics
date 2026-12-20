@@ -94,8 +94,10 @@ UID:pandascore-match-1885174@esport-ics
 DTSTART:20261222T130000Z
 DTEND:20261222T151500Z
 CLASS:PUBLIC
-DESCRIPTION:Winline Star Series - Season 5 2026 - Group B
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
 SUMMARY:NS Club vs KC
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261222T160000Z
@@ -103,8 +105,10 @@ UID:pandascore-match-1885175@esport-ics
 DTSTART:20261222T160000Z
 DTEND:20261222T181500Z
 CLASS:PUBLIC
-DESCRIPTION:Winline Star Series - Season 5 2026 - Group B
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
 SUMMARY:NS Club vs Rostik999 Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261223T100000Z
@@ -112,7 +116,9 @@ UID:pandascore-match-1885177@esport-ics
 DTSTART:20261223T100000Z
 DTEND:20261223T121500Z
 CLASS:PUBLIC
-DESCRIPTION:Winline Star Series - Season 5 2026 - Group B
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
 SUMMARY:NS Club vs Daxak Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
 END:VEVENT
 END:VCALENDAR

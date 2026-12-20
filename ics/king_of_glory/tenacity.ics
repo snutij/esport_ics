@@ -421,6 +421,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
  tch: https://www.youtube.com/watch?v=Xh4ubDx2Kk4
 SUMMARY:Lower bracket quarterfinal 1: FS vs TEN
-URL;VALUE=URI:https://www.youtube.com/watch?v=Xh4ubDx2Kk4
+URL:https://www.youtube.com/watch?v=Xh4ubDx2Kk4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T100000Z
+UID:pandascore-match-1872468@esport-ics
+DTSTART:20261226T100000Z
+DTEND:20261226T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
+ tch: https://www.youtube.com/@LienQuanMobileSportsGarena
+SUMMARY:Lower bracket semifinal: TEN vs BRU
+URL;VALUE=URI:https://www.youtube.com/@LienQuanMobileSportsGarena
 END:VEVENT
 END:VCALENDAR

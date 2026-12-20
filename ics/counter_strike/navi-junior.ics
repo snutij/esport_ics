@@ -1197,6 +1197,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
  /kick.com/eplcs_en
 SUMMARY:Quarterfinal 4: NAVI.J vs QUA
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T113000Z
+UID:pandascore-match-1856468@esport-ics
+DTSTART:20261221T113000Z
+DTEND:20261221T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
+ /kick.com/eplcs_en
+SUMMARY:Semifinal 2: GLT vs NAVI.J
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR
