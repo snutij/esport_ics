@@ -1527,6 +1527,17 @@ SUMMARY:Quarterfinal 2: FORZE.R vs FF
 URL:https://kick.com/eplcs_en
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261221T090000Z
+UID:pandascore-match-1856467@esport-ics
+DTSTART:20261221T090000Z
+DTEND:20261221T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
+ /kick.com/eplcs_en
+SUMMARY:Semifinal 1: Nice Try vs FF
+URL;VALUE=URI:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261221T113000Z
 UID:pandascore-match-1856468@esport-ics
 DTSTART:20261221T113000Z
@@ -1535,6 +1546,6 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
  /kick.com/eplcs_en
 SUMMARY:Semifinal 2: FF vs TBD
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

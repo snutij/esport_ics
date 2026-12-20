@@ -300,6 +300,17 @@ CLASS:PUBLIC
 DESCRIPTION:Stellar Fest 2 - Lunar Cup 2026 - Playoffs\nWatch: https://twit
  ch.tv/UrsaTV_eSports
 SUMMARY:Upper Bracket Final: Serral vs Clem
+URL:https://twitch.tv/UrsaTV_eSports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T190000Z
+UID:pandascore-match-1883192@esport-ics
+DTSTART:20261220T190000Z
+DTEND:20261221T001500Z
+CLASS:PUBLIC
+DESCRIPTION:Stellar Fest 2 - Lunar Cup 2026 - Playoffs\nWatch: https://twit
+ ch.tv/UrsaTV_eSports
+SUMMARY:Lower Bracket Final: Serral vs TBD
 URL;VALUE=URI:https://twitch.tv/UrsaTV_eSports
 END:VEVENT
 END:VCALENDAR

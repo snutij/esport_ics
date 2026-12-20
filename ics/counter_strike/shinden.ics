@@ -977,6 +977,17 @@ CLASS:PUBLIC
 DESCRIPTION:Punto Gamers Cup - Season 2 2026 - Playoffs\nWatch: https://www
  .twitch.tv/puntogamers_
 SUMMARY:Upper Bracket Semifinal 2: SHIN vs PPG
+URL:https://www.twitch.tv/puntogamers_
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261220T230000Z
+UID:pandascore-match-1871774@esport-ics
+DTSTART:20261220T230000Z
+DTEND:20261221T011500Z
+CLASS:PUBLIC
+DESCRIPTION:Punto Gamers Cup - Season 2 2026 - Playoffs\nWatch: https://www
+ .twitch.tv/puntogamers_
+SUMMARY:Grand Final: SHIN vs TBD
 URL;VALUE=URI:https://www.twitch.tv/puntogamers_
 END:VEVENT
 END:VCALENDAR
