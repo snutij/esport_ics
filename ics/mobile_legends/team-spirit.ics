@@ -604,6 +604,15 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Continental Championships - Season 8 2026 - Playoffs\nWatc
  h: https://www.twitch.tv/mlbb_cis
 SUMMARY:Grand Final: TS vs TBD
-URL;VALUE=URI:https://www.twitch.tv/mlbb_cis
+URL:https://www.twitch.tv/mlbb_cis
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T110000Z
+UID:pandascore-match-1875390@esport-ics
+DTSTART:20270103T110000Z
+DTEND:20270103T114500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Group Stage
+SUMMARY:Round 1: TS vs AR
 END:VEVENT
 END:VCALENDAR

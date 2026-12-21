@@ -531,6 +531,15 @@ CLASS:PUBLIC
 DESCRIPTION:MPL Indonesia - Season 18 2026 - Playoffs\nWatch: https://www.y
  outube.com/@MobileLegends5v5MOBA/live
 SUMMARY:Grand Final: NAVI vs BTR
-URL;VALUE=URI:https://www.youtube.com/@MobileLegends5v5MOBA/live
+URL:https://www.youtube.com/@MobileLegends5v5MOBA/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T120000Z
+UID:pandascore-match-1875391@esport-ics
+DTSTART:20270103T120000Z
+DTEND:20270103T124500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Group Stage
+SUMMARY:Round 1: BTR vs REY
 END:VEVENT
 END:VCALENDAR

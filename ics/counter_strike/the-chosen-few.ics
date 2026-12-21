@@ -194,6 +194,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Upper Bracket Round 1 match 1: BBV vs TCF
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T090000Z
+UID:pandascore-match-1885240@esport-ics
+DTSTART:20261223T090000Z
+DTEND:20261223T111500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Lower Bracket Round 1 Match 1: TCF vs TBD
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR

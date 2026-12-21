@@ -377,6 +377,15 @@ CLASS:PUBLIC
 DESCRIPTION:MPL Philippines - Season 18 2026 - Playoffs\nWatch: https://www
  .youtube.com/@mplph.official/live
 SUMMARY:Grand Final: FLCP vs AR
-URL;VALUE=URI:https://www.youtube.com/@mplph.official/live
+URL:https://www.youtube.com/@mplph.official/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T110000Z
+UID:pandascore-match-1875390@esport-ics
+DTSTART:20270103T110000Z
+DTEND:20270103T114500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Group Stage
+SUMMARY:Round 1: TS vs AR
 END:VEVENT
 END:VCALENDAR

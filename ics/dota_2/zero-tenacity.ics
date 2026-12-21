@@ -1509,17 +1509,6 @@ SUMMARY:Z10 vs TS.A
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261222T110000Z
-UID:pandascore-match-1872333@esport-ics
-DTSTART:20261222T110000Z
-DTEND:20261222T131500Z
-CLASS:PUBLIC
-DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
- itch.tv/cisdota2
-SUMMARY:Z10 vs Mnsp
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261222T160000Z
 UID:pandascore-match-1876579@esport-ics
 DTSTART:20261222T160000Z
@@ -1605,6 +1594,17 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
  h: https://www.twitch.tv/epc_en
 SUMMARY:Z10 vs ECP
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T170000Z
+UID:pandascore-match-1872333@esport-ics
+DTSTART:20261225T170000Z
+DTEND:20261225T191500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:Z10 vs Mnsp
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

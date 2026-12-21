@@ -580,7 +580,7 @@ CLASS:PUBLIC
 DESCRIPTION:World Championship - M8 2026 - Wildcard Group A\nWatch: https:/
  /www.youtube.com/@mlbbesportsofficial/live
 SUMMARY:TEC.AR vs YNDX
-URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+URL:https://www.youtube.com/@mlbbesportsofficial/live
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261217T141000Z
@@ -591,6 +591,15 @@ CLASS:PUBLIC
 DESCRIPTION:World Championship - M8 2026 - Wildcard Group A\nWatch: https:/
  /www.youtube.com/@mlbbesportsofficial/live
 SUMMARY:GG vs YNDX
-URL;VALUE=URI:https://www.youtube.com/@mlbbesportsofficial/live
+URL:https://www.youtube.com/@mlbbesportsofficial/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T160000Z
+UID:pandascore-match-1875395@esport-ics
+DTSTART:20270103T160000Z
+DTEND:20270103T164500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Group Stage
+SUMMARY:Round 1: FLC vs YNDX
 END:VEVENT
 END:VCALENDAR

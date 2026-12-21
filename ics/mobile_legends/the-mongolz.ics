@@ -80,6 +80,15 @@ CLASS:PUBLIC
 DESCRIPTION:Games of the Future - 2026 - Group C\nWatch: https://www.youtub
  e.com/watch?v=bv3NFTljwXU
 SUMMARY:Lower bracket final: RORA vs MNZ
-URL;VALUE=URI:https://www.youtube.com/watch?v=bv3NFTljwXU
+URL:https://www.youtube.com/watch?v=bv3NFTljwXU
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T150000Z
+UID:pandascore-match-1875394@esport-ics
+DTSTART:20270103T150000Z
+DTEND:20270103T154500Z
+CLASS:PUBLIC
+DESCRIPTION:World Championship - M8 2026 - Group Stage
+SUMMARY:Round 1: MNZ vs FLCP
 END:VEVENT
 END:VCALENDAR

@@ -1535,7 +1535,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
  /kick.com/eplcs_en
 SUMMARY:Semifinal 1: Nice Try vs FF
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T113000Z
@@ -1547,5 +1547,16 @@ DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
  /kick.com/eplcs_en
 SUMMARY:Semifinal 2: FF vs TBD
 URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T090000Z
+UID:pandascore-match-1856471@esport-ics
+DTSTART:20261223T090000Z
+DTEND:20261223T124500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
+ /kick.com/eplcs_en
+SUMMARY:Grand Final: FF vs TBD
+URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR
