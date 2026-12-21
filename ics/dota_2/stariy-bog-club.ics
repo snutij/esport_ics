@@ -133,28 +133,26 @@ CLASS:PUBLIC
 DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
  ww.twitch.tv/winlinestarseries
 SUMMARY:Stariy Bog Club vs Recrent Club
-URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+URL:https://www.twitch.tv/winlinestarseries
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261221T160000Z
-UID:pandascore-match-1885162@esport-ics
-DTSTART:20261221T160000Z
-DTEND:20261221T181500Z
-CLASS:PUBLIC
-DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
- ww.twitch.tv/winlinestarseries
-SUMMARY:GPK Club vs Stariy Bog Club
-URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261222T130000Z
+DTSTAMP:20261222T190000Z
 UID:pandascore-match-1885163@esport-ics
-DTSTART:20261222T130000Z
-DTEND:20261222T151500Z
+DTSTART:20261222T190000Z
+DTEND:20261222T211500Z
 CLASS:PUBLIC
 DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
  ww.twitch.tv/winlinestarseries
 SUMMARY:Stariy Bog Club vs Stray Club
 URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T160000Z
+UID:pandascore-match-1885162@esport-ics
+DTSTART:20261223T160000Z
+DTEND:20261223T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A
+SUMMARY:GPK Club vs Stariy Bog Club
 END:VEVENT
 END:VCALENDAR

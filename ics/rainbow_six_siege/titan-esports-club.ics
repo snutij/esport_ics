@@ -256,6 +256,17 @@ CLASS:PUBLIC
 DESCRIPTION:CN League - Stage 2 2026 - Group Stage\nWatch: https://www.twit
  ch.tv/esix_france
 SUMMARY:Titan Esports Club vs KZ
-URL;VALUE=URI:https://www.twitch.tv/esix_france
+URL:https://www.twitch.tv/esix_france
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T120000Z
+UID:pandascore-match-1887924@esport-ics
+DTSTART:20261226T120000Z
+DTEND:20261226T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
+ nWatch: https://www.twitch.tv/rainbow6
+SUMMARY:Lower Bracket Round 1 match 1: Titan Esports Club vs TBD
+URL;VALUE=URI:https://www.twitch.tv/rainbow6
 END:VEVENT
 END:VCALENDAR

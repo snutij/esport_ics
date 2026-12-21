@@ -234,6 +234,17 @@ CLASS:PUBLIC
 DESCRIPTION:CN League - Stage 2 2026 - Group Stage\nWatch: https://www.twit
  ch.tv/rainbow6
 SUMMARY:LEV vs POZY
+URL:https://www.twitch.tv/rainbow6
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T120000Z
+UID:pandascore-match-1887919@esport-ics
+DTSTART:20261225T120000Z
+DTEND:20261225T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
+ nWatch: https://www.twitch.tv/rainbow6
+SUMMARY:Upper Bracket Quarterfinal 1: LEV vs OC
 URL;VALUE=URI:https://www.twitch.tv/rainbow6
 END:VEVENT
 END:VCALENDAR

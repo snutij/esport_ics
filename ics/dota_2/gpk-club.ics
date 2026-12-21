@@ -6,17 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:GPK Club
 SLUG:gpk-club
 BEGIN:VEVENT
-DTSTAMP:20261221T160000Z
-UID:pandascore-match-1885162@esport-ics
-DTSTART:20261221T160000Z
-DTEND:20261221T181500Z
-CLASS:PUBLIC
-DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
- ww.twitch.tv/winlinestarseries
-SUMMARY:GPK Club vs Stariy Bog Club
-URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261223T130000Z
 UID:pandascore-match-1885164@esport-ics
 DTSTART:20261223T130000Z
@@ -26,6 +15,15 @@ DESCRIPTION:Winline Star Series - Season 5 2026 - Group A\nWatch: https://w
  ww.twitch.tv/winlinestarseries
 SUMMARY:GPK Club vs Recrent Club
 URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261223T160000Z
+UID:pandascore-match-1885162@esport-ics
+DTSTART:20261223T160000Z
+DTEND:20261223T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group A
+SUMMARY:GPK Club vs Stariy Bog Club
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261224T130000Z

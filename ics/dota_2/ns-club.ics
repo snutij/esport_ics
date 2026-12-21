@@ -121,4 +121,15 @@ DESCRIPTION:Winline Star Series - Season 5 2026 - Group B\nWatch: https://w
 SUMMARY:NS Club vs Daxak Club
 URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T160000Z
+UID:pandascore-match-1888397@esport-ics
+DTSTART:20261224T160000Z
+DTEND:20261224T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group B\nWatch: https://w
+ ww.twitch.tv/winlinestarseries
+SUMMARY:Cooman Club vs NS Club
+URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
 END:VCALENDAR

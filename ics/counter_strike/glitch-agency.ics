@@ -58,6 +58,17 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
  /kick.com/eplcs_en
 SUMMARY:Semifinal 2: GLT vs NAVI.J
+URL:https://kick.com/eplcs_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T090000Z
+UID:pandascore-match-1856469@esport-ics
+DTSTART:20261222T090000Z
+DTEND:20261222T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Season 11 2026 - Playoffs\nWatch: https:/
+ /kick.com/eplcs_en
+SUMMARY:3rd Place Match: Nice Try vs GLT
 URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

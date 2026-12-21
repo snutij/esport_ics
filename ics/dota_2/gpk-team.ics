@@ -69,6 +69,17 @@ CLASS:PUBLIC
 DESCRIPTION:1win Streamers League - #4 2026 - Playoffs\nWatch: https://www.
  twitch.tv/1win_sl_dota
 SUMMARY:Upper Bracket Final: Stray vs gpk Team
+URL:https://www.twitch.tv/1win_sl_dota
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T140000Z
+UID:pandascore-match-1882311@esport-ics
+DTSTART:20261222T140000Z
+DTEND:20261222T174500Z
+CLASS:PUBLIC
+DESCRIPTION:1win Streamers League - #4 2026 - Playoffs\nWatch: https://www.
+ twitch.tv/1win_sl_dota
+SUMMARY:Grand Final: gpk Team vs TBD
 URL;VALUE=URI:https://www.twitch.tv/1win_sl_dota
 END:VEVENT
 END:VCALENDAR
