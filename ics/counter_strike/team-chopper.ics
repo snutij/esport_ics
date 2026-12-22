@@ -14,7 +14,7 @@ CLASS:PUBLIC
 DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
  s://www.twitch.tv/betboom_sb_cs
 SUMMARY:CHO vs Shadowkek
-URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
+URL:https://www.twitch.tv/betboom_sb_cs
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261219T190000Z
@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Group B\nWatch: http
  s://www.twitch.tv/betboom_sb_cs
 SUMMARY:CHO vs buster
+URL:https://www.twitch.tv/betboom_sb_cs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261222T120000Z
+UID:pandascore-match-1882376@esport-ics
+DTSTART:20261222T120000Z
+DTEND:20261222T141500Z
+CLASS:PUBLIC
+DESCRIPTION:BetBoom Streamers Battle - Season 7 2026 - Playoffs\nWatch: htt
+ ps://www.twitch.tv/betboom_sb_cs
+SUMMARY:Upper Bracket Quarterfinal 1: CHO vs AUNK
 URL;VALUE=URI:https://www.twitch.tv/betboom_sb_cs
 END:VEVENT
 END:VCALENDAR
