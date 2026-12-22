@@ -64,15 +64,6 @@ SUMMARY:Cooman Club vs Daxak Club
 URL:https://www.twitch.tv/winlinestarseries
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261223T100000Z
-UID:pandascore-match-1885176@esport-ics
-DTSTART:20261223T100000Z
-DTEND:20261223T121500Z
-CLASS:PUBLIC
-DESCRIPTION:Winline Star Series - Season 5 2026 - Group B
-SUMMARY:KC vs Cooman Club
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261223T160000Z
 UID:pandascore-match-1885178@esport-ics
 DTSTART:20261223T160000Z
@@ -82,6 +73,15 @@ DESCRIPTION:Winline Star Series - Season 5 2026 - Group B\nWatch: https://w
  ww.twitch.tv/winlinestarseries
 SUMMARY:Cooman Club vs Rostik999 Club
 URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T130000Z
+UID:pandascore-match-1885176@esport-ics
+DTSTART:20261224T130000Z
+DTEND:20261224T151500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Group B
+SUMMARY:KC vs Cooman Club
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261224T160000Z

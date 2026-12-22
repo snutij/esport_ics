@@ -382,6 +382,17 @@ CLASS:PUBLIC
 DESCRIPTION:TESFED Turkish Cup - 2026 - Playoffs\nWatch: https://www.twitch
  .tv/tesfed
 SUMMARY:Lower Bracket Final: BBL vs EF
+URL:https://www.twitch.tv/tesfed
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T113000Z
+UID:pandascore-match-1874464@esport-ics
+DTSTART:20261227T113000Z
+DTEND:20261227T151500Z
+CLASS:PUBLIC
+DESCRIPTION:TESFED Turkish Cup - 2026 - Playoffs\nWatch: https://www.twitch
+ .tv/tesfed
+SUMMARY:Grand Final: FUT vs EF
 URL;VALUE=URI:https://www.twitch.tv/tesfed
 END:VEVENT
 END:VCALENDAR
