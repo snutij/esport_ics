@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="calendar" aria-hidden="true" viewBox="0 0 680 400" fill="none">
+  <defs>
+    <linearGradient id="beam" x2=".92" y2=".35">
+      <stop stop-color="#33f9ff"/><stop offset=".3" stop-color="#66bfff"/><stop offset=".55" stop-color="#6468ff"/>
+      <stop offset=".83" stop-color="#bd6aff"/><stop offset="1" stop-color="#ff95f9"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#147297"/><stop offset=".27" stop-color="#163364"/><stop offset=".63" stop-color="#191841"/><stop offset="1" stop-color="#421f66"/>
+    </linearGradient>
+    <linearGradient id="titanium">
+      <stop stop-color="#2641a5"/><stop offset=".2" stop-color="#b5ffff"/><stop offset=".32" stop-color="white"/>
+      <stop offset=".52" stop-color="#6ad9ff"/><stop offset=".78" stop-color="#7784ed"/><stop offset="1" stop-color="#46358a"/>
+    </linearGradient>
+    <linearGradient id="ice" x2=".8" y2="1">
+      <stop stop-color="#dbffff"/><stop offset=".45" stop-color="#51f4ff"/><stop offset="1" stop-color="#436aff"/>
+    </linearGradient>
+    <linearGradient id="fire" x2=".7" y2="1">
+      <stop stop-color="#fff1f9"/><stop offset=".4" stop-color="#ff72ab"/><stop offset="1" stop-color="#fa2573"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="white"/><stop offset=".08" stop-color="#bdeeff" stop-opacity=".9"/><stop offset=".32" stop-color="#6276ff" stop-opacity=".5"/><stop offset="1" stop-color="#353bff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lift" x2="0" y2="1">
+      <stop stop-color="#0050ff" stop-opacity="0"/><stop offset="1" stop-color="#758fff" stop-opacity=".5"/>
+    </linearGradient>
+    <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#fff" stroke-opacity=".06" d="M0 0H4"/></pattern>
+    <pattern id="cells" x="15" y="75" width="43" height="36" patternUnits="userSpaceOnUse">
+      <rect x="1.5" y="1.5" width="40" height="33" rx="4" fill="#b4d7ff" fill-opacity=".08" stroke="#b7edff" stroke-opacity=".16"/>
+    </pattern>
+    <pattern id="stars" width="201" height="137" patternUnits="userSpaceOnUse">
+      <path stroke="#c4d6ff" stroke-width="1.4" d="M16 77h2M18 103h1M65 119h2M173 62h1M183 15h2M68 43h1M102 71h2"/>
+      <path stroke="#6cefff" d="M121 20h5m-2.5 -2.5v5"/>
+    </pattern>
+    <filter id="bloom" x="-60%" y="-80%" width="220%" height="260%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter>
+    <g id="flare">
+      <circle r="18" fill="url(#halo)"/>
+      <path d="M0-13 1.5-1.5 18 0 1.5 1.5 0 13-1.5 1.5-18 0-1.5-1.5Z" fill="#dfffff"/>
+    </g>
+    <g id="clasp">
+      <ellipse cx="1" cy="15" rx="15" ry="9" fill="#060d30" stroke="#7abaff"/>
+      <rect x="-6" y="-26" width="16" height="44" rx="8" fill="#090d33" stroke="#172d68" stroke-width="3"/>
+      <rect x="-8" y="-27" width="15" height="44" rx="7.5" fill="url(#titanium)" stroke="#bdecff"/>
+      <path d="M-5-16v-3q0-6 6-6" stroke="white" stroke-width="2"/>
+    </g>
+    <g id="event">
+      <rect width="40" height="33" rx="4" fill="currentColor" opacity=".26"/>
+      <rect width="40" height="33" rx="4" stroke="currentColor"/>
+      <path d="M3 3V30" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      <path d="M11 10H31M11 16H24" stroke="currentColor" stroke-width="2.5"/>
+    </g>
+    <path id="orbit" d="M69 288C70 358 611 190 627 95C638 20 55 194 69 288Z"/>
+    <path id="face" d="M18 0H312Q331 0 331 19V215Q331 234 312 234H18Q0 234 0 215V19Q0 0 18 0Z"/>
+    <path id="ticket" d="M0 9 9 0H246L258 12V79L249 88H12L0 76Z"/>
+  </defs>
+
+  <!-- A projection ring and the stadium's light trails. -->
+  <ellipse cx="353" cy="204" rx="345" ry="195" fill="url(#halo)" opacity=".68"/>
+  <path fill="url(#stars)" opacity=".65" d="M37 14H655V382H37Z"/>
+  <g transform="translate(350 345)" stroke="url(#beam)">
+    <ellipse rx="241" ry="33" opacity=".35"/>
+    <ellipse rx="221" ry="29" stroke-dasharray="2 8" opacity=".7"/>
+    <ellipse rx="193" ry="25" fill="#111441" stroke-width="2"/>
+    <ellipse rx="190" ry="22" stroke-width="7" filter="url(#bloom)"/>
+    <ellipse rx="182" ry="20" stroke-dasharray="42 6 96 44 12 14" stroke-width="3" class="circuit"/>
+    <ellipse rx="160" ry="16" fill="url(#halo)"/>
+    <ellipse rx="105" ry="10" stroke-dasharray="6 8"/>
+  </g>
+  <path d="M218 345 120 148H554L483 345Q350 364 218 345Z" fill="url(#lift)"/>
+  <path stroke="url(#lift)" stroke-width="3" d="M163 189 233 342M180 175 244 340M526 150 475 340M334 174 339 343"/>
+  <ellipse cx="351" cy="345" rx="197" ry="13" fill="url(#halo)"/>
+  <use href="#orbit" stroke="url(#beam)" stroke-width="1.4" opacity=".64"/>
+  <use href="#orbit" transform="rotate(4 350 200)" stroke="url(#beam)" stroke-dasharray="3 7" opacity=".75"/>
+  <use href="#orbit" class="comet" stroke="#c5ffff" stroke-dasharray="56 1300" stroke-width="2.5"/>
+  <g stroke="url(#beam)" opacity=".64">
+    <path d="M33 232 202 152M76 115 259 59M93 139 174 113M421 101 638 40M472 224 661 138M519 232 603 196"/>
+    <path d="M95 110 159 90M551 186 614 157M544 230 575 216" stroke-width="3"/>
+  </g>
+  <use href="#flare" x="110" y="105" class="glint"/>
+  <use href="#flare" x="574" y="158" class="glint"/>
+  <use href="#flare" x="162" y="313"/>
+
+  <g class="float-board">
+    <g transform="matrix(1 -.155 .12 .95 153 104)">
+      <!-- Offset glass, backing and luminous bevel. -->
+      <use href="#face" transform="translate(15 13)" fill="#171452" stroke="#7061ff" stroke-width="3"/>
+      <use href="#face" transform="translate(12 10)" fill="#2e2886" stroke="url(#beam)" stroke-width="3"/>
+      <use href="#face" transform="translate(7 6)" fill="#16103f" stroke="#252063" stroke-width="3"/>
+      <use href="#face" stroke="url(#beam)" stroke-width="10" filter="url(#bloom)"/>
+      <use href="#face" fill="url(#screen)" stroke="url(#beam)" stroke-width="4"/>
+      <use href="#face" fill="url(#grain)" stroke="#e7f5ff" stroke-opacity=".8"/>
+      <path d="M1 48V18Q1 1 18 1H312Q330 1 330 18V48Z" fill="url(#beam)" opacity=".38"/>
+      <path stroke="url(#beam)" stroke-width="2" d="M0 48H331"/>
+      <path d="M1 157V18Q1 1 18 1H129" stroke="#beffff" stroke-width="2"/>
+      <use href="#clasp" x="39"/><use href="#clasp" x="292"/>
+      <g fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900">
+        <text x="166" y="32" font-size="19" letter-spacing="2">MATCH WEEK</text>
+        <g font-size="11" opacity=".9" transform="translate(0 67)">
+          <text x="36">M</text><text x="79">T</text><text x="122">W</text><text x="165">T</text><text x="208">F</text><text x="251">S</text><text x="294">S</text>
+        </g>
+      </g>
+      <path fill="url(#cells)" d="M15 75H316V219H15Z"/>
+      <rect x="145" y="54" width="41" height="165" rx="5" fill="#50f8ff" opacity=".09" stroke="#7efaff"/>
+      <path stroke="#87ffff" stroke-width="3" d="M153 72h25"/>
+      <use href="#event" x="16.5" y="112.5" color="#59eaff"/>
+      <use href="#event" x="59.5" y="148.5" color="#a09aff"/>
+      <use href="#event" x="102.5" y="76.5" color="#ff85bf"/>
+      <use href="#event" x="188.5" y="148.5" color="#5fffc3"/>
+      <use href="#event" x="231.5" y="76.5" color="#ffbd53"/>
+      <use href="#event" x="274.5" y="112.5" color="#d399ff"/>
+      <use href="#event" x="102.5" y="184.5" color="#ffbe67"/>
+      <g transform="translate(165 129)">
+        <rect x="-22" y="-19" width="44" height="38" rx="5" fill="#0ff" filter="url(#bloom)"/>
+        <rect x="-21" y="-18" width="42" height="36" rx="5" fill="url(#ice)" stroke="#cfffff" stroke-width="2"/>
+        <path fill="#071841" d="M-6-12H6L1-3H10L-6 14-2 3H-11Z"/>
+      </g>
+      <path stroke="#ff5694" stroke-width="2" d="M15 152H165"/>
+      <circle fill="#ff5694" cx="165" cy="152" r="4" stroke="#ffcbff"/>
+      <circle class="glint" fill="#ff5694" cx="165" cy="152" r="7" opacity=".4"/>
+      <use href="#flare" x="6" y="6"/><use href="#flare" x="307" y="0" class="glint"/>
+    </g>
+  </g>
+
+  <!-- File transfer satellite. -->
+  <g class="float-file">
+    <g transform="translate(70 183) rotate(-14)">
+      <path d="M0 8Q0 0 8 0H49L71 22V80Q71 88 63 88H8Q0 88 0 80Z" fill="#173377" stroke="#59dfff" stroke-width="6" filter="url(#bloom)"/>
+      <path d="M0 8Q0 0 8 0H49L71 22V80Q71 88 63 88H8Q0 88 0 80Z" fill="url(#screen)" stroke="url(#ice)" stroke-width="2.5"/>
+      <path d="M49 0V16Q49 22 55 22H71Z" fill="url(#ice)"/>
+      <path d="M12 18H36M12 28H29" stroke="#87faff" stroke-width="3"/>
+      <rect x="-8" y="40" width="67" height="30" rx="5" fill="url(#ice)"/>
+      <text x="25" y="62" fill="#051b3a" font-family="Arial, sans-serif" font-size="20" font-weight="900" text-anchor="middle">.ICS</text>
+    </g>
+  </g>
+
+  <!-- Match ticket, with two hand-drawn tournament crests. -->
+  <g class="float-ticket">
+    <g transform="translate(338 223) rotate(6)">
+      <use href="#ticket" transform="translate(0 6)" fill="#110e30" stroke="#4846a6" stroke-width="2"/>
+      <use href="#ticket" stroke="url(#beam)" stroke-width="6" filter="url(#bloom)"/>
+      <use href="#ticket" fill="#0c102b" stroke="url(#beam)" stroke-width="2.5"/>
+      <path fill="#128bff" fill-opacity=".24" d="M1 9 9 1H141L111 87H12L1 76Z"/>
+      <path fill="#e31c81" fill-opacity=".25" d="M257 12 246 1H146L116 87H249L257 79Z"/>
+      <use href="#ticket" fill="url(#grain)"/>
+      <path stroke="#48dfff" stroke-width="4" d="M22 1H98M17 35V54"/>
+      <path stroke="#ff61a5" stroke-width="4" d="M155 87H230M241 35V54"/>
+      <path fill="url(#beam)" d="M140-7H150L128 49H137L107 95 126 44H118Z"/>
+      <g transform="translate(66 43)">
+        <path fill="#071839" stroke="url(#ice)" stroke-width="2" d="M-27-15 0-30 27-15 24 14 0 32-24 14Z"/>
+        <path fill="url(#ice)" d="M-27-25-7-15 6-17 17-12 15-6 27 0 20 8 9 6 16 13 1 12-6 22-19 7-12 8-23-5-14-4Z"/>
+        <path fill="#162353" d="M-6-8 10-6 5-2Z M-11 0 0 5-5 6-3 12Z"/>
+      </g>
+      <g transform="translate(192 43)">
+        <path fill="#290d30" stroke="url(#fire)" stroke-width="2" d="M-27-15 0-30 27-15 24 14 0 32-24 14Z"/>
+        <path fill="url(#fire)" d="M29-23 17-7 4-5 21-4 12 4 4 5 13 8-1 22-7 12-4 2-19-2-22 4-26-7-16-11-11-17 6-14Z"/>
+        <path fill="#3b0931" d="M-16-10 0-10-9-6Z M-6-3 7-1-2 1Z"/>
+      </g>
+      <path fill="#fff" stroke="#130e34" stroke-width="2" paint-order="stroke" transform="translate(108 30) skewX(-10)" d="M0 0H9L12 18 18 0H27L15 29H6ZM30 0H49V7H35V11H45L49 15V25L45 29H25V22H40V18H30L26 14V4Z"/>
+      <use href="#flare" x="232" y="87"/>
+    </g>
+  </g>
+</svg>

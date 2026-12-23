@@ -1,0 +1,891 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <!-- Shared artwork. The game templates below only reference IDs in these definitions. -->
+    <radialGradient id="sky" cx=".71" cy=".57" r=".69">
+      <stop stop-color="#fff" stop-opacity=".67"/>
+      <stop offset=".42" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#050b21" stop-opacity=".89"/>
+    </radialGradient>
+    <linearGradient id="terrain" x2="0" y2="1">
+      <stop stop-color="#191e38" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#070a1c"/>
+    </linearGradient>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".45"/>
+    </linearGradient>
+    <g id="skyline">
+      <path fill="url(#sky)" d="M0 0H320V144H0Z"/>
+      <path opacity=".35" stroke="white" d="M102 65h51m8 0h12m81-24h44m-30 5h23M167 34h34m-45 4h21"/>
+      <path fill="white" opacity=".7" d="M214 21h2v2h-2zM153 48h1v1h-1zM285 30h2v2h-2zM117 18h2v2h-2zM188 12h1v1h-1zM265 62h1v1h-1zM241 14h1v1h-1zM259 26h1v1h-1zM308 12h1v1h-1z"/>
+    </g>
+    <g id="sun">
+      <circle cx="231" cy="63" r="41" fill="#fff" opacity=".18"/>
+      <circle cx="231" cy="63" r="32" fill="#fff8da"/>
+    </g>
+    <g id="peaks">
+      <path opacity=".38" d="M0 103 79 60 124 86 170 46 179 58 185 56 224 91 264 60 269 64 302 31 320 54V144H0Z"/>
+      <path fill="#fff" opacity=".4" d="M134 77 170 46 160 64 163 64 153 76 154 66ZM278 56 302 31 291 52 290 45Z"/>
+      <path fill="url(#terrain)" d="M0 81 73 60 111 80 158 74 193 93 212 86 244 100 295 61 320 49V144H0Z"/>
+    </g>
+    <path id="pine" d="M0 0-5 15-2 14-8 24-4 23-10 32H10L4 23 8 24 2 14 5 15Z"/>
+    <g id="forest">
+      <path d="M0 96 158 87 196 106 244 125 281 96 320 81V144H0Z"/>
+      <use href="#pine" x="142" y="59"/>
+      <use href="#pine" x="166" y="77"/>
+      <use href="#pine" x="184" y="72"/>
+      <use href="#pine" x="201" y="89"/>
+      <use href="#pine" x="275" y="77"/>
+      <use href="#pine" x="292" y="63"/>
+      <use href="#pine" x="309" y="66"/>
+      <use href="#pine" transform="translate(317 33) scale(1.8)"/>
+    </g>
+    <g id="keep">
+      <path d="M-15 0V-38L-10-51-7-37-5-41-5-58 0-80 5-58 5-41 8-36 12-50 15-38V0Z"/>
+      <path fill="url(#haze)" d="M0-80-5-58V-13L0-34ZM-15-38-10-51-12-18H-15Z"/>
+      <path stroke="#fff4bd" d="M-1-52v16m-11 5v7m23-8v6"/>
+    </g>
+    <g id="gem">
+      <path fill="#b8fff9" d="M0-19 10-4 0 19-10-4Z"/>
+      <path fill="#0ad0eb" d="M0-19V19L10-4Z"/>
+      <path fill="#2773df" d="M-10-4H10L0 19Z"/>
+      <path fill="#67fcff" d="M0-4H10L0 19Z"/>
+      <path fill="none" stroke="#fff" d="M0-19 10-4 0 19-10-4Z"/>
+    </g>
+    <path id="palm" d="M-3 61Q2 31-1 4L-14 21Q-15 10-6 4L-24 11Q-21-1-6 0L-18-10Q-5-10 0-4Q9-15 17-12L6-2Q24-5 27 10L6 2Q15 9 14 19L2 5Q7 36 3 61Z"/>
+    <g id="city">
+      <path opacity=".51" d="M110 114V65H161V44H183V74H193V52H201V82H221V72H246V65H257V35H273V68H305V47H320V144H110Z"/>
+      <path fill="url(#terrain)" d="M106 144V68H150V40L170 27V78H191V58L210 40V95H219V83H234V105H245V74H272V40L289 18V55H320V144Z"/>
+      <path stroke="#fff" opacity=".68" d="M166 38V74M206 51V88M201 59V75M277 47V58M281 39V64M285 35V62M219 90H230M246 82H265M250 86H265"/>
+      <path d="M0 110H177V92H198V108H214V116H233V126H249V111H263V90H283V75H310V58H320V144H0Z"/>
+    </g>
+    <g id="ball">
+      <circle r="24" fill="#eef7ff" stroke="#111827" stroke-width="2"/>
+      <path d="M-3-8 6-5 6 5-4 8-10 0ZM-22-8-11-20-11-12-17-7ZM11-20 21-11 15-8 10-13ZM14 10 22 8 11 20ZM-17 9-8 16-9 21-19 14Z"/>
+      <path fill="none" stroke="#13172b" d="M-16-9 0 0 14-10M-14 15 0 0 17 13"/>
+    </g>
+    <g id="heli">
+      <path d="M-36 0H-21L-14-6H9Q21-6 27 5L18 10H-12L-21 4H-42L-51-10H-43Z"/>
+      <path stroke="#0b1023" stroke-width="2" d="M0-6V-14M-39-14H39M-16 14H21M-10 9V14M16 9V14"/>
+    </g>
+    <linearGradient id="tide" x2="0" y2="1">
+      <stop offset="0" stop-color="#082845"/>
+      <stop offset="0.333" stop-color="#399eba"/>
+      <stop offset="0.667" stop-color="#7af2db"/>
+      <stop offset="1" stop-color="#134d70"/>
+    </linearGradient>
+    <linearGradient id="royal" x2="0" y2="1">
+      <stop offset="0" stop-color="#242456"/>
+      <stop offset="0.333" stop-color="#747df0"/>
+      <stop offset="0.667" stop-color="#f7a0ff"/>
+      <stop offset="1" stop-color="#4a549f"/>
+    </linearGradient>
+    <linearGradient id="amber" x2="0" y2="1">
+      <stop offset="0" stop-color="#68213a"/>
+      <stop offset="0.333" stop-color="#d86226"/>
+      <stop offset="0.667" stop-color="#ffd588"/>
+      <stop offset="1" stop-color="#c4643c"/>
+    </linearGradient>
+    <linearGradient id="sand" x2="0" y2="1">
+      <stop offset="0" stop-color="#8c4235"/>
+      <stop offset="0.333" stop-color="#ffad4e"/>
+      <stop offset="0.667" stop-color="#fff1be"/>
+      <stop offset="1" stop-color="#ecad65"/>
+    </linearGradient>
+    <linearGradient id="car-paint" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecffff"/>
+      <stop offset="0.333" stop-color="#2feaff"/>
+      <stop offset="0.667" stop-color="#1971fc"/>
+      <stop offset="1" stop-color="#263ba1"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7bfda"/>
+      <stop offset="0.333" stop-color="#58769e"/>
+      <stop offset="0.667" stop-color="#31466d"/>
+      <stop offset="1" stop-color="#131b38"/>
+    </linearGradient>
+    <linearGradient id="honey" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffabb"/>
+      <stop offset="0.333" stop-color="#ffc45e"/>
+      <stop offset="0.667" stop-color="#d27935"/>
+      <stop offset="1" stop-color="#844231"/>
+    </linearGradient>
+    <linearGradient id="flare-hot" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffce1"/>
+      <stop offset="0.333" stop-color="#ffd33e"/>
+      <stop offset="0.667" stop-color="#ff561f"/>
+      <stop offset="1" stop-color="#bd1246"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop offset="0" stop-color="#160d27"/>
+      <stop offset="0.333" stop-color="#98223b"/>
+      <stop offset="0.667" stop-color="#f97738"/>
+      <stop offset="1" stop-color="#380f23"/>
+    </linearGradient>
+    <linearGradient id="lagoon" x2="0" y2="1">
+      <stop offset="0" stop-color="#092635"/>
+      <stop offset="0.333" stop-color="#167771"/>
+      <stop offset="0.667" stop-color="#25cfa1"/>
+      <stop offset="1" stop-color="#033d4b"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop offset="0" stop-color="#080e25"/>
+      <stop offset="0.333" stop-color="#182654"/>
+      <stop offset="0.667" stop-color="#503ea8"/>
+      <stop offset="1" stop-color="#161535"/>
+    </linearGradient>
+    <linearGradient id="eclipse" x2="0" y2="1">
+      <stop offset="0" stop-color="#190d2e"/>
+      <stop offset="0.333" stop-color="#662056"/>
+      <stop offset="0.667" stop-color="#c33750"/>
+      <stop offset="1" stop-color="#391436"/>
+    </linearGradient>
+    <linearGradient id="pitch-blue" x2="0" y2="1">
+      <stop offset="0" stop-color="#12104c"/>
+      <stop offset="0.333" stop-color="#264bbd"/>
+      <stop offset="0.667" stop-color="#2bdcff"/>
+      <stop offset="1" stop-color="#135394"/>
+    </linearGradient>
+    <linearGradient id="glacier" x2="0" y2="1">
+      <stop offset="0" stop-color="#10233a"/>
+      <stop offset="0.333" stop-color="#456fa2"/>
+      <stop offset="0.667" stop-color="#c4e8ff"/>
+      <stop offset="1" stop-color="#40587c"/>
+    </linearGradient>
+    <linearGradient id="rose" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a112c"/>
+      <stop offset="0.333" stop-color="#e53357"/>
+      <stop offset="0.667" stop-color="#ff9176"/>
+      <stop offset="1" stop-color="#6e1738"/>
+    </linearGradient>
+    <linearGradient id="crystal" x2="0" y2="1">
+      <stop offset="0" stop-color="#afffff"/>
+      <stop offset="0.333" stop-color="#62eeff"/>
+      <stop offset="0.667" stop-color="#369dfd"/>
+      <stop offset="1" stop-color="#2523a7"/>
+    </linearGradient>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc6a5"/>
+      <stop offset="0.333" stop-color="#c06066"/>
+      <stop offset="0.667" stop-color="#6d2351"/>
+      <stop offset="1" stop-color="#281127"/>
+    </linearGradient>
+    <linearGradient id="acid" x2="0" y2="1">
+      <stop offset="0" stop-color="#ebffd0"/>
+      <stop offset="0.333" stop-color="#b6ff48"/>
+      <stop offset="0.667" stop-color="#24af52"/>
+      <stop offset="1" stop-color="#185655"/>
+    </linearGradient>
+    <radialGradient id="gl-blue" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.333" stop-color="#29daff" stop-opacity=".75"/>
+      <stop offset="0.667" stop-color="#29daff" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#29daff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl-red" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.333" stop-color="#ff2557" stop-opacity=".75"/>
+      <stop offset="0.667" stop-color="#ff2557" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#ff2557" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl-gold" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.333" stop-color="#ffb11b" stop-opacity=".75"/>
+      <stop offset="0.667" stop-color="#ffb11b" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#ffb11b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl-aqua" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.333" stop-color="#17ffbb" stop-opacity=".75"/>
+      <stop offset="0.667" stop-color="#17ffbb" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#17ffbb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl-pink" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.333" stop-color="#ef65ff" stop-opacity=".75"/>
+      <stop offset="0.667" stop-color="#ef65ff" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#ef65ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl-lime" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.333" stop-color="#9fff46" stop-opacity=".75"/>
+      <stop offset="0.667" stop-color="#9fff46" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#9fff46" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spark">
+      <path fill="white" d="M0-11 1.2-1.4 10 0 1.5 1.4 0 11-1.5 1.4-10 0-1.2-1.4Z"/>
+    </g>
+    <g id="belt">
+      <ellipse cx="0" cy="0" rx="36" ry="11" fill="none" stroke="#ccffff" stroke-width="1.4" stroke-dasharray="52 5 3 4 9 5"/>
+    </g>
+    <g id="stands">
+      <path fill="url(#terrain)" d="M0 50Q200 119 320 45V144H0Z"/>
+      <path fill="none" d="M76 71Q220 115 320 58M80 78Q220 120 320 65" stroke="#e4faff" stroke-width="2" stroke-dasharray="2 4"/>
+      <path fill="none" d="M62 51Q203 99 320 40" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 4 4 7"/>
+      <path fill="#0c1733" d="M0 111 320 96V144H0Z" opacity=".6"/>
+      <path fill="none" d="M74 119 320 104M170 144 261 100 310 144" stroke="#d0fbff" stroke-width="1" opacity=".65"/>
+    </g>
+    <g id="trees">
+      <use href="#forest" opacity=".92"/>
+    </g>
+    <g id="jewel">
+      <path fill="url(#crystal)" d="M0-30 15-11 10 12 0 27-11 11-15-11Z" stroke="#fdffff" stroke-width="1.5"/>
+      <path fill="#eeffff" d="M0-30 0 9-15-11Z"/>
+      <path fill="#14aeff" d="M0-30 15-11 7-6Z"/>
+      <path fill="#147bf9" d="M0 27 0 9 15-11 10 12Z"/>
+      <path fill="#20faff" d="M0 27-11 11-15-11 0 9Z"/>
+      <path fill="white" d="M0-6 5 1 0 9-5 1Z"/>
+    </g>
+    <g id="shrineFin">
+      <path fill="url(#honey)" d="M-6 22-23 8-29-18-33-14-34-33-19-20-21-18-10-4-13-2-2 10Z" stroke="#723745"/>
+      <path fill="#fff9ae" d="M-32-29-25-14-22 0-8 14-19-2-14-5Z"/>
+      <path fill="#2be8ff" d="M-27-22-17-12-19-5Z"/>
+    </g>
+    <g id="case">
+      <path fill="#47233b" d="M0 5 22 0 35 6V37L13 42 0 36Z" stroke="#271c2a"/>
+      <path fill="#ffd483" d="M1 6 13 12 34 7 22 1Z"/>
+      <path fill="#d87c36" d="M14 13 34 8V34L14 39Z"/>
+      <path fill="#8c4336" d="M2 10 11 14V38L2 34Z"/>
+      <path fill="none" d="M16 15 32 31M16 35 32 12M2 14 11 32" stroke="#ffc471" stroke-width="2"/>
+    </g>
+    <g id="cloud">
+      <path fill="#edf6ff" d="M-34 10Q-42-3-25-6Q-27-23-9-19Q4-35 18-15Q39-18 34-3Q48 7 33 15L-31 18Z"/>
+      <path fill="#afbacf" d="M-35 1Q-24 10-16-7Q-6 0 8-12Q7 6 24-5L38 9 34 17-30 19Z"/>
+    </g>
+    <g id="wing">
+      <path fill="url(#honey)" d="M0 6Q-34-1-57-31L-54-12-46-3-52-4Q-44 14-19 17L-32 20-17 26 4 21Z" stroke="#ffefad"/>
+      <path fill="#fff9df" d="M-5 10Q-32 5-53-22L-48-9-35 3-43 1Q-35 12-12 15Z"/>
+      <path fill="#4d6eda" d="M-2 14-33 7-17 18-27 20-11 22Z"/>
+    </g>
+    <g id="beacon">
+      <path fill="#1b1433" d="M-30 0-16-10-13-44-5-54H5L13-44 16-10 30 0 2 9Z" stroke="#ffb7ab"/>
+      <path fill="#362741" d="M-14-43-6-50 0-44 7-50 14-43 9-15 0-4-10-15Z"/>
+      <path fill="#d0ffff" d="M-5-45 0-40 5-45 7-24 0-13-7-24Z"/>
+      <path fill="#555068" d="M-17-22-8-8-1-5-5 3-27-1ZM17-22 8-8 1-5 5 3 27-1Z"/>
+      <path fill="#18ffea" d="M-2-37 2-37 2-20 0-17-2-20Z"/>
+      <path fill="none" d="M-22-4-12-2-18-11M22-4 12-2 18-11" stroke="#82fcea" stroke-width="2"/>
+    </g>
+    <g id="fang">
+      <path fill="#1f1023" d="M0 18-25-3-32-32-27-28-28-50-22-40-22-61-10-34-11-17-4-30 2-3Z" stroke="#ff773e" stroke-width="1.3"/>
+      <path fill="#87253c" d="M-19-43-13-17-19-25-14-8-28-30-23-14-4 6-10-10-6-23-13-14Z"/>
+      <path fill="none" d="M-24-39-21-14-12-8-13-14-6 0" stroke="#ff9848" stroke-width="1.6"/>
+    </g>
+    <g id="supply">
+      <path fill="#342940" d="M-37 0Q-34-27 0-27Q32-26 37 0Q28-7 19 0Q8-7 0 0Q-12-7-20 0Q-30-7-37 0Z" stroke="#161328"/>
+      <path fill="#fca020" d="M-37 0Q-33-23-9-26Q-24-20-20 0Q-30-6-37 0ZM0 0Q-4-20 0-27Q18-25 19 0Q8-6 0 0Z"/>
+      <path fill="none" d="M-37 0-14 28M-20 0-10 31M0 0-8 34M19 0 7 32M37 0 15 30" stroke="#27172c" stroke-width="1.3"/>
+      <path fill="#e92c30" d="M-14 29 8 27 15 29V48L-7 50-14 47Z" stroke="#4e1b26"/>
+      <path fill="#1c6bf0" d="M-14 27 8 24 16 27V35L-7 37-14 34Z"/>
+      <path fill="#221e49" d="M-14 27-7 30V50L-14 47Z" opacity=".67"/>
+      <path fill="none" d="M-2 29V49M10 27V48" stroke="#192945" stroke-width="2"/>
+    </g>
+    <g id="ropeScout">
+      <path fill="none" d="M-5-130-4-7 10 13 3 56" stroke="#0b1223" stroke-width="2"/>
+      <path fill="#0c1423" d="M-11-17-6-23 2-23 6-21 8-14 5-8-5-6-10-10Z"/>
+      <path fill="#0c1827" d="M-12-9 1-10 8-5 11 10 5 16-11 11-16 2Z" stroke="#7b98aa"/>
+      <path fill="#091122" d="M-13-9-20-5-21 9-13 14-9 9ZM-10 12 7 8 23 12 31 24 37 22 35 31 28 31 17 20 7 22-6 35-7 44-18 41-15 36-13 35-10 22Z"/>
+      <path fill="none" d="M-6-4-7-13-3-28M2-3 12 4 21-5" stroke="#101829" stroke-width="5" stroke-linecap="round"/>
+      <path fill="#0c1423" d="M11-7H29V-4H24V4H20V-3H11Z"/>
+      <path fill="none" d="M0-17H8M-8-4 4 1M-15 8-13-4M-7 17 3 16M23 16 29 24" stroke="#96d7fe" stroke-width="1.5"/>
+    </g>
+    <g id="boards">
+      <path fill="#111523" d="M0 0H66V86H0Z"/>
+      <path fill="#935637" d="M4 4H62v9L4 12Z"/>
+      <path fill="#c3834e" d="M4 15H62v9L4 23Z"/>
+      <path fill="#aa6a37" d="M4 26H62v9L4 34Z"/>
+      <path fill="#c79554" d="M4 37H62v9L4 45Z"/>
+      <path fill="#9a552f" d="M4 48H62v9L4 56Z"/>
+      <path fill="#b7743d" d="M4 59H62v9L4 67Z"/>
+      <path fill="#9a552f" d="M4 70H62v9L4 78Z"/>
+      <path fill="none" d="M12 13 54 72M51 12 13 70" stroke="#ffcc31" stroke-width="7"/>
+      <path fill="none" d="M0 86V0H66V86" stroke="#0d1524" stroke-width="5"/>
+    </g>
+    <g id="pagoda">
+      <path fill="#321631" d="M182 116 207 91V82L190 76 213 67V62L198 56 220 47V42L207 38 229 26 232 8 235 26 257 38 244 42V47L266 56 251 62V67L274 76 257 82V91L282 116Z"/>
+      <path fill="none" d="M223 44H242M218 64H247M213 87H253" stroke="#ffdb8f" stroke-width="3" stroke-dasharray="3"/>
+      <path fill="none" d="M207 38 217 36 232 26 245 36 257 38M198 56 213 54 224 47M190 76 205 73 218 68" stroke="#ffd58b" stroke-width="1.5"/>
+    </g>
+    <g id="wyrm">
+      <path fill="url(#honey)" d="M-81 36Q-75 4-11 6Q33 2 9-17Q44-13 30 8Q24 17-9 16Q-73 13-81 36Z" stroke="#fff4a4"/>
+      <path fill="#ffd553" d="M16-10 6-19 19-27-3-29-13-20-29-16-22-9-6-11 0-6-16-7-7-2 11-4 31-12 18-12 31-28 13-20Z" stroke="#fff7b5"/>
+      <path fill="#eb2832" d="M-10-19 2-20-6-15Z"/>
+      <path fill="#ffec93" d="M1-23-6-39 1-33 8-42 8-30 22-37 13-26Z"/>
+      <path fill="none" d="M-21-15Q-40-10-47-24Q-56-32-65-22M-22-10Q-53-21-46-6M-53 16Q-31 9-4 12Q30 11 28-6" stroke="#fffbda" stroke-width="1.3"/>
+    </g>
+    <g id="pod">
+      <path fill="#f3eeee" d="M-41 1-31-10-16-13-12-32 8-36 19-27 19-14 32-10 45 2 33 12-31 12Z" stroke="#292b51" stroke-width="2"/>
+      <path fill="#13204b" d="M-12-23-7-31 8-32 16-24 12-13-8-13Z"/>
+      <ellipse cx="2" cy="-22" rx="7" ry="7" fill="#20dfff"/>
+      <ellipse cx="2" cy="-22" rx="4" ry="4" fill="#d9ffff"/>
+      <path fill="#ff8b1e" d="M-40 0H44L35 6-29 7Z"/>
+      <path fill="#1f2856" d="M-30 8H33L27 17H-23Z"/>
+      <path fill="none" d="M-22 13H26M-31-6-17-7M23-5H31" stroke="#40f6ff" stroke-width="2"/>
+      <path fill="#ff9819" d="M-26-9-44-21-37 2-25 2ZM23-9 37-18 32-3 23-2Z"/>
+      <path fill="#243057" d="M-9-5 0 1 9-5 6 4 0 8-6 4Z"/>
+      <ellipse cx="-22" cy="18" rx="13" ry="6" fill="url(#gl-blue)" opacity="1"/>
+      <ellipse cx="24" cy="18" rx="13" ry="6" fill="url(#gl-blue)" opacity="1"/>
+    </g>
+    <g id="watcher">
+      <path fill="#050e18" d="M-16-27Q-15-45 2-45Q18-46 22-30L21-23 25-20 19-11 19-3 10 5 35 11 48 49H-46L-33 16-13 6Z" stroke="#85d7a3"/>
+      <path fill="#213738" d="M-11-10 19-14 16-2 5 5-9 0Z"/>
+      <path fill="#273c34" d="M-21-27-14-39 4-44 17-40 23-28 0-34Z"/>
+      <path fill="none" d="M-6-4 16-8M-3 0 12-4M-23 14-10 11 0 22 18 10 30 16M-38 35-18 26-11 34" stroke="#459b61" stroke-width="2"/>
+      <path fill="#0a111b" d="M-37 31 0 14 11 16 22 11 21 4 30 1 33 7 29 11 36 10 46 13 60 9 61 14 40 21 31 29-2 42-26 45Z" stroke="#76b96c"/>
+      <path fill="none" d="M8 21 29 14M-20 32 0 24" stroke="#559060" stroke-width="2"/>
+      <ellipse cx="-12" cy="-23" rx="7" ry="8" fill="#0a1924" stroke="#5c8b74"/>
+      <ellipse cx="-12" cy="-23" rx="4.4" ry="4.6" fill="#afff52"/>
+      <ellipse cx="-12" cy="-23" rx="9" ry="10" fill="url(#gl-lime)" opacity="1"/>
+      <ellipse cx="2" cy="-23" rx="7" ry="8" fill="#0a1924" stroke="#5c8b74"/>
+      <ellipse cx="2" cy="-23" rx="4.4" ry="4.6" fill="#afff52"/>
+      <ellipse cx="2" cy="-23" rx="9" ry="10" fill="url(#gl-lime)" opacity="1"/>
+      <ellipse cx="16" cy="-23" rx="7" ry="8" fill="#0a1924" stroke="#5c8b74"/>
+      <ellipse cx="16" cy="-23" rx="4.4" ry="4.6" fill="#afff52"/>
+      <ellipse cx="16" cy="-23" rx="9" ry="10" fill="url(#gl-lime)" opacity="1"/>
+    </g>
+    <g id="rim">
+      <ellipse cx="0" cy="0" rx="11" ry="11" fill="#0b1031" stroke="#62e5ff" stroke-width="1.4"/>
+      <ellipse cx="0" cy="0" rx="7" ry="7" fill="#163688" stroke="#f7ffff" stroke-width="2"/>
+      <path fill="#40e7ff" d="M0-6 2-2 7-2 3 1 4 6 0 3-4 6-3 1-7-2-2-2Z"/>
+    </g>
+    <g id="racer">
+      <path fill="url(#car-paint)" d="M-40-3-31-8-18-9-11-20 7-20 20-10 36-8 43-1 40 6 32 10-33 9-42 4Z" stroke="#e0faff" stroke-width="1.5"/>
+      <path fill="#12194b" d="M-17-9-10-17H5L16-9ZM-41-1H-22L-8 4H38L32 9H-36Z"/>
+      <path fill="#ff8b21" d="M-36-8-44-18H-29L-24-10Z"/>
+      <path fill="none" d="M-46-18H-27M-6-14 0-8M33-4 40-2" stroke="#fff" stroke-width="2.6"/>
+      <path fill="#ff9632" d="M-12-5H4L-4 1H-16ZM8-6H18L8 1H-1Z"/>
+      <use href="#rim" transform="translate(-25 7)"/>
+      <use href="#rim" transform="translate(25 7)"/>
+    </g>
+    <g id="booster">
+      <path fill="#ff4c3e" d="M-32 0-113-19-85-5-132 3-89 5-104 15Z"/>
+      <path fill="#ffc024" d="M-38 0-83-11-66-3-107 2-70 4-83 8Z"/>
+      <path fill="white" d="M-37 0-77-3-67 0-85 4Z"/>
+      <ellipse cx="-46" cy="0" rx="25" ry="14" fill="url(#gl-gold)" opacity="1"/>
+    </g>
+    <g id="airball">
+      <ellipse cx="0" cy="0" rx="18" ry="18" fill="url(#metal)" stroke="#edffff" stroke-width="1.5"/>
+      <path fill="#13254b" d="M-9-4 0-11 9-4 6 7-6 7Z" stroke="#54f8ff" stroke-width="1.5"/>
+      <path fill="none" d="M-6 7-11 14M6 7 11 14M-9-4-17-6M9-4 17-6M0-11V-18" stroke="#10182c" stroke-width="2.4"/>
+      <ellipse cx="0" cy="0" rx="3" ry="3" fill="#fcffc4"/>
+      <ellipse cx="0" cy="0" rx="10" ry="10" fill="url(#gl-gold)" opacity="1"/>
+    </g>
+    <g id="keeper">
+      <ellipse cx="0" cy="-13" rx="4" ry="5" fill="#151634"/>
+      <path fill="none" d="M-12-20-5-6H6L14-17M0-8V7M-11 18-4 6H5L12 16" stroke="#101729" stroke-width="4.6" stroke-linecap="round"/>
+      <path fill="#ff9d18" d="M-7-8H7L4 7H-6Z"/>
+    </g>
+    <g id="minerals">
+      <path fill="url(#car-paint)" d="M-15 0-19-18-12-16-10-27-4-19 0-33 7-31 8-17 17-23 14-5 6 2Z" stroke="#a4faff"/>
+      <path fill="#daffff" d="M-19-18-10-10-7 0ZM0-33 7-31 3-24 1-7ZM17-23 8-16 8-6Z"/>
+      <path fill="#2437eb" d="M-9-22-1-15-4-2ZM9-11 17-23 10-4Z"/>
+    </g>
+    <g id="dreadnought">
+      <path fill="url(#metal)" d="M-53-17-11-17-1-23 12-22 15-14 4-10 23-8 34-14 58-9 64 0 55 4 63 10 52 18 25 18 15 11-10 14-18 21-52 13-57 6-42 0-55-4Z" stroke="#adc6fc" stroke-width="1.5"/>
+      <path fill="#80b6d3" d="M-54-14-11-14 0-19 11-18-1-8-22-1-38-4ZM25-7 34-12 58-7 44 0 25-1Z"/>
+      <path fill="#203453" d="M-36 0-13-9 5-4 12 2-20 6-12 10-33 13-44 4ZM19 4 42 4 60-1 55 6 33 13 20 11Z"/>
+      <path fill="#436cda" d="M-55 5-32 4-19 10-37 12-52 10ZM-47-11-15-9-5-6-24-4Z"/>
+      <path fill="none" d="M-50-8-37-7M-47 8-33 9M28 8 46 7M-21-6-11-6M-9 1 11-1M48-4 55-5" stroke="#96fcff" stroke-width="2"/>
+      <path fill="none" d="M-42-15V-25M-33-15V-20M-12 13V20" stroke="#7192da" stroke-width="2"/>
+      <path fill="none" d="M-52-7-86-8M-54 9-91 12" stroke="#1ecaff" stroke-width="3"/>
+      <ellipse cx="-61" cy="-7" rx="31" ry="5" fill="url(#gl-blue)" opacity="1"/>
+      <ellipse cx="-62" cy="9" rx="32" ry="6" fill="url(#gl-blue)" opacity="1"/>
+      <use href="#spark" transform="translate(53 -6) scale(0.7)"/>
+    </g>
+    <g id="husk">
+      <path fill="url(#shell)" d="M-4 4Q-36-13-36-40L-41-65-27-49-19-31-16-59-7-37Z" stroke="#ffb897"/>
+      <path fill="#551436" d="M-4-4Q-34-22-36-49L-25-35-27-42-15-24-14-42Z"/>
+      <path fill="none" d="M-31-39Q-28-23-12-12M-28-20Q-17-14-9-4" stroke="#ff9b67" stroke-width="1.6"/>
+    </g>
+    <g id="locust">
+      <path fill="#1e0924" d="M0 7-4-1-14-10-7-9-3-6 0-2 3-6 9-11 14-11 5-2 9 1 3 0Z" stroke="#ff9764" stroke-width=".68"/>
+      <ellipse cx="0" cy="-1" rx="1.7" ry="2.8" fill="#beff60"/>
+    </g>
+    <g id="lane-base">
+      <path fill="#114169" d="M-66 0 0-42 66 0 58 20 0 51-58 20Z" stroke="#21fffa"/>
+      <path fill="url(#lagoon)" d="M-66 0 0 40 66 0 0-40Z" stroke="#d4fffc" stroke-width="1.8"/>
+      <path fill="none" d="M-57 0H56M-59 0-12-30 10-30 59 0 12 30-10 30Z" stroke="#ffefb1" stroke-width="3.1"/>
+      <path fill="none" d="M-16-28Q11-16 0 0T15 28" stroke="#51ffff" stroke-width="5"/>
+      <ellipse cx="-21" cy="0" rx="3.4" ry="3.4" fill="#44afff" stroke="#fff" stroke-width=".6"/>
+      <ellipse cx="21" cy="0" rx="3.4" ry="3.4" fill="#ff445d" stroke="#fff" stroke-width=".6"/>
+      <ellipse cx="-23" cy="-22" rx="3.4" ry="3.4" fill="#44afff" stroke="#fff" stroke-width=".6"/>
+      <ellipse cx="-24" cy="22" rx="3.4" ry="3.4" fill="#44afff" stroke="#fff" stroke-width=".6"/>
+      <ellipse cx="23" cy="22" rx="3.4" ry="3.4" fill="#ff445d" stroke="#fff" stroke-width=".6"/>
+      <ellipse cx="23" cy="-22" rx="3.4" ry="3.4" fill="#ff445d" stroke="#fff" stroke-width=".6"/>
+      <use href="#gem" transform="translate(-53 -6) scale(.59)"/>
+      <path fill="#ff4d65" d="M51-18 58-7 51 4 44-7Z" stroke="#ffeaaa"/>
+      <ellipse cx="-53" cy="0" rx="12" ry="8" fill="url(#gl-blue)" opacity="1"/>
+      <ellipse cx="51" cy="0" rx="15" ry="9" fill="url(#gl-red)" opacity="1"/>
+    </g>
+    <!-- League Of Legends -->
+    <g id="scene-league_of_legends">
+      <path fill="url(#tide)" d="M0 0H320V144H0Z"/>
+      <use href="#sun"/>
+      <use href="#peaks"/>
+      <use href="#keep" transform="translate(170 94) scale(.86)"/>
+      <use href="#keep" transform="translate(293 88) scale(.8)"/>
+      <use href="#forest"/>
+      <path fill="#4dbcda" d="M203 144 245 109 269 110 244 127 263 144Z"/>
+      <ellipse cx="239" cy="105" rx="45" ry="13" fill="#071832"/>
+      <ellipse cx="239" cy="100" rx="43" ry="12" fill="url(#honey)"/>
+      <ellipse cx="239" cy="98" rx="39" ry="10" fill="#194474"/>
+      <ellipse cx="239" cy="98" rx="30" ry="6" fill="#79ffff"/>
+      <ellipse cx="239" cy="70" rx="61" ry="58" fill="url(#gl-blue)" opacity="0.8"/>
+      <g transform="translate(239 66)">
+        <g class="cue" style="--take: nexus-rise">
+          <use href="#jewel"/>
+          <use href="#spark" transform="translate(-9 -12) scale(0.7)"/>
+        </g>
+      </g>
+      <path d="M187 108Q241 142 293 108M207 67A32 32 0 1 1 270 67" stroke="#d5ffff" fill="none" stroke-dasharray="19 3 4 5" opacity=".74"/>
+      <use href="#shrineFin" transform="translate(237 83)"/>
+      <use href="#shrineFin" transform="translate(241 83) scale(-1 1)"/>
+      <path fill="url(#honey)" d="M228 96 239 84 250 96 239 111Z"/>
+      <path fill="#1c79ff" d="M233 96 239 90 245 96 239 104Z"/>
+      <g transform="translate(239 76)">
+        <g class="cue" style="--take: nexus-wave" transform="translate(0 13) rotate(0) scale(0.3)" opacity="0">
+          <use href="#belt"/>
+          <ellipse cx="0" cy="0" rx="38" ry="11" fill="url(#gl-blue)" opacity="1"/>
+        </g>
+      </g>
+      <g class="cue" style="--take: fireflies" opacity="0.4">
+        <path fill="#faffc1" d="M193 63l3-3v3ZM262 58l1-1v1ZM224 72l1-1v1ZM290 90l1-1v1ZM268 91l1-1v1ZM185 96l3-3v3ZM292 79l3-3v3ZM257 65l1-1v1ZM226 59l3-3v3ZM282 50l2-2v2ZM212 90l3-3v3ZM205 77l1-1v1ZM234 38l1-1v1ZM224 94l2-2v2ZM229 37l1-1v1ZM292 37l2-2v2ZM236 108l1-1v1ZM250 55l1-1v1ZM278 59l1-1v1ZM208 84l1-1v1ZM245 51l1-1v1ZM205 66l1-1v1ZM256 62l1-1v1ZM184 82l3-3v3ZM269 86l1-1v1Z"/>
+        <use href="#spark" transform="translate(275 53) scale(0.75)"/>
+        <use href="#spark" transform="translate(200 77) scale(0.4)"/>
+      </g>
+      <g opacity=".6">
+        <path fill="#ceffff" d="M193 65l1-1v1ZM210 71l2-2v2ZM224 49l3-3v3ZM247 70l1-1v1ZM258 43l1-1v1ZM193 28l1-1v1ZM264 36l1-1v1ZM169 64l2-2v2ZM249 50l3-3v3ZM300 53l3-3v3ZM261 59l1-1v1ZM229 18l2-2v2ZM216 75l2-2v2ZM288 21l1-1v1ZM175 28l2-2v2ZM198 39l1-1v1ZM254 54l2-2v2ZM206 58l1-1v1ZM170 52l1-1v1ZM186 38l3-3v3ZM287 52l1-1v1ZM276 20l2-2v2ZM233 66l1-1v1ZM216 43l1-1v1Z"/>
+      </g>
+    </g>
+    <!-- Counter Strike -->
+    <g id="scene-counter_strike">
+      <path fill="url(#sand)" d="M0 0H320V144H0Z"/>
+      <use href="#sun"/>
+      <path fill="#d17945" d="M111 99V54H192V74H253V50H316V35H320V144H110Z"/>
+      <use href="#palm" transform="translate(303 35) rotate(15)"/>
+      <path fill="#b65633" d="M165 120V43H194Q195 31 209 25Q223 31 224 43H249V118Z"/>
+      <path fill="#ffcd7b" d="M177 47H239V125H227V82Q226 68 209 61Q192 70 192 82V125H177Z"/>
+      <path fill="#482334" d="M192 123V82Q192 69 209 61Q227 68 227 82V123Z"/>
+      <path fill="#793b33" d="M199 124V86Q199 75 213 68Q227 78 227 86V124Z"/>
+      <path fill="none" d="M153 24Q230 68 307 25M148 37Q220 59 276 32M209 25V17" stroke="#553346" stroke-width="1.5"/>
+      <use href="#palm" transform="translate(166 34) rotate(-9)"/>
+      <path fill="#ffe2a0" d="M236 48 294 39V127H236Z"/>
+      <path fill="#854030" d="M294 39 320 52V127H294Z"/>
+      <path fill="#bd653d" d="M231 44 297 34V42L231 52Z"/>
+      <path fill="#e29a55" d="M72 144 162 101 320 112V144Z"/>
+      <path fill="none" d="M251 85 264 53 275 84M248 75 279 70M261 57 268 53M260 91 281 86M275 82 283 85 276 92" stroke="#d83d28" stroke-width="4" stroke-linecap="round"/>
+      <path fill="none" d="M250 79 247 89M275 72V82" stroke="#e64c22" stroke-width="1"/>
+      <g transform="translate(204 82)">
+        <g class="cue" style="--take: smoke-arc" transform="translate(-69 -28) rotate(-100) scale(1)" opacity="0">
+          <ellipse cx="0" cy="0" rx="4" ry="7" fill="#202337"/>
+          <path fill="none" d="M-4 1H4" stroke="#ffae30" stroke-width="2"/>
+        </g>
+      </g>
+      <g transform="translate(216 95)">
+        <g class="cue" style="--take: smoke-bloom" transform="translate(0 0) rotate(0) scale(0.1)" opacity="0">
+          <use href="#cloud" transform="translate(0 0)"/>
+          <use href="#cloud" transform="translate(-22 1) scale(.61)"/>
+        </g>
+      </g>
+      <use href="#case" transform="translate(165 89)"/>
+      <use href="#case" transform="translate(252 91) scale(.84)"/>
+      <use href="#case" transform="translate(227 105) scale(.79)"/>
+    </g>
+    <!-- Mobile Legends -->
+    <g id="scene-mobile_legends">
+      <path fill="url(#royal)" d="M0 0H320V144H0Z"/>
+      <ellipse cx="237" cy="70" rx="49" ry="50" fill="#ffe4ff" opacity=".5"/>
+      <use href="#peaks" opacity=".6"/>
+      <use href="#keep" transform="translate(165 121) scale(1.05)"/>
+      <use href="#keep" transform="translate(299 94) scale(.84)"/>
+      <path fill="#2d2768" d="M160 130 230 76 305 128V144H160Z"/>
+      <ellipse cx="239" cy="63" rx="78" ry="75" fill="url(#gl-pink)" opacity="1"/>
+      <g transform="translate(235 65)">
+        <g class="cue" style="--take: wing-west">
+          <use href="#wing"/>
+        </g>
+      </g>
+      <g transform="translate(243 65)">
+        <g class="cue" style="--take: wing-east">
+          <use href="#wing" transform="scale(-1 1)"/>
+        </g>
+      </g>
+      <g transform="translate(239 63)">
+        <g class="cue" style="--take: sky-crown">
+          <path fill="url(#honey)" d="M0 49-17 15-21-15-9-7 0-35 9-7 21-15 17 15Z" stroke="#fff6a8"/>
+          <path fill="#402778" d="M0 33-15 3 0-13 15 3Z"/>
+          <use href="#jewel" transform="scale(.72)"/>
+          <path fill="#fff6b1" d="M0 17 6 9 0 27-6 9Z"/>
+          <use href="#spark" transform="translate(0 -31) scale(0.82)"/>
+        </g>
+      </g>
+      <g class="cue" style="--take: fireflies" opacity="0.4">
+        <path fill="#fff3bd" d="M250 102l3-3v3ZM246 77l2-2v2ZM266 93l3-3v3ZM290 45l2-2v2ZM274 108l1-1v1ZM289 64l3-3v3ZM262 60l1-1v1ZM175 54l3-3v3ZM257 105l2-2v2ZM209 80l1-1v1ZM244 72l2-2v2ZM221 68l1-1v1ZM181 78l3-3v3ZM260 86l1-1v1ZM254 69l2-2v2ZM175 52l1-1v1ZM226 92l1-1v1ZM224 81l1-1v1ZM164 97l3-3v3ZM229 53l1-1v1ZM216 51l3-3v3ZM204 69l3-3v3ZM203 93l1-1v1ZM250 56l2-2v2ZM196 78l1-1v1ZM276 113l1-1v1ZM263 101l1-1v1ZM192 92l2-2v2ZM226 86l3-3v3ZM235 77l1-1v1Z"/>
+        <use href="#spark" transform="translate(189 69) scale(0.64)"/>
+        <use href="#spark" transform="translate(287 64) scale(0.55)"/>
+      </g>
+      <g opacity=".6">
+        <path fill="#ebe1ff" d="M253 28l2-2v2ZM285 22l1-1v1ZM250 26l2-2v2ZM262 62l1-1v1ZM269 92l1-1v1ZM267 50l1-1v1ZM264 13l3-3v3ZM171 28l3-3v3ZM277 12l1-1v1ZM206 52l1-1v1ZM207 69l1-1v1ZM198 73l3-3v3ZM261 38l3-3v3ZM247 88l3-3v3ZM227 104l3-3v3ZM276 35l3-3v3ZM244 58l2-2v2ZM197 83l1-1v1ZM256 89l2-2v2ZM236 104l1-1v1ZM188 36l2-2v2ZM201 102l1-1v1ZM274 36l3-3v3ZM277 27l1-1v1ZM197 99l1-1v1Z"/>
+      </g>
+    </g>
+    <!-- Valorant -->
+    <g id="scene-valorant">
+      <path fill="url(#rose)" d="M0 0H320V144H0Z"/>
+      <use href="#city"/>
+      <path fill="#ff3a58" d="M169 0H202L298 144H258ZM305 0H320V59L175 144H155Z" opacity=".48"/>
+      <path fill="#1d1730" d="M126 97 322 74V144H126Z"/>
+      <path fill="none" d="M144 120 320 92M278 82 318 120M210 144 231 92" stroke="#ff506b" stroke-width="1.3"/>
+      <path fill="#252238" d="M171 56 191 50 214 58V95L171 103Z" stroke="#f9878a"/>
+      <path fill="#6cc7c9" d="M175 62 192 66 194 90 175 77ZM197 65 212 60 212 86Z"/>
+      <path fill="none" d="M242 0V101" stroke="#ffabbe" stroke-width="1"/>
+      <ellipse cx="242" cy="73" rx="65" ry="63" fill="url(#gl-red)" opacity="1"/>
+      <ellipse cx="242" cy="100" rx="50" ry="16" fill="#ff2851" opacity=".42"/>
+      <ellipse cx="242" cy="100" rx="52" ry="16" fill="none" stroke="#ff6a8b" stroke-width="2"/>
+      <g transform="translate(242 100)">
+        <g class="cue" style="--take: echo-0" transform="translate(0 0) rotate(0) scale(0.2)" opacity="0">
+          <ellipse cx="0" cy="0" rx="45" ry="15" fill="none" stroke="#80fff6" stroke-width="2.5"/>
+          <ellipse cx="0" cy="0" rx="41" ry="14" fill="none" stroke="white"/>
+        </g>
+      </g>
+      <g transform="translate(242 100)">
+        <g class="cue" style="--take: echo-1" transform="translate(0 0) rotate(0) scale(0.2)" opacity="0">
+          <ellipse cx="0" cy="0" rx="45" ry="15" fill="none" stroke="#80fff6" stroke-width="2.5"/>
+          <ellipse cx="0" cy="0" rx="41" ry="14" fill="none" stroke="white"/>
+        </g>
+      </g>
+      <g transform="translate(242 100)">
+        <g class="cue" style="--take: echo-2" transform="translate(0 0) rotate(0) scale(0.2)" opacity="0">
+          <ellipse cx="0" cy="0" rx="45" ry="15" fill="none" stroke="#80fff6" stroke-width="2.5"/>
+          <ellipse cx="0" cy="0" rx="41" ry="14" fill="none" stroke="white"/>
+        </g>
+      </g>
+      <ellipse cx="242" cy="100" rx="65" ry="21" fill="none" stroke="#ffc6cf" stroke-opacity=".7" stroke-dasharray="9 4 2 5"/>
+      <use href="#beacon" transform="translate(242 99) scale(1.16)"/>
+      <g transform="translate(242 65)">
+        <g class="cue" style="--take: charge" transform="translate(0 0) rotate(0) scale(0.5)" opacity="0.6">
+          <ellipse cx="0" cy="0" rx="20" ry="40" fill="url(#gl-aqua)" opacity="1"/>
+          <use href="#spark" transform="translate(0 0) scale(1.4)"/>
+        </g>
+      </g>
+    </g>
+    <!-- Dota 2 -->
+    <g id="scene-dota_2">
+      <path fill="url(#dusk)" d="M0 0H320V144H0Z"/>
+      <ellipse cx="238" cy="58" rx="48" ry="48" fill="#ffad55"/>
+      <ellipse cx="238" cy="55" rx="44" ry="44" fill="#280f29"/>
+      <use href="#peaks"/>
+      <path fill="#201020" d="M120 144V103L158 50 168 85 185 62 205 109 265 95 289 63 300 80 319 41 320 144Z"/>
+      <path fill="url(#flare-hot)" d="M194 144 239 107 229 87 250 77 244 102 262 112 243 123 281 144Z"/>
+      <path fill="none" d="M148 129 198 121 218 128M255 117 275 108 310 115M236 144 221 135 252 113" stroke="#ff7841" stroke-width="2"/>
+      <ellipse cx="238" cy="75" rx="70" ry="60" fill="url(#gl-red)" opacity="1"/>
+      <g transform="translate(237 90)">
+        <g class="cue" style="--take: lava-fountain" transform="translate(0 0) rotate(0) scale(0.3)" opacity="0.4">
+          <path fill="url(#flare-hot)" d="M-14 0-9-29-4-22 1-66 7-32 17-47 11-4Z"/>
+          <path fill="#ffe798" d="M14 -68l1-1v1ZM-3 -31l1-1v1ZM-12 -60l1-1v1ZM-12 -61l1-1v1ZM19 -48l1-1v1ZM28 -43l1-1v1ZM-27 -32l2-2v2ZM9 -41l3-3v3ZM11 -42l1-1v1ZM28 -27l1-1v1ZM-1 -39l1-1v1ZM8 -25l2-2v2ZM-12 -45l1-1v1ZM-17 -53l1-1v1ZM-3 -64l1-1v1ZM-4 -24l2-2v2ZM-23 -57l1-1v1ZM-17 -38l1-1v1ZM7 -40l1-1v1ZM-15 -39l3-3v3ZM-22 -33l1-1v1ZM-7 -34l1-1v1ZM24 -64l2-2v2ZM-14 -63l3-3v3Z"/>
+        </g>
+      </g>
+      <use href="#fang" transform="translate(235 96) rotate(-8)"/>
+      <use href="#fang" transform="translate(241 96) scale(-1 1) rotate(-8)"/>
+      <path fill="#310e21" d="M220 93 225 65 239 80 251 63 257 93 238 109Z" stroke="#ff7953"/>
+      <path fill="#ffce69" d="M238 95 231 84 239 89 247 84Z"/>
+      <g class="cue" style="--take: cinders" opacity="0.2">
+        <path fill="#ffdb84" d="M188 63l3-1v1ZM269 66l5-3v3ZM216 106l3-1v1ZM232 108l4-2v2ZM254 90l3-1v1ZM213 95l4-2v2ZM226 116l3-1v1ZM279 106l3-1v1ZM278 78l3-1v1ZM279 73l5-3v3ZM187 108l5-3v3ZM272 96l5-3v3ZM238 81l5-3v3ZM257 68l4-2v2ZM247 71l4-2v2ZM241 92l3-1v1ZM221 70l3-1v1ZM272 66l3-1v1ZM268 97l3-1v1ZM271 77l3-1v1ZM191 68l3-1v1ZM189 68l3-1v1ZM245 97l3-1v1ZM244 100l4-2v2ZM226 65l3-1v1ZM253 75l3-1v1ZM217 87l5-3v3ZM234 101l5-3v3ZM198 103l3-1v1ZM283 64l3-1v1ZM254 96l3-1v1ZM231 107l3-1v1ZM195 71l4-2v2ZM279 67l3-1v1ZM257 69l3-1v1ZM269 110l4-2v2ZM219 95l5-3v3ZM240 85l4-2v2Z"/>
+      </g>
+      <g opacity=".6">
+        <path fill="#ffc180" d="M242 53l3-3v3ZM204 30l1-1v1ZM301 90l1-1v1ZM298 93l3-3v3ZM208 56l3-3v3ZM217 97l2-2v2ZM258 35l2-2v2ZM226 58l3-3v3ZM158 21l1-1v1ZM238 103l3-3v3ZM211 84l3-3v3ZM235 57l3-3v3ZM248 90l1-1v1ZM274 119l1-1v1ZM239 115l1-1v1ZM184 121l1-1v1ZM262 122l2-2v2ZM297 43l1-1v1ZM199 63l2-2v2ZM272 112l1-1v1ZM228 101l1-1v1ZM244 54l2-2v2ZM183 112l1-1v1ZM248 76l1-1v1ZM264 106l1-1v1ZM214 78l1-1v1ZM162 29l1-1v1ZM228 72l1-1v1Z"/>
+      </g>
+    </g>
+    <!-- Pubg -->
+    <g id="scene-pubg">
+      <path fill="url(#sand)" d="M0 0H320V144H0Z"/>
+      <use href="#sun"/>
+      <use href="#peaks"/>
+      <path fill="#482331" d="M271 69 288 61 305 69H303V87H273V69Z"/>
+      <path fill="none" d="M276 84 269 124 299 86 305 127 276 84" stroke="#321f36" stroke-width="3"/>
+      <use href="#trees"/>
+      <g transform="translate(184 49)">
+        <g class="cue" style="--take: drop-wing">
+          <use href="#supply" transform="scale(.43) rotate(12)"/>
+        </g>
+      </g>
+      <g transform="translate(240 50)">
+        <g class="cue" style="--take: airdrop" transform="translate(0 0) rotate(-6) scale(1)">
+          <use href="#supply"/>
+          <use href="#spark" transform="translate(-18 -22) scale(0.55)"/>
+        </g>
+      </g>
+      <path fill="#171731" d="M117 144 164 113 230 124 320 108V144Z"/>
+    </g>
+    <!-- Rainbow Six Siege -->
+    <g id="scene-rainbow_six_siege">
+      <path fill="url(#glacier)" d="M0 0H320V144H0Z"/>
+      <use href="#city" opacity=".68"/>
+      <path fill="#35445c" d="M250 0H320V144H250Z"/>
+      <path fill="none" d="M250 21H320M250 121H320M250 0V144" stroke="#a4a5ac" stroke-width="4"/>
+      <use href="#boards" transform="translate(248 26) scale(.93)"/>
+      <path fill="#101629" d="M248 100 263 77 258 73 269 63 267 49 277 57 289 48 284 71 296 75 266 78 263 91Z"/>
+      <g transform="translate(219 69)">
+        <g class="cue" style="--take: rappel" transform="translate(0 0) rotate(-4) scale(1)">
+          <use href="#ropeScout" transform="scale(1.18)"/>
+        </g>
+      </g>
+      <g transform="translate(268 72)">
+        <g class="cue" style="--take: breach" transform="translate(0 0) rotate(0) scale(0.1)" opacity="0">
+          <ellipse cx="0" cy="0" rx="48" ry="48" fill="url(#gl-gold)" opacity="1"/>
+          <path fill="#ffea8e" d="M-28 0-4-7-9-26 7-9 23-18 13 1 24 11 7 8-2 22-5 6Z"/>
+        </g>
+      </g>
+      <g transform="translate(262 70)">
+        <g class="cue" style="--take: splinters" transform="translate(0 0) rotate(0) scale(0.61)" opacity="0.5">
+          <path fill="#f6ae60" d="M-16 10-34 18-29 11ZM-4-17-16-24-9-24ZM2 5 25 21 9 5ZM-2 9-12 29-4 24ZM9-9 23-29 20-16Z"/>
+          <path fill="#ffe2a8" d="M-27 -7l4-1v1ZM0 6l4-1v1ZM-11 -20l4-1v1ZM-8 -12l4-1v1ZM23 -10l4-1v1ZM-25 18l6-3v3ZM-3 -19l5-2v2ZM-6 3l4-1v1ZM-24 5l4-1v1ZM-4 5l6-3v3ZM17 -18l4-1v1ZM9 10l4-1v1ZM16 -18l6-3v3ZM-12 11l4-1v1ZM-12 8l4-1v1ZM17 -5l5-2v2ZM-9 -6l4-1v1ZM24 17l5-2v2Z"/>
+        </g>
+      </g>
+    </g>
+    <!-- King Of Glory -->
+    <g id="scene-king_of_glory">
+      <path fill="url(#amber)" d="M0 0H320V144H0Z"/>
+      <ellipse cx="222" cy="59" rx="46" ry="46" fill="#fff4b4"/>
+      <use href="#peaks"/>
+      <use href="#pagoda" transform="translate(17 20) scale(.86)"/>
+      <use href="#trees"/>
+      <g transform="translate(261 72)">
+        <g class="cue" style="--take: gold-serpent">
+          <use href="#wyrm"/>
+        </g>
+      </g>
+      <g transform="translate(232 62)">
+        <g class="cue" style="--take: pearl">
+          <ellipse cx="0" cy="0" rx="24" ry="24" fill="url(#gl-gold)" opacity="1"/>
+          <ellipse cx="0" cy="0" rx="6" ry="6" fill="#fff8ce"/>
+          <use href="#spark" transform="translate(0 0) scale(1)"/>
+        </g>
+      </g>
+      <g class="cue" style="--take: fireflies" opacity="0.4">
+        <path fill="#fff4ab" d="M250 59l1-1v1ZM183 63l2-2v2ZM251 81l1-1v1ZM182 97l3-3v3ZM190 112l1-1v1ZM199 81l1-1v1ZM186 45l1-1v1ZM243 88l3-3v3ZM255 85l1-1v1ZM295 83l1-1v1ZM190 114l1-1v1ZM239 83l1-1v1ZM294 48l1-1v1ZM265 72l1-1v1ZM226 111l1-1v1ZM233 55l3-3v3ZM200 79l1-1v1ZM299 95l1-1v1ZM206 83l1-1v1ZM187 96l3-3v3ZM298 110l2-2v2ZM243 59l1-1v1ZM201 64l2-2v2ZM212 56l3-3v3ZM251 73l3-3v3ZM293 90l2-2v2ZM206 74l3-3v3ZM207 59l3-3v3ZM200 86l3-3v3ZM204 84l1-1v1ZM201 61l1-1v1ZM292 66l1-1v1ZM273 100l1-1v1ZM240 113l1-1v1ZM193 52l1-1v1Z"/>
+      </g>
+      <g opacity=".6">
+        <path fill="#ffde8b" d="M249 51l3-3v3ZM160 61l1-1v1ZM198 57l1-1v1ZM220 36l1-1v1ZM291 57l3-3v3ZM228 27l3-3v3ZM252 60l2-2v2ZM265 61l1-1v1ZM183 52l1-1v1ZM251 50l1-1v1ZM214 41l1-1v1ZM254 26l1-1v1ZM163 72l3-3v3ZM169 20l1-1v1ZM213 48l1-1v1ZM227 101l3-3v3ZM296 35l1-1v1ZM177 53l1-1v1ZM255 66l1-1v1ZM291 33l3-3v3ZM253 20l2-2v2ZM256 67l3-3v3ZM185 110l2-2v2ZM267 93l1-1v1ZM178 46l1-1v1ZM178 33l1-1v1ZM182 30l3-3v3ZM183 99l1-1v1Z"/>
+      </g>
+    </g>
+    <!-- Overwatch 2 -->
+    <g id="scene-overwatch_2">
+      <path fill="url(#glacier)" d="M0 0H320V144H0Z"/>
+      <ellipse cx="246" cy="44" rx="31" ry="31" fill="#fffcc8"/>
+      <path fill="none" d="M160 92Q246-39 311 101" stroke="#fff7d3" stroke-width="9"/>
+      <path fill="none" d="M166 92Q246-32 305 101" stroke="#ffad43" stroke-width="3"/>
+      <use href="#city" opacity=".67"/>
+      <path fill="#763a48" d="M114 110 320 78V144H114Z"/>
+      <path fill="none" d="M135 124Q248 96 320 92M194 144Q252 116 320 107" stroke="#ffcf69" stroke-width="4"/>
+      <path fill="none" d="M176 94 251 85 309 87" stroke="#b6ffff" stroke-width="2" stroke-dasharray="5 4"/>
+      <ellipse cx="239" cy="109" rx="44" ry="6" fill="#1d244a"/>
+      <g transform="translate(238 82)">
+        <g class="cue" style="--take: escort">
+          <use href="#pod" transform="rotate(-7) scale(1.16)"/>
+        </g>
+      </g>
+      <g transform="translate(244 31)">
+        <g class="cue" style="--take: gate">
+          <path fill="none" d="M-29 1H28" stroke="#fff" stroke-width="2"/>
+          <ellipse cx="-26" cy="1" rx="4" ry="4" fill="#24e4ff"/>
+          <ellipse cx="25" cy="1" rx="4" ry="4" fill="#ffad34"/>
+          <path fill="#ff9037" d="M-3-4 6 1-3 6Z"/>
+        </g>
+      </g>
+    </g>
+    <!-- Call Of Duty Mw -->
+    <g id="scene-call_of_duty_mw">
+      <path fill="url(#lagoon)" d="M0 0H320V144H0Z"/>
+      <use href="#peaks"/>
+      <use href="#trees"/>
+      <path fill="#031018" d="M0 0H320V144H0Z" opacity=".64"/>
+      <ellipse cx="232" cy="73" rx="99" ry="86" fill="url(#gl-lime)" opacity="0.5"/>
+      <g transform="translate(281 34)">
+        <g class="cue" style="--take: air-support">
+          <use href="#heli" transform="rotate(7) scale(-.57 .57)"/>
+        </g>
+      </g>
+      <use href="#watcher" transform="translate(230 82) scale(1.2)"/>
+      <g transform="translate(299 92)">
+        <g class="cue" style="--take: sight-line">
+          <path fill="none" d="M0 0 50-18M-5 8 23 3" stroke="#bdfb5b" stroke-width="1.4"/>
+          <ellipse cx="2" cy="0" rx="14" ry="7" fill="url(#gl-lime)" opacity="1"/>
+        </g>
+      </g>
+      <g transform="translate(232 55)">
+        <g class="cue" style="--take: night-scan" transform="translate(0 0) rotate(0) scale(0.8)" opacity="0.7">
+          <ellipse cx="0" cy="0" rx="44" ry="14" fill="url(#gl-lime)" opacity="0.67"/>
+          <path fill="none" d="M-48 0H54" stroke="#e2ffc6" stroke-width="0.8"/>
+        </g>
+      </g>
+      <path fill="none" d="M186 35V21H201M288 21H302V35M186 103V117H201M302 103V117H288" stroke="#95fb8d" stroke-width="1.6"/>
+      <path fill="none" d="M150 18h28m-16 5h14M269 113h11" stroke="#c5ffd3" stroke-width="2" stroke-dasharray="2 2"/>
+    </g>
+    <!-- Rocket League -->
+    <g id="scene-rocket_league">
+      <path fill="url(#pitch-blue)" d="M0 0H320V144H0Z"/>
+      <use href="#stands"/>
+      <path fill="none" d="M278 99V67L293 51H320M285 98V71L296 58H320" stroke="#ff9e48" stroke-width="3"/>
+      <path fill="none" d="M293 100V67L319 92V63ZM169 45 315 22" stroke="#ffe3c1" stroke-width="1" opacity=".62"/>
+      <g transform="translate(224 84)">
+        <g class="cue" style="--take: boost-flip" transform="translate(0 0) rotate(-24) scale(1)">
+          <use href="#booster"/>
+          <use href="#racer"/>
+        </g>
+      </g>
+      <g transform="translate(264 43)">
+        <g class="cue" style="--take: boost-hit" transform="translate(0 0) rotate(0) scale(0.15)" opacity="0">
+          <ellipse cx="0" cy="0" rx="50" ry="43" fill="url(#gl-gold)" opacity="1"/>
+          <use href="#spark" transform="translate(0 0) scale(2.4)"/>
+          <path fill="#ffffff" d="M9 -22l7-3v3ZM11 18l5-1v1ZM16 -22l7-3v3ZM-4 10l6-2v2ZM22 -27l7-3v3ZM11 28l7-3v3ZM32 27l5-1v1ZM8 -9l5-1v1ZM21 -30l6-2v2ZM-20 28l7-3v3ZM30 11l7-3v3ZM-6 16l6-2v2ZM12 6l5-1v1ZM15 -19l5-1v1ZM-5 -17l5-1v1ZM15 -15l7-3v3ZM-5 5l6-2v2ZM23 -12l6-2v2ZM27 -7l7-3v3Z"/>
+        </g>
+      </g>
+      <g transform="translate(269 38)">
+        <g class="cue" style="--take: boost-orb">
+          <use href="#airball"/>
+        </g>
+      </g>
+    </g>
+    <!-- Ea Sports Fc -->
+    <g id="scene-ea_sports_fc">
+      <path fill="url(#lagoon)" d="M0 0H320V144H0Z"/>
+      <use href="#stands"/>
+      <path fill="#168c56" d="M0 105 320 87V144H0Z"/>
+      <path fill="#076f49" d="M172 144 227 93 248 91 206 144ZM296 144 275 90H296L320 132V144Z"/>
+      <path fill="none" d="M151 124 176 102 303 98 320 105" stroke="#d4ffe0" stroke-width="1.6"/>
+      <path fill="none" d="M215 35l-9 63M224 35l-9 63M233 35l-9 63M242 35l-9 63M251 35l-9 63M260 35l-9 63M269 35l-9 63M278 35l-9 63M287 35l-9 63M296 35l-9 63M305 35l-9 63M207 42H309M207 50H309M207 58H309M207 66H309M207 74H309M207 82H309M207 90H309M207 98H309" stroke="#c8ffe3" stroke-width="0.8" opacity=".72"/>
+      <path fill="none" d="M206 100V34H308V96" stroke="white" stroke-width="4"/>
+      <g transform="translate(258 76)">
+        <g class="cue" style="--take: dive">
+          <use href="#keeper" transform="scale(1.25)"/>
+        </g>
+      </g>
+      <g transform="translate(282 49)">
+        <g class="cue" style="--take: net-snap" opacity="0">
+          <path fill="none" d="M-24-11 20-8 9 20-22 6ZM-20-12 1 14 11-10M-5-15 5 20" stroke="#ffffff" stroke-width="2"/>
+        </g>
+      </g>
+      <path fill="none" d="M129 126Q191 56 281 47" stroke="#c7ff74" stroke-width="1.8" stroke-dasharray="6 6"/>
+      <g transform="translate(226 88)">
+        <g class="cue" style="--take: bend">
+          <use href="#ball" transform="scale(.95)"/>
+        </g>
+      </g>
+      <g class="cue" style="--take: cheer" opacity="0">
+        <path fill="#f3ff61" d="M251 62l5-3v3ZM228 69l4-2v2ZM195 67l3-1v1ZM314 61l3-1v1ZM200 22l3-1v1ZM280 55l4-2v2ZM261 63l5-3v3ZM218 43l3-1v1ZM214 64l3-1v1ZM280 40l5-3v3ZM223 18l5-3v3ZM275 71l5-3v3ZM300 36l3-1v1ZM303 62l5-3v3ZM210 73l3-1v1ZM207 33l3-1v1ZM303 24l4-2v2ZM222 57l3-1v1ZM237 37l3-1v1ZM300 58l5-3v3ZM312 48l3-1v1ZM239 61l3-1v1ZM298 53l3-1v1ZM302 52l3-1v1ZM302 48l4-2v2ZM226 33l4-2v2ZM286 64l3-1v1ZM268 40l5-3v3ZM194 31l5-3v3ZM201 20l3-1v1ZM307 57l3-1v1ZM241 24l3-1v1ZM220 44l3-1v1ZM209 48l3-1v1ZM193 71l4-2v2Z"/>
+      </g>
+    </g>
+    <!-- Starcraft 2 -->
+    <g id="scene-starcraft_2">
+      <path fill="url(#night)" d="M0 0H320V144H0Z"/>
+      <ellipse cx="258" cy="85" rx="65" ry="65" fill="url(#metal)" stroke="#6ce1fc" stroke-width="2"/>
+      <path fill="none" d="M143 100Q301 35 318 1M154 102Q295 45 320 7" stroke="#b3d9ff" stroke-width="1"/>
+      <path fill="#c9e6fe" d="M175 60l1-1v1ZM222 14l3-3v3ZM139 19l1-1v1ZM249 16l1-1v1ZM298 110l1-1v1ZM213 79l1-1v1ZM242 29l2-2v2ZM291 33l2-2v2ZM129 70l1-1v1ZM161 111l2-2v2ZM299 40l1-1v1ZM203 10l1-1v1ZM195 20l1-1v1ZM163 73l1-1v1ZM222 59l1-1v1ZM146 85l2-2v2ZM138 39l1-1v1ZM166 57l3-3v3ZM286 94l3-3v3ZM182 84l2-2v2ZM281 54l3-3v3ZM302 95l1-1v1ZM200 93l1-1v1ZM189 92l3-3v3ZM139 95l1-1v1ZM286 104l2-2v2ZM209 30l1-1v1ZM150 100l1-1v1ZM174 37l3-3v3ZM270 85l1-1v1ZM280 106l1-1v1ZM173 9l1-1v1ZM215 90l1-1v1ZM228 101l2-2v2ZM186 75l1-1v1ZM193 80l1-1v1ZM306 21l1-1v1ZM223 15l1-1v1ZM128 111l2-2v2ZM302 24l1-1v1ZM245 57l2-2v2ZM266 51l1-1v1ZM192 91l2-2v2ZM260 17l1-1v1Z"/>
+      <path fill="#152145" d="M103 144 151 98 199 115 246 92 264 101 313 74 320 82V144Z"/>
+      <g transform="translate(239 63)">
+        <g class="cue" style="--take: jump">
+          <use href="#dreadnought" transform="rotate(-13)"/>
+        </g>
+      </g>
+      <g transform="translate(242 62)">
+        <g class="cue" style="--take: warp" opacity="0">
+          <ellipse cx="0" cy="0" rx="113" ry="30" fill="url(#gl-blue)" opacity="1"/>
+          <path fill="none" d="M-100 22 71-16M-80 46 89-8M-115 14 56-23" stroke="#fff" stroke-width="1.7"/>
+        </g>
+      </g>
+      <use href="#minerals" transform="translate(205 130) scale(1.1)"/>
+      <use href="#minerals" transform="translate(241 123) scale(.75)"/>
+      <use href="#minerals" transform="translate(294 106) scale(.87)"/>
+      <use href="#spark" transform="translate(204 99) scale(0.7)"/>
+      <g opacity=".6">
+        <path fill="#b4feff" d="M152 56l1-1v1ZM227 17l1-1v1ZM253 41l1-1v1ZM176 59l2-2v2ZM163 73l1-1v1ZM292 66l2-2v2ZM208 82l2-2v2ZM185 72l3-3v3ZM238 40l2-2v2ZM151 49l1-1v1ZM252 89l1-1v1ZM274 84l2-2v2ZM160 61l1-1v1ZM262 70l3-3v3ZM159 53l1-1v1ZM225 47l2-2v2ZM197 72l2-2v2ZM221 9l1-1v1ZM242 29l1-1v1ZM249 56l1-1v1ZM299 53l1-1v1ZM182 38l3-3v3ZM237 20l3-3v3ZM252 13l1-1v1Z"/>
+      </g>
+    </g>
+    <!-- Starcraft Brood War -->
+    <g id="scene-starcraft_brood_war">
+      <path fill="url(#eclipse)" d="M0 0H320V144H0Z"/>
+      <ellipse cx="231" cy="68" rx="49" ry="49" fill="url(#flare-hot)"/>
+      <use href="#peaks"/>
+      <path fill="#23102d" d="M111 144 176 89 220 111 263 81 316 63 320 144Z"/>
+      <ellipse cx="243" cy="76" rx="56" ry="65" fill="url(#gl-red)" opacity="1"/>
+      <use href="#locust" transform="translate(283 43) scale(.52)"/>
+      <use href="#locust" transform="translate(206 30) scale(.65)"/>
+      <use href="#locust" transform="translate(177 61) scale(.55)"/>
+      <use href="#husk" transform="translate(235 111) rotate(-6)"/>
+      <use href="#husk" transform="translate(244 111) scale(-1 1) rotate(-6)"/>
+      <g transform="translate(239 86)">
+        <g class="cue" style="--take: incubate">
+          <ellipse cx="0" cy="0" rx="19" ry="29" fill="url(#shell)" stroke="#f2827d"/>
+          <ellipse cx="0" cy="1" rx="12" ry="21" fill="url(#acid)"/>
+          <path fill="#370f30" d="M1-17Q-9-2-1 20Q8-1 1-17Z"/>
+          <ellipse cx="-4" cy="2" rx="17" ry="18" fill="url(#gl-lime)" opacity="0.8"/>
+        </g>
+      </g>
+      <g transform="translate(222 50)">
+        <g class="cue" style="--take: swarm-0">
+          <use href="#locust" transform="scale(0.8)"/>
+        </g>
+      </g>
+      <g transform="translate(257 39)">
+        <g class="cue" style="--take: swarm-1">
+          <use href="#locust" transform="scale(1.07)"/>
+        </g>
+      </g>
+      <g transform="translate(281 65)">
+        <g class="cue" style="--take: swarm-2">
+          <use href="#locust" transform="scale(0.8)"/>
+        </g>
+      </g>
+      <g transform="translate(192 82)">
+        <g class="cue" style="--take: swarm-3">
+          <use href="#locust" transform="scale(0.62)"/>
+        </g>
+      </g>
+      <g transform="translate(246 59)">
+        <g class="cue" style="--take: swarm-4">
+          <use href="#locust" transform="scale(0.46)"/>
+        </g>
+      </g>
+      <path fill="#190b20" d="M140 144 175 117 205 112 217 96 233 126 257 98 257 112 293 96 305 78 330 90V144Z"/>
+      <path fill="none" d="M187 129 209 119 217 105M240 127 256 113 267 115 292 104" stroke="#ff623d" stroke-width="1.5"/>
+      <g opacity=".6">
+        <path fill="#ffaf76" d="M187 115l1-1v1ZM214 113l1-1v1ZM304 50l1-1v1ZM221 50l3-3v3ZM224 67l1-1v1ZM292 55l3-3v3ZM187 77l1-1v1ZM208 108l2-2v2ZM300 55l1-1v1ZM218 106l1-1v1ZM220 89l1-1v1ZM254 32l1-1v1ZM189 75l3-3v3ZM303 30l1-1v1ZM185 77l1-1v1ZM279 35l1-1v1ZM248 105l1-1v1ZM189 101l2-2v2ZM193 90l1-1v1ZM302 46l3-3v3ZM277 63l3-3v3ZM242 119l2-2v2ZM225 115l1-1v1ZM276 55l1-1v1Z"/>
+      </g>
+    </g>
+    <!-- League Of Legends Wildrift -->
+    <g id="scene-league_of_legends_wildrift">
+      <path fill="url(#night)" d="M0 0H320V144H0Z"/>
+      <ellipse cx="245" cy="74" rx="100" ry="92" fill="url(#gl-aqua)" opacity="1"/>
+      <path fill="#a3ffec" d="M243 20l1-1v1ZM251 58l1-1v1ZM242 59l2-2v2ZM168 132l2-2v2ZM131 75l1-1v1ZM215 17l1-1v1ZM294 19l3-3v3ZM155 102l1-1v1ZM196 133l1-1v1ZM171 46l2-2v2ZM225 121l2-2v2ZM198 52l3-3v3ZM195 21l1-1v1ZM233 139l1-1v1ZM287 75l1-1v1ZM171 39l1-1v1ZM259 71l1-1v1ZM156 138l2-2v2ZM269 53l3-3v3ZM304 84l3-3v3ZM230 21l2-2v2ZM283 104l1-1v1ZM131 81l1-1v1ZM269 97l1-1v1ZM223 58l2-2v2ZM237 99l1-1v1ZM228 66l2-2v2ZM261 66l3-3v3ZM246 18l1-1v1ZM233 40l3-3v3ZM164 98l2-2v2ZM143 85l1-1v1ZM233 66l1-1v1ZM155 8l1-1v1ZM310 64l1-1v1ZM204 106l1-1v1ZM140 61l3-3v3ZM195 32l1-1v1ZM220 75l1-1v1ZM211 76l2-2v2ZM245 43l2-2v2ZM161 129l2-2v2ZM277 42l1-1v1ZM271 8l2-2v2Z"/>
+      <path fill="none" d="M135 105 259 8M166 121 312 14M188 141 312 42" stroke="#299ead" stroke-width="1"/>
+      <ellipse cx="238" cy="120" rx="52" ry="6" fill="#16133e"/>
+      <ellipse cx="238" cy="121" rx="70" ry="8" fill="url(#gl-blue)" opacity="1"/>
+      <g transform="translate(238 74)">
+        <g class="cue" style="--take: isometric">
+          <use href="#lane-base" transform="rotate(-12)"/>
+        </g>
+      </g>
+      <g transform="translate(237 70)">
+        <g class="cue" style="--take: current">
+          <path fill="none" d="M-67 19Q-62 56 27 3T50-38" stroke="#8dfff9" stroke-width="3"/>
+          <path fill="none" d="M-55 27Q-20 46 56-15" stroke="#fff" stroke-width="1.5"/>
+          <use href="#spark" transform="translate(58 -19) scale(0.8)"/>
+        </g>
+      </g>
+      <g transform="translate(237 68)">
+        <g class="cue" style="--take: lane-dash" transform="translate(-47 12) rotate(0) scale(0.5)" opacity="0.15">
+          <ellipse cx="0" cy="0" rx="17" ry="10" fill="url(#gl-gold)" opacity="1"/>
+          <use href="#spark" transform="translate(0 0) scale(0.8)"/>
+        </g>
+      </g>
+    </g>
+    <!-- Default -->
+    <g id="scene-default">
+      <use href="#skyline"/>
+      <use href="#peaks"/>
+      <use href="#forest"/>
+      <g class="cue" style="--take: fireflies" opacity="0.4">
+        <path fill="white" d="M219 27l3-3v3ZM183 28l1-1v1ZM180 91l1-1v1ZM255 63l2-2v2ZM267 80l3-3v3ZM250 72l1-1v1ZM176 31l1-1v1ZM249 32l3-3v3ZM294 64l1-1v1ZM265 86l3-3v3ZM219 57l1-1v1ZM218 34l1-1v1ZM295 62l3-3v3ZM271 39l1-1v1ZM265 51l1-1v1ZM255 59l1-1v1ZM281 70l1-1v1ZM266 33l3-3v3ZM278 38l1-1v1ZM187 24l3-3v3Z"/>
+      </g>
+    </g>
+  </defs>
+</svg>

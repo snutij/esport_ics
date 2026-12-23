@@ -1,0 +1,365 @@
+/* Only live, expanded SVG actors are targeted, never the definitions or static <use>.
+   Each parent sets the pivot in local coordinates. Keep one shared duration so
+   the entire shot can return to its still illustration at animationend. */
+.motion .scene .cue {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  animation: var(--take) 2.4s ease-in-out 1;
+}
+
+/* League of Legends • shrine activation */
+@keyframes nexus-rise {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+  32% { transform: translate(0px, -10px) rotate(0deg) scale(1.07); }
+  50% { transform: translate(0px, -8px) rotate(-5deg) scale(1.12); }
+  68% { transform: translate(0px, -3px) rotate(3deg) scale(1); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+}
+@keyframes nexus-wave {
+  0% { transform: translate(0px, 13px) scale(0.3); opacity: 0; }
+  25% { transform: translate(0px, 3px) scale(0.74); opacity: 0.8; }
+  53% { transform: translate(0px, -8px) scale(1.35); opacity: 1; }
+  83% { transform: translate(0px, -30px) scale(1.8); opacity: 0; }
+  100% { transform: translate(0px, -31px) scale(1.8); opacity: 0; }
+}
+@keyframes fireflies {
+  0% { transform: translate(0px, 0px); opacity: 0.4; }
+  45% { transform: translate(4px, -19px); opacity: 1; }
+  80% { transform: translate(0px, -38px); opacity: 0; }
+  93% { transform: translate(0px, 0px); opacity: 0; }
+  100% { transform: translate(0px, 0px); opacity: 0.4; }
+}
+
+/* Counter-Strike 2 • smoke at A */
+@keyframes smoke-arc {
+  0% { transform: translate(-69px, -28px) rotate(-100deg); opacity: 0; }
+  12% { transform: translate(-52px, -42px) rotate(-35deg); opacity: 1; }
+  24% { transform: translate(-29px, -47px) rotate(55deg); opacity: 1; }
+  44% { transform: translate(4px, 11px) rotate(223deg); opacity: 1; }
+  49% { transform: translate(11px, 4px) rotate(250deg); opacity: 1; }
+  58% { transform: translate(18px, 19px) rotate(324deg); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+}
+@keyframes smoke-bloom {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(0.1); opacity: 0; }
+  46% { transform: translate(0px, 10px) rotate(0deg) scale(0.1); opacity: 0; }
+  61% { transform: translate(1px, -1px) rotate(-5deg) scale(0.91); opacity: 0.99; }
+  74% { transform: translate(7px, -5px) rotate(2deg) scale(1.16); opacity: 0.96; }
+  100% { transform: translate(20px, -30px) rotate(4deg) scale(1.4); opacity: 0; }
+}
+
+/* Mobile Legends • winged crown */
+@keyframes wing-west {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  22% { transform: translate(0px, -4px) rotate(16deg); }
+  39% { transform: translate(0px, 3px) rotate(-20deg); }
+  52% { transform: translate(0px, -5px) rotate(15deg); }
+  72% { transform: translate(0px, 1px) rotate(-6deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+@keyframes wing-east {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  22% { transform: translate(0px, -4px) rotate(-16deg); }
+  39% { transform: translate(0px, 3px) rotate(20deg); }
+  52% { transform: translate(0px, -5px) rotate(-15deg); }
+  72% { transform: translate(0px, 1px) rotate(6deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+@keyframes sky-crown {
+  0% { transform: translate(0px, 0px) scale(1); }
+  25% { transform: translate(0px, -6px) scale(1.08); }
+  39% { transform: translate(0px, 3px) scale(0.96); }
+  61% { transform: translate(0px, -7px) scale(1.1); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+/* Valorant • pulse train */
+@keyframes echo-0 {
+  0% { transform: scale(0.2); opacity: 0; }
+  12% { transform: scale(0.22); opacity: 0; }
+  20% { transform: scale(0.73); opacity: 1; }
+  46% { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+@keyframes echo-1 {
+  0% { transform: scale(0.2); opacity: 0; }
+  33% { transform: scale(0.22); opacity: 0; }
+  41% { transform: scale(0.73); opacity: 1; }
+  67% { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+@keyframes echo-2 {
+  0% { transform: scale(0.2); opacity: 0; }
+  54% { transform: scale(0.22); opacity: 0; }
+  62% { transform: scale(0.73); opacity: 1; }
+  88% { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+@keyframes charge {
+  0% { transform: scale(0.5); opacity: 0.6; }
+  19% { transform: scale(1); opacity: 1; }
+  30% { transform: scale(0.5); opacity: 1; }
+  40% { transform: scale(1.2); opacity: 1; }
+  51% { transform: scale(0.5); opacity: 1; }
+  62% { transform: scale(1.5); opacity: 1; }
+  100% { transform: scale(0.5); opacity: 0.6; }
+}
+
+/* Dota 2 • eruption */
+@keyframes lava-fountain {
+  0% { transform: translate(0px, 0px) scale(0.3); opacity: 0.4; }
+  20% { transform: translate(0px, 0px) scale(0.6); opacity: 1; }
+  38% { transform: translate(0px, 3px) scale(1.2); opacity: 1; }
+  62% { transform: translate(0px, 0px) scale(0.83); opacity: 1; }
+  100% { transform: translate(0px, 0px) scale(0.3); opacity: 0.4; }
+}
+@keyframes cinders {
+  0% { transform: translate(0px, 0px); opacity: 0.2; }
+  36% { transform: translate(4px, -26px); opacity: 1; }
+  68% { transform: translate(-3px, -59px); opacity: 0.9; }
+  92% { transform: translate(5px, -96px); opacity: 0; }
+  100% { transform: translate(0px, 0px); opacity: 0; }
+}
+
+/* PUBG • supply drop */
+@keyframes drop-wing {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  25% { transform: translate(5px, 11px) rotate(-6deg); }
+  64% { transform: translate(-7px, 26px) rotate(5deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+@keyframes airdrop {
+  0% { transform: translate(0px, 0px) rotate(-6deg); opacity: 1; }
+  19% { transform: translate(7px, 8px) rotate(5deg); opacity: 1; }
+  46% { transform: translate(-6px, 19px) rotate(-10deg); opacity: 1; }
+  76% { transform: translate(1px, 36px) rotate(2deg); opacity: 0.95; }
+  87% { transform: translate(3px, 40px) rotate(0deg); opacity: 0; }
+  88% { transform: translate(0px, -21px) rotate(-4deg); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(-6deg); opacity: 1; }
+}
+
+/* Rainbow Six Siege • window breach */
+@keyframes rappel {
+  0% { transform: translate(0px, 0px) rotate(-4deg); }
+  18% { transform: translate(-6px, -18px) rotate(7deg); }
+  42% { transform: translate(6px, 0px) rotate(-8deg); }
+  50% { transform: translate(-5px, 3px) rotate(4deg); }
+  75% { transform: translate(-10px, 11px) rotate(7deg); }
+  100% { transform: translate(0px, 0px) rotate(-4deg); }
+}
+@keyframes breach {
+  0% { transform: scale(0.1); opacity: 0; }
+  34% { transform: scale(0.2); opacity: 0; }
+  44% { transform: scale(0.95); opacity: 1; }
+  62% { transform: scale(1.4); opacity: 0; }
+  100% { transform: scale(1); opacity: 0; }
+}
+@keyframes splinters {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(0.61); opacity: 0.5; }
+  32% { transform: translate(0px, 0px) rotate(0deg) scale(0.3); opacity: 0.35; }
+  48% { transform: translate(-6px, 2px) rotate(18deg) scale(1.2); opacity: 1; }
+  73% { transform: translate(-18px, 22px) rotate(79deg) scale(2); opacity: 0; }
+  86% { transform: translate(0px, 0px) rotate(0deg) scale(0.3); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(0.61); opacity: 0.5; }
+}
+
+/* King of Glory • pearl chase */
+@keyframes gold-serpent {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+  22% { transform: translate(6px, -12px) rotate(6deg) scale(1); }
+  52% { transform: translate(-4px, -16px) rotate(-8deg) scale(1.09); }
+  78% { transform: translate(-11px, -3px) rotate(-4deg) scale(1); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+}
+@keyframes pearl {
+  0% { transform: translate(0px, 0px); }
+  20% { transform: translate(5px, -12px); }
+  48% { transform: translate(-13px, -19px); }
+  80% { transform: translate(-15px, -3px); }
+  100% { transform: translate(0px, 0px); }
+}
+
+/* Overwatch 2 • payload escort */
+@keyframes escort {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  18% { transform: translate(-8px, 0px) rotate(-3deg); }
+  48% { transform: translate(16px, -11px) rotate(3deg); }
+  73% { transform: translate(26px, -9px) rotate(2deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+@keyframes gate {
+  0% { transform: translate(0px, 0px) scale(1); }
+  35% { transform: translate(2px, 0px) scale(1.18); }
+  76% { transform: translate(9px, -1px) scale(0.95); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+/* Call of Duty • night patrol */
+@keyframes air-support {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  48% { transform: translate(-45px, -13px) rotate(-6deg); }
+  76% { transform: translate(-67px, -4px) rotate(2deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+@keyframes sight-line {
+  0% { transform: rotate(0deg); }
+  28% { transform: rotate(-29deg); }
+  68% { transform: rotate(12deg); }
+  100% { transform: rotate(0deg); }
+}
+@keyframes night-scan {
+  0% { transform: translate(0px, 0px) scale(0.8); opacity: 0.7; }
+  28% { transform: translate(0px, -20px) scale(1); opacity: 0.32; }
+  62% { transform: translate(0px, 56px) scale(1.4); opacity: 0.38; }
+  78% { transform: translate(0px, 58px) scale(1); opacity: 0; }
+  100% { transform: translate(0px, 0px) scale(0.8); opacity: 0.7; }
+}
+
+/* Rocket League • aerial strike */
+@keyframes boost-flip {
+  0% { transform: translate(0px, 0px) rotate(-24deg) scale(1); }
+  14% { transform: translate(-18px, 11px) rotate(-12deg) scale(0.91); }
+  34% { transform: translate(6px, -8px) rotate(-47deg) scale(1.03); }
+  55% { transform: translate(15px, -22px) rotate(-208deg) scale(1); }
+  76% { transform: translate(27px, 3px) rotate(-355deg) scale(0.94); }
+  100% { transform: translate(0px, 0px) rotate(-384deg) scale(1); }
+}
+@keyframes boost-hit {
+  0% { transform: scale(0.15); opacity: 0; }
+  28% { transform: scale(0.2); opacity: 0; }
+  36% { transform: scale(1); opacity: 1; }
+  57% { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 0; }
+}
+@keyframes boost-orb {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  32% { transform: translate(-4px, 4px) rotate(22deg) scale(1); opacity: 1; }
+  51% { transform: translate(38px, -8px) rotate(149deg) scale(0.87); opacity: 1; }
+  66% { transform: translate(72px, -6px) rotate(240deg) scale(0.6); opacity: 0; }
+  70% { transform: translate(-14px, -50px) rotate(285deg) scale(0.75); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(360deg) scale(1); opacity: 1; }
+}
+
+/* EA Sports FC • bending shot */
+@keyframes dive {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  22% { transform: translate(1px, 0px) rotate(0deg); }
+  50% { transform: translate(-24px, -10px) rotate(-54deg); }
+  67% { transform: translate(-28px, 7px) rotate(-80deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+@keyframes net-snap {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 0; }
+  39% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 0; }
+  51% { transform: translate(4px, 0px) rotate(8deg) scale(1.2); opacity: 0.91; }
+  79% { transform: translate(1px, 4px) rotate(0deg) scale(0.75); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 0; }
+}
+@keyframes bend {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  12% { transform: translate(-14px, 9px) rotate(-16deg) scale(1.07); opacity: 1; }
+  45% { transform: translate(60px, -41px) rotate(214deg) scale(0.36); opacity: 1; }
+  58% { transform: translate(65px, -36px) rotate(238deg) scale(0.36); opacity: 1; }
+  71% { transform: translate(61px, -9px) rotate(275deg) scale(0.38); opacity: 0; }
+  72% { transform: translate(-49px, 13px) rotate(280deg) scale(1); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(360deg) scale(1); opacity: 1; }
+}
+@keyframes cheer {
+  0% { transform: translate(0px, 0px); opacity: 0; }
+  37% { transform: translate(0px, -28px); opacity: 0; }
+  54% { transform: translate(4px, -9px); opacity: 1; }
+  84% { transform: translate(12px, 27px); opacity: 0.82; }
+  100% { transform: translate(18px, 47px); opacity: 0; }
+}
+
+/* StarCraft 2 • jump to orbit */
+@keyframes jump {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  27% { transform: translate(-9px, 2px) rotate(-4deg) scale(1); opacity: 1; }
+  44% { transform: translate(7px, -3px) rotate(0deg) scale(1.02); opacity: 1; }
+  60% { transform: translate(151px, -36px) rotate(2deg) scale(0.9); opacity: 0; }
+  61% { transform: translate(-145px, 32px) rotate(1deg) scale(0.68); opacity: 0; }
+  84% { transform: translate(-16px, 5px) rotate(0deg) scale(0.95); opacity: 1; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+}
+@keyframes warp {
+  0% { transform: translate(0px, 0px) scale(1); opacity: 0; }
+  36% { transform: translate(0px, 0px) scale(0.3); opacity: 0; }
+  49% { transform: translate(0px, 0px) scale(1); opacity: 1; }
+  68% { transform: translate(45px, -12px) scale(1.72); opacity: 0; }
+  100% { transform: translate(0px, 0px) scale(1); opacity: 0; }
+}
+
+/* StarCraft: Brood War • swarm launch */
+@keyframes incubate {
+  0% { transform: scale(1); }
+  21% { transform: scale(1.1); }
+  32% { transform: scale(0.91); }
+  50% { transform: scale(1.17); }
+  66% { transform: scale(0.91); }
+  83% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+@keyframes swarm-0 {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  20% { transform: translate(4px, -3px) rotate(6deg) scale(1); opacity: 1; }
+  48% { transform: translate(24px, -22px) rotate(-15deg) scale(1.2); opacity: 1; }
+  67% { transform: translate(64px, -58px) rotate(0deg) scale(1.6); opacity: 0; }
+  74% { transform: translate(-15px, 20px) rotate(18deg) scale(0.45); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+}
+@keyframes swarm-1 {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  20% { transform: translate(4px, -3px) rotate(6deg) scale(1); opacity: 1; }
+  52% { transform: translate(24px, -22px) rotate(-15deg) scale(1.2); opacity: 1; }
+  70% { transform: translate(64px, -58px) rotate(0deg) scale(1.6); opacity: 0; }
+  77% { transform: translate(-15px, 20px) rotate(18deg) scale(0.45); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+}
+@keyframes swarm-2 {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  20% { transform: translate(4px, -3px) rotate(6deg) scale(1); opacity: 1; }
+  56% { transform: translate(24px, -22px) rotate(-15deg) scale(1.2); opacity: 1; }
+  73% { transform: translate(64px, -58px) rotate(0deg) scale(1.6); opacity: 0; }
+  80% { transform: translate(-15px, 20px) rotate(18deg) scale(0.45); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+}
+@keyframes swarm-3 {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  20% { transform: translate(4px, -3px) rotate(6deg) scale(1); opacity: 1; }
+  60% { transform: translate(24px, -22px) rotate(-15deg) scale(1.2); opacity: 1; }
+  76% { transform: translate(64px, -58px) rotate(0deg) scale(1.6); opacity: 0; }
+  83% { transform: translate(-15px, 20px) rotate(18deg) scale(0.45); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+}
+@keyframes swarm-4 {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+  20% { transform: translate(4px, -3px) rotate(6deg) scale(1); opacity: 1; }
+  64% { transform: translate(24px, -22px) rotate(-15deg) scale(1.2); opacity: 1; }
+  79% { transform: translate(64px, -58px) rotate(0deg) scale(1.6); opacity: 0; }
+  86% { transform: translate(-15px, 20px) rotate(18deg) scale(0.45); opacity: 0; }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+}
+
+/* Wild Rift • three-lane dash */
+@keyframes isometric {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+  26% { transform: translate(0px, -7px) rotate(-4deg) scale(1); }
+  55% { transform: translate(0px, -11px) rotate(6deg) scale(1.04); }
+  82% { transform: translate(0px, -3px) rotate(-1deg) scale(1); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+}
+@keyframes current {
+  0% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+  23% { transform: translate(-4px, -5px) rotate(-19deg) scale(1); }
+  50% { transform: translate(0px, -9px) rotate(38deg) scale(1.05); }
+  76% { transform: translate(0px, -3px) rotate(7deg) scale(1); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1); }
+}
+@keyframes lane-dash {
+  0% { transform: translate(-47px, 12px) scale(0.5); opacity: 0.15; }
+  45% { transform: translate(1px, -5px) scale(1.1); opacity: 1; }
+  70% { transform: translate(50px, -14px) scale(1.36); opacity: 1; }
+  84% { transform: translate(50px, -14px) scale(1.7); opacity: 0; }
+  100% { transform: translate(-47px, 12px) scale(0.5); opacity: 0.15; }
+}

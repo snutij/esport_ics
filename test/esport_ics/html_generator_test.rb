@@ -269,6 +269,38 @@ module EsportIcs
       end
     end
 
+    def test_game_scenes_cover_every_configured_game
+      html = generate_html_with_mock_ics
+      scenes = html.scan(/id="scene-([a-z0-9_]+)"/).flatten
+
+      assert_equal((HtmlGenerator::GAME_ORDER + ["default"]).sort, scenes.sort)
+      assert_includes(html, 'href="#scene-default"')
+    end
+
+    def test_scene_animation_names_match_the_inlined_keyframes
+      html = generate_html_with_mock_ics
+      cues = html.scan(/--take: ([a-z0-9-]+)/).flatten.uniq
+      frames = html.scan(/@keyframes ([a-z0-9-]+)/).flatten
+
+      refute_empty(cues)
+      assert_empty(cues - frames)
+    end
+
+    def test_calendar_links_work_without_javascript_and_escape_path_segments
+      Dir.mktmpdir do |tmpdir|
+        FileUtils.mkdir_p("#{tmpdir}/new&game")
+        File.write("#{tmpdir}/new&game/team-a&b.ics", "")
+
+        stub_const(@generator, :ICS_DIR, tmpdir) do
+          html = @generator.build!.send(:generate_html)
+
+          assert_includes(html, 'data-game="new&amp;game"')
+          assert_includes(html, "Team A&amp;b")
+          assert_includes(html, "href=\"#{HtmlGenerator::GITHUB_RAW_URL}/new%26game/team-a%26b.ics\"")
+        end
+      end
+    end
+
     private
 
     def generate_html_with_mock_ics

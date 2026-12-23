@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 100" aria-hidden="true" class="wordmark">
+  <defs>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".48" stop-color="#f6f8ff"/><stop offset="1" stop-color="#c2cff3"/>
+    </linearGradient>
+    <linearGradient id="ion" gradientUnits="userSpaceOnUse" x1="480" y1="0" x2="641" y2="131">
+      <stop stop-color="#58fff5"/><stop offset=".38" stop-color="#38caff"/><stop offset=".7" stop-color="#878bff"/><stop offset="1" stop-color="#cb81ff"/>
+    </linearGradient>
+    <g id="letters" transform="translate(16 0) skewX(-9)" fill-rule="evenodd">
+      <path d="M16 0H64V22H22V39H56V61H22V78H64V100H0V16Z"/>
+      <path transform="translate(74)" d="M14 0H68V22H24V39H54L68 53V86L54 100H0V78H44V61H14L0 47V14Z"/>
+      <path transform="translate(152)" d="M0 16L16 0H52L66 14V56L52 70H22V100H0ZM22 22V48H44V22Z"/>
+      <path transform="translate(228)" d="M16 0H54L70 16V84L54 100H16L0 84V16ZM22 22V78H48V22Z"/>
+      <path transform="translate(308)" d="M0 16L16 0H52L66 14V48L55 59L68 100H45L34 64H22V100H0ZM22 22V42H44V22Z"/>
+      <path transform="translate(386)" d="M0 0H66V22H44V100H22V22H0Z"/>
+      <path fill="url(#ion)" d="M482 0H504V100H482ZM530 0H578V22H536V78H578V100H530L514 84V16ZM602 0H656V22H612V39H642L656 53V86L642 100H588V78H632V61H602L588 47V14Z"/>
+    </g>
+    <clipPath id="flash"><path d="M-140 0H-40L-100 100H-200Z" class="shine"/></clipPath>
+  </defs>
+  <use href="#letters" fill="url(#chrome)"/>
+  <use href="#letters" fill="white" clip-path="url(#flash)" style="mix-blend-mode:screen"/>
+</svg>

@@ -136,6 +136,7 @@ GEM
 PLATFORMS
   arm64-darwin-23
   arm64-darwin-24
+  arm64-darwin-25
   x86_64-linux
 
 DEPENDENCIES
@@ -156,4 +157,4 @@ DEPENDENCIES
   webmock
 
 BUNDLED WITH
-   4.0
+  4.0.0
