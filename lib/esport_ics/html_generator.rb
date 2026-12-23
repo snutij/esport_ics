@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require "erb"
+
 module EsportIcs
   class HtmlGenerator
     ICS_DIR = "ics"
@@ -29,7 +31,7 @@ module EsportIcs
       "call_of_duty_mw" => { name: "Call of Duty", accent: "#f6a800" },
       "counter_strike" => { name: "Counter-Strike 2", accent: "#de9b35" },
       "dota_2" => { name: "Dota 2", accent: "#e8503b" },
-      "ea_sports_fc" => { name: "EA Sports FC", accent: "#163b1e" },
+      "ea_sports_fc" => { name: "EA Sports FC", accent: "#27d894" },
       "king_of_glory" => { name: "King of Glory", accent: "#e6a817" },
       "league_of_legends" => { name: "League of Legends", accent: "#c9aa71" },
       "league_of_legends_wildrift" => { name: "LoL Wild Rift", accent: "#1ca5b8" },
@@ -60,6 +62,7 @@ module EsportIcs
     private
 
     def scan_ics_directory
+      @games.clear
       Dir.glob("#{ICS_DIR}/*").each do |game_dir|
         next unless File.directory?(game_dir)
 
@@ -85,7 +88,7 @@ module EsportIcs
           <meta name="description" content="Free ICS calendar subscriptions for esports teams. Track schedules for League of Legends, Counter-Strike, Valorant, Dota 2 and more in Google Calendar, Apple Calendar or Outlook.">
           <link rel="canonical" href="https://esport-ics.pages.dev/">
           <meta name="robots" content="index, follow">
-          <meta name="theme-color" content="#06080c">
+          <meta name="theme-color" content="#080b17">
           <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2306080c'/><rect x='4' y='8' width='24' height='20' rx='3' fill='none' stroke='%2300e5ff' stroke-width='2'/><rect x='4' y='8' width='24' height='6' rx='3' fill='%2300e5ff'/><rect x='9' y='3' width='2' height='8' rx='1' fill='%2300e5ff'/><rect x='21' y='3' width='2' height='8' rx='1' fill='%2300e5ff'/><polygon points='16,17 17.5,20 21,20.5 18.5,23 19,26.5 16,25 13,26.5 13.5,23 11,20.5 14.5,20' fill='%2300e5ff'/></svg>">
           <link rel="preconnect" href="https://fonts.googleapis.com" fetchpriority="high">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,29 +114,34 @@ module EsportIcs
             "description": "Free ICS calendar subscriptions for esports teams."
           }
           </script>
-          #{generate_styles}
+          <style>#{web_asset("arena.css")}</style>
         </head>
         <body>
-          #{generate_svg_symbols}
           <a href="#main" class="skip-link">Skip to content</a>
-          <div class="container">
-            #{generate_header}
-            #{generate_tutorial}
-            <main id="main">
+          #{generate_svg_symbols}
+          #{web_asset("scenes.svg")}
+          #{generate_header}
+          <main class="wrap" id="main">
             #{generate_search}
-            #{generate_games}
-            </main>
-            #{generate_footer}
-          </div>
-          #{generate_scripts}
+            <div id="games">
+              #{generate_games}
+            </div>
+          </main>
+          #{generate_footer}
+          <script>#{web_asset("directory.js")}</script>
         </body>
         </html>
       HTML
     end
 
+    # Inline local assets at build time. Pages still only needs index.html.
+    def web_asset(filename)
+      File.read(File.join(__dir__, "web", filename), encoding: "UTF-8")
+    end
+
     def generate_svg_symbols
       <<~HTML
-        <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
           <symbol id="icon-copy" viewBox="0 0 16 16">
             <path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"/>
             <path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"/>
@@ -144,646 +152,111 @@ module EsportIcs
           <symbol id="icon-github" viewBox="0 0 16 16">
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
           </symbol>
+          <symbol id="icon-book" viewBox="0 0 24 24">
+            <path d="M12 6Q8 3 2 5V19Q8 17 12 20Q16 17 22 19V5Q16 3 12 6V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </symbol>
+          <symbol id="icon-star" viewBox="0 0 24 24">
+            <path d="M12 2 15 9 22 9 16.6 14 18.3 21 12 17 5.7 21 7.4 14 2 9 9 9Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </symbol>
+          <symbol id="icon-search" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16L22 22"/>
+            </g>
+          </symbol>
         </svg>
       HTML
     end
 
-    def generate_styles
-      <<~CSS
-        <style>
-          * { box-sizing: border-box; margin: 0; padding: 0; }
-
-          :root {
-            --bg-deep: #06080c;
-            --bg-mid: #0a0e14;
-            --bg-surface: #111820;
-            --bg-elevated: #161d28;
-            --border: rgba(255, 255, 255, 0.06);
-            --border-hover: rgba(255, 255, 255, 0.12);
-            --text: #e0e6ed;
-            --text-muted: #6b7a8d;
-            --cyan: #00e5ff;
-            --success: #3fb950;
-          }
-
-          body {
-            font-family: 'Exo 2', 'Segoe UI', system-ui, sans-serif;
-            background: var(--bg-deep);
-            color: var(--text);
-            line-height: 1.6;
-            min-height: 100vh;
-            position: relative;
-          }
-
-          body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background:
-              linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
-            background-size: 60px 60px;
-            pointer-events: none;
-            z-index: 0;
-          }
-
-          .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 2rem 1rem;
-            position: relative;
-            z-index: 1;
-          }
-
-          /* --- Typography --- */
-          h1, h2, .game-title h2 {
-            font-family: 'Rajdhani', 'Segoe UI', sans-serif;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-          }
-
-          /* --- Header --- */
-          header {
-            text-align: center;
-            margin-bottom: 2.5rem;
-            padding-bottom: 2.5rem;
-            border-bottom: 1px solid var(--border);
-            position: relative;
-          }
-
-          .header-title-wrap {
-            display: inline-block;
-            position: relative;
-            padding-bottom: 0.5rem;
-            margin-bottom: 0.5rem;
-          }
-
-          .header-title-wrap::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: repeating-linear-gradient(
-              0deg,
-              transparent,
-              transparent 2px,
-              rgba(255,255,255,0.02) 2px,
-              rgba(255,255,255,0.02) 4px
-            );
-            pointer-events: none;
-          }
-
-          .header-title-wrap::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            height: 2px;
-            background: var(--cyan);
-            box-shadow: 0 0 12px var(--cyan), 0 0 30px rgba(0,229,255,0.3);
-            animation: neon-line 0.8s ease-out forwards;
-            width: 0;
-          }
-
-          @keyframes neon-line {
-            to { width: 100%; }
-          }
-
-          .github-link {
-            position: absolute;
-            top: 0;
-            right: 0;
-            color: var(--text-muted);
-            transition: color 0.2s, filter 0.2s;
-          }
-
-          .github-link:hover {
-            color: var(--text);
-            filter: drop-shadow(0 0 4px rgba(255,255,255,0.3));
-          }
-
-          h1 {
-            font-size: 2.8rem;
-            font-weight: 700;
-            background: linear-gradient(135deg, #00e5ff, #a371f7);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            margin-bottom: 0;
-          }
-
-          .subtitle {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            font-weight: 400;
-            letter-spacing: 0.03em;
-          }
-
-          /* --- Search --- */
-          .search-container {
-            margin-bottom: 2rem;
-            display: flex;
-            gap: 0.75rem;
-            align-items: center;
-            flex-wrap: wrap;
-          }
-
-          .search-input {
-            flex: 1;
-            max-width: 420px;
-            padding: 0.75rem 1.1rem;
-            font-family: 'Exo 2', sans-serif;
-            font-size: 0.95rem;
-            background: var(--bg-surface);
-            border: 1px solid var(--border);
-            color: var(--text);
-            outline: none;
-            transition: border-color 0.2s, box-shadow 0.2s;
-          }
-
-          .search-input:focus {
-            border-color: var(--cyan);
-            box-shadow: 0 0 0 2px rgba(0, 229, 255, 0.15), 0 0 20px rgba(0, 229, 255, 0.1);
-          }
-
-          .search-input::placeholder {
-            color: var(--text-muted);
-          }
-
-          .toggle-all-btn {
-            padding: 0.75rem 1.1rem;
-            font-family: 'Exo 2', sans-serif;
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            background: var(--bg-surface);
-            border: 1px solid var(--border);
-            color: var(--text);
-            cursor: pointer;
-            transition: all 0.2s;
-            white-space: nowrap;
-          }
-
-          .toggle-all-btn:hover {
-            border-color: var(--cyan);
-            background: var(--bg-elevated);
-            box-shadow: 0 0 12px rgba(0, 229, 255, 0.1);
-          }
-
-          .toggle-all-btn:focus-visible {
-            outline: 2px solid var(--cyan);
-            outline-offset: -2px;
-            border-color: var(--cyan);
-            background: var(--bg-elevated);
-          }
-
-          /* --- Game Sections --- */
-          .game-section {
-            margin-bottom: 1.25rem;
-            border: 1px solid var(--border);
-            border-left: 4px solid var(--accent, var(--cyan));
-            overflow: hidden;
-            background: var(--bg-mid);
-          }
-
-          .game-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 1rem 1.25rem;
-            cursor: pointer;
-            user-select: none;
-            transition: background 0.2s;
-            position: relative;
-            width: 100%;
-            border: none;
-            background: none;
-            color: inherit;
-            font: inherit;
-            text-align: left;
-          }
-
-          .game-header::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 0;
-            background: linear-gradient(90deg, rgba(var(--accent-rgb, 0,229,255), 0.08), transparent);
-            transition: width 0.3s;
-          }
-
-          .game-header:hover {
-            background: var(--bg-surface);
-          }
-
-          .game-header:hover::before {
-            width: 100%;
-          }
-
-          .game-header:focus-visible {
-            outline: 2px solid var(--cyan);
-            outline-offset: -2px;
-            background: var(--bg-surface);
-          }
-
-          .game-title {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            font-size: 1.25rem;
-            font-weight: 700;
-          }
-
-          .accent-bar {
-            width: 4px;
-            height: 24px;
-            background: var(--accent, var(--cyan));
-            box-shadow: 0 0 8px var(--accent, var(--cyan));
-          }
-
-          .game-title h2 {
-            font-size: 1.2rem;
-            font-weight: 700;
-            margin: 0;
-          }
-
-          .game-count {
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: #8494a7;
-            padding: 0.2rem 0.6rem;
-            background: var(--bg-surface);
-            border: 1px solid var(--border);
-
-          }
-
-          .toggle-icon {
-            color: var(--text-muted);
-            transition: transform 0.3s ease;
-          }
-
-          .game-section.collapsed .toggle-icon {
-            transform: rotate(-90deg);
-          }
-
-          .game-section.collapsed .teams-grid {
-            display: none;
-          }
-
-          .teams-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: 0.5rem;
-            padding: 0 1rem 1rem;
-            list-style: none;
-            content-visibility: auto;
-            contain-intrinsic-size: auto 500px;
-          }
-
-          /* --- Team Cards --- */
-          .team-card {
-            padding: 0.65rem 0.9rem;
-            background: var(--bg-deep);
-            border: 1px solid var(--border);
-            border-left: 3px solid var(--accent, var(--cyan));
-            cursor: pointer;
-            transition: all 0.2s;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.5rem;
-
-            opacity: 0;
-            transform: translateY(10px);
-          }
-
-          .team-card.animate-in {
-            animation: card-appear 0.15s ease forwards;
-          }
-
-          @keyframes card-appear {
-            to {
-              opacity: 1;
-              transform: translateY(0);
-            }
-          }
-
-          .team-card:hover {
-            border-color: var(--accent, var(--cyan));
-            background: var(--bg-surface);
-            box-shadow: 0 0 16px -4px var(--accent, var(--cyan)), inset 0 0 20px -12px var(--accent, var(--cyan));
-          }
-
-          .team-card:focus-visible {
-            outline: 2px solid var(--accent, var(--cyan));
-            outline-offset: -2px;
-            background: var(--bg-surface);
-            box-shadow: 0 0 16px -4px var(--accent, var(--cyan)), inset 0 0 20px -12px var(--accent, var(--cyan));
-          }
-
-          .team-card:focus-visible .copy-icon {
-            opacity: 1;
-          }
-
-          .team-card.copied {
-            border-color: var(--success);
-            background: rgba(63, 185, 80, 0.08);
-            box-shadow: 0 0 16px -4px var(--success);
-          }
-
-          .team-name {
-            font-size: 0.875rem;
-            font-weight: 600;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-          }
-
-          .copy-icon {
-            flex-shrink: 0;
-            color: var(--text-muted);
-            opacity: 0;
-            transition: opacity 0.2s;
-          }
-
-          .team-card:hover .copy-icon {
-            opacity: 1;
-          }
-
-          .team-card.copied .copy-icon {
-            color: var(--success);
-            opacity: 1;
-          }
-
-          .hidden {
-            display: none !important;
-          }
-
-          .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-          }
-
-          .skip-link {
-            position: absolute;
-            top: -100%;
-            left: 0;
-            background: var(--cyan);
-            color: var(--bg-deep);
-            padding: 0.5rem 1rem;
-            font-weight: 600;
-            z-index: 1001;
-            text-decoration: none;
-          }
-
-          .skip-link:focus {
-            top: 0;
-          }
-
-          /* --- Footer --- */
-          footer {
-            text-align: center;
-            margin-top: 3rem;
-            padding-top: 2rem;
-            border-top: 1px solid var(--border);
-            color: var(--text-muted);
-            font-size: 0.85rem;
-          }
-
-          footer a {
-            color: var(--cyan);
-            text-decoration: none;
-            transition: text-shadow 0.2s;
-          }
-
-          footer a:hover {
-            text-decoration: underline;
-            text-shadow: 0 0 8px rgba(0, 229, 255, 0.4);
-          }
-
-          /* --- Toast --- */
-          .toast {
-            position: fixed;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--success);
-            color: var(--bg-deep);
-            padding: 0.75rem 1.5rem;
-            font-family: 'Exo 2', sans-serif;
-            font-weight: 600;
-            opacity: 0;
-            transition: all 0.3s;
-            z-index: 1000;
-
-          }
-
-          .toast.show {
-            transform: translateX(-50%) translateY(0);
-            opacity: 1;
-          }
-
-          /* --- Tutorial --- */
-          .tutorial {
-            margin-bottom: 2rem;
-            border: 1px solid var(--border);
-            border-left: 4px solid var(--cyan);
-            background: var(--bg-mid);
-            overflow: hidden;
-          }
-
-          .tutorial-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 1rem 1.25rem;
-            cursor: pointer;
-            user-select: none;
-            transition: background 0.2s;
-            width: 100%;
-            border: none;
-            background: none;
-            color: inherit;
-            font: inherit;
-            text-align: left;
-          }
-
-          .tutorial-header:hover {
-            background: var(--bg-surface);
-          }
-
-          .tutorial-header:focus-visible {
-            outline: 2px solid var(--cyan);
-            outline-offset: -2px;
-            background: var(--bg-surface);
-          }
-
-          .tutorial-title {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-family: 'Rajdhani', sans-serif;
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--cyan);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-          }
-
-          .tutorial.collapsed .tutorial-content {
-            display: none;
-          }
-
-          .tutorial.collapsed .toggle-icon {
-            transform: rotate(-90deg);
-          }
-
-          .tutorial-content {
-            padding: 0 1.25rem 1.25rem;
-          }
-
-          .tutorial-steps {
-            display: grid;
-            gap: 1rem;
-          }
-
-          .tutorial-step {
-            display: flex;
-            gap: 1rem;
-            align-items: flex-start;
-          }
-
-          .step-number {
-            flex-shrink: 0;
-            width: 28px;
-            height: 28px;
-            background: var(--bg-surface);
-            border: 1px solid var(--cyan);
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: 'Rajdhani', sans-serif;
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: var(--cyan);
-          }
-
-          .step-content h3 {
-            font-family: 'Rajdhani', sans-serif;
-            font-size: 1rem;
-            font-weight: 700;
-            margin-bottom: 0.25rem;
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
-          }
-
-          .step-content p {
-            font-size: 0.875rem;
-            color: var(--text-muted);
-          }
-
-          .step-content ul {
-            margin-top: 0.5rem;
-            padding-left: 1.25rem;
-            font-size: 0.875rem;
-            color: var(--text-muted);
-          }
-
-          .step-content li {
-            margin-bottom: 0.25rem;
-          }
-
-          .step-content code {
-            background: var(--bg-deep);
-            padding: 0.125rem 0.375rem;
-            font-size: 0.8rem;
-            color: var(--cyan);
-            border: 1px solid var(--border);
-          }
-
-          .mobile-calendar-instructions { display: none; }
-
-          /* --- Responsive --- */
-          @media (max-width: 640px) {
-            h1 { font-size: 1.85rem; }
-            .teams-grid {
-              grid-template-columns: 1fr;
-            }
-            .desktop-calendar-instructions { display: none; }
-            .mobile-calendar-instructions { display: block; }
-          }
-        </style>
-      CSS
-    end
-
     def generate_header
+      team_count = @games.values.sum(&:size)
       <<~HTML
         <header>
-          <a href="https://github.com/snutij/esport_ics" target="_blank" rel="noopener noreferrer" class="github-link" aria-label="View on GitHub">
-            <svg width="32" height="32" viewBox="0 0 16 16" fill="currentColor"><use href="#icon-github"/></svg>
-          </a>
-          <div class="header-title-wrap">
-            <h1>Esport ICS Calendars</h1>
+          <div class="wrap topbar">
+            <div class="metrics">
+              <span class="sync">Hourly sync</span>
+              <span>#{@games.size} games</span>
+              <span>#{team_count} team calendars</span>
+            </div>
+            #{generate_tutorial}
+            <button class="icon-btn interactive" id="motion" type="button" aria-label="Pause animations" title="Pause animations">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true">
+                <path class="pause" d="M4 3H7V15H4ZM11 3H14V15H11Z"/>
+                <path class="play" d="M4 2L16 9L4 16Z"/>
+              </svg>
+            </button>
+            <a class="icon-btn" href="https://github.com/snutij/esport_ics" aria-label="View on GitHub" title="View on GitHub" target="_blank" rel="noopener noreferrer">
+              <svg width="21" height="21" fill="currentColor" aria-hidden="true"><use href="#icon-github"/></svg>
+            </a>
           </div>
-          <p class="subtitle">Subscribe to your favorite esports team schedules</p>
+          <div class="stage">
+            <div class="wrap hero">
+              <div class="intro">
+                <h1><span class="sr-only">Esport ICS Calendars</span>#{web_asset("wordmark.svg")}</h1>
+                <p class="tagline">Every match. Every team.<br><strong>Right in your calendar.</strong></p>
+                <p class="apps"><span>Google Calendar</span><span>Apple Calendar</span><span>Outlook</span></p>
+              </div>
+              #{web_asset("calendar.svg")}
+            </div>
+          </div>
         </header>
       HTML
     end
 
     def generate_tutorial
       <<~HTML
-        <section class="tutorial collapsed">
-          <button class="tutorial-header" type="button" aria-expanded="false">
-            <span class="tutorial-title">Add a team calendar</span>
-            <svg class="toggle-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#icon-chevron"/></svg>
-          </button>
-          <div class="tutorial-content">
-            <div class="tutorial-steps">
-              <div class="tutorial-step">
-                <div class="step-number">1</div>
-                <div class="step-content">
-                  <h3>Choose a team</h3>
-                  <p>Click or tap a team below to copy its calendar URL.</p>
-                </div>
-              </div>
-              <div class="tutorial-step">
-                <div class="step-number">2</div>
-                <div class="step-content">
-                  <h3>Add to your calendar app</h3>
-                  <ul class="desktop-calendar-instructions">
-                    <li><strong>Google Calendar:</strong> Click <code>+</code> next to "Other calendars" → <code>From URL</code> → Paste</li>
-                    <li><strong>Apple Calendar:</strong> <code>File</code> → <code>New Calendar Subscription</code> → Paste</li>
-                    <li><strong>Outlook:</strong> <code>Add calendar</code> → <code>Subscribe from web</code> → Paste</li>
-                  </ul>
-                  <ul class="mobile-calendar-instructions">
-                    <li><strong>iPhone / iPad:</strong> Open Calendar app → <code>Calendars</code> (bottom) → <code>Add Calendar</code> → <code>Add Subscription Calendar</code> → Paste URL</li>
-                    <li><strong>Android:</strong> Google Calendar app doesn't support ICS subscriptions directly. Open <code>calendar.google.com</code> in your browser → <code>+</code> next to "Other calendars" → <code>From URL</code> → Paste. It syncs to the mobile app automatically.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
+        <details class="tutorial collapsed">
+          <summary>
+            <svg width="18" height="18" aria-hidden="true"><use href="#icon-book"/></svg>
+            Add a team calendar
+            <svg class="chevron" width="14" height="14" fill="currentColor" aria-hidden="true"><use href="#icon-chevron"/></svg>
+          </summary>
+          <div class="guide">
+            <h2>1. Copy the calendar link</h2>
+            <p>Choose a game, then select your team to copy its .ics URL. The star saves a shortcut on this device.</p>
+            <h2>2. Subscribe in your app</h2>
+            <p>Paste the URL into a subscription, rather than importing a file, to get schedule changes.</p>
+            <ul class="desktop-calendar-instructions">
+              <li><strong>Google Calendar:</strong> Other calendars → + → From URL.</li>
+              <li><strong>Apple Calendar:</strong> File → New Calendar Subscription.</li>
+              <li><strong>Outlook:</strong> Add calendar → Subscribe from web.</li>
+            </ul>
+            <ul class="mobile-calendar-instructions">
+              <li><strong>iPhone / iPad:</strong> Calendars → Add Calendar → Add Subscription Calendar.</li>
+              <li><strong>Android:</strong> Add the URL on the Google Calendar website in desktop mode. It syncs to the app.</li>
+            </ul>
           </div>
-        </section>
+        </details>
       HTML
     end
 
     def generate_search
       <<~HTML
-        <div class="search-container" role="search">
-          <label for="search" class="sr-only">Search teams</label>
-          <input type="text" class="search-input" placeholder="Search teams..." id="search">
-          <button class="toggle-all-btn" type="button" id="toggleAll">Expand All</button>
+        <div class="controls interactive">
+          <div class="toolbar" role="search">
+            <div class="field">
+              <svg width="22" height="22" aria-hidden="true"><use href="#icon-search"/></svg>
+              <label for="search" class="sr-only">Search teams or games</label>
+              <input class="search-input" id="search" type="search" placeholder="Search teams or games…" autocomplete="off" spellcheck="false" aria-keyshortcuts="/" aria-controls="games">
+              <kbd aria-hidden="true">/</kbd>
+              <button type="button" class="icon-btn" id="clear" aria-label="Clear search">×</button>
+            </div>
+            <button class="saved" id="saved" type="button" aria-pressed="false" aria-label="Show saved teams" title="Show saved teams">
+              <svg width="19" height="19" aria-hidden="true"><use href="#icon-star"/></svg>
+              <span>Saved</span> <span id="savedCount">0</span>
+            </button>
+          </div>
+          <div class="bar">
+            <button type="button" id="back" hidden>← All games</button>
+            <h2 id="viewTitle">Browse games</h2>
+            <span id="count" role="status"></span>
+            <button type="button" id="toggleAll" aria-controls="games">Expand all</button>
+          </div>
+        </div>
+        <noscript>Choose a game and copy a team’s link to subscribe in your calendar app.</noscript>
+        <div id="empty" hidden>
+          <h2></h2>
+          <p></p>
+          <button type="button" id="reset">Browse all games</button>
         </div>
       HTML
     end
@@ -798,191 +271,42 @@ module EsportIcs
     end
 
     def generate_game_section(game_slug, teams, config)
-      teams_html = teams.map do |team|
-        url = "#{GITHUB_RAW_URL}/#{game_slug}/#{team[:slug]}.ics"
-        <<~HTML
-          <li class="team-card" role="button" tabindex="0" data-url="#{url}" data-name="#{team[:name].downcase}" style="--accent: #{config[:accent]}">
-            <span class="team-name">#{team[:name]}</span>
-            <svg class="copy-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#icon-copy"/></svg>
-          </li>
-        HTML
-      end.join
+      scene = GAME_CONFIG.key?(game_slug) ? game_slug : "default"
+      folder = "#{GITHUB_RAW_URL}/#{ERB::Util.url_encode(game_slug)}"
+      teams_html = teams.map { |team| generate_team(team, folder) }.join
 
       <<~HTML
-        <section class="game-section collapsed" data-game="#{game_slug}" style="--accent: #{config[:accent]}">
-          <button class="game-header" type="button" aria-expanded="false">
-            <div class="game-title">
-              <span class="accent-bar" style="background: #{config[:accent]}; box-shadow: 0 0 8px #{config[:accent]}"></span>
-              <h2 style="color: #{config[:accent]}">#{config[:name]}</h2>
-            </div>
-            <div style="display: flex; align-items: center; gap: 1rem;">
-              <span class="game-count">#{teams.size} teams</span>
-              <svg class="toggle-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-                <path d="M12.78 5.22a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L3.22 6.28a.75.75 0 0 1 1.06-1.06L8 8.94l3.72-3.72a.75.75 0 0 1 1.06 0Z"/>
-              </svg>
-            </div>
-          </button>
-          <ul class="teams-grid">
-            #{teams_html}
-          </ul>
-        </section>
+        <details class="game" data-game="#{ERB::Util.html_escape(game_slug)}" style="--accent: #{config[:accent]}">
+          <summary>
+            <svg class="scene" viewBox="0 0 320 144" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><use href="#scene-#{scene}"/></svg>
+            <span class="game-name">#{ERB::Util.html_escape(config[:name])}</span>
+            <span class="game-count">#{teams.size} #{teams.size == 1 ? "team" : "teams"}</span>
+            <svg class="chevron" width="16" height="16" fill="currentColor" aria-hidden="true"><use href="#icon-chevron"/></svg>
+          </summary>
+          <p class="copy-tip interactive">Select a team to copy its calendar URL.</p>
+          <ul class="teams-grid">#{teams_html}</ul>
+        </details>
+      HTML
+    end
+
+    def generate_team(team, folder)
+      name = ERB::Util.html_escape(team[:name])
+      url = "#{folder}/#{ERB::Util.url_encode(team[:slug])}.ics"
+      <<~HTML
+        <li>
+          <a class="team-card" href="#{url}" aria-label="Copy calendar URL for #{name}" title="Copy calendar URL"><span>#{name}</span><svg width="15" height="15" aria-hidden="true"><use href="#icon-copy"/></svg></a>
+          <button type="button" class="star interactive" aria-label="Save #{name}" aria-pressed="false"><svg width="17" height="17" aria-hidden="true"><use href="#icon-star"/></svg></button>
+        </li>
       HTML
     end
 
     def generate_footer
       <<~HTML
-        <footer>
-          <p>Calendars auto-update every hour</p>
-          <p>Powered by <a href="https://github.com/snutij/esport_ics" target="_blank" rel="noopener noreferrer">esport_ics</a></p>
+        <footer class="wrap">
+          <p>Calendars auto-update every hour. Your app’s refresh time may vary.</p>
+          <p>Match data by <a href="https://pandascore.co/">PandaScore</a> · <a href="https://github.com/snutij/esport_ics">GitHub</a></p>
         </footer>
-        <div class="toast" id="toast">URL copied to clipboard!</div>
-      HTML
-    end
-
-    def generate_scripts
-      <<~HTML
-        <script>
-          function animateCards(section) {
-            const cards = section.querySelectorAll('.team-card');
-            cards.forEach((card, i) => {
-              card.classList.remove('animate-in');
-              card.style.opacity = '0';
-              card.style.transform = 'translateY(10px)';
-              requestAnimationFrame(() => {
-                card.style.animationDelay = (i * 10) + 'ms';
-                card.classList.add('animate-in');
-              });
-            });
-          }
-
-          function toggleSection(header) {
-            const section = header.closest('.game-section');
-            const wasCollapsed = section.classList.contains('collapsed');
-            section.classList.toggle('collapsed');
-            const expanded = !section.classList.contains('collapsed');
-            header.setAttribute('aria-expanded', expanded);
-            if (wasCollapsed) animateCards(section);
-            updateToggleAllButton();
-          }
-
-          function toggleTutorial(header) {
-            const tutorial = header.closest('.tutorial');
-            tutorial.classList.toggle('collapsed');
-            const expanded = !tutorial.classList.contains('collapsed');
-            header.setAttribute('aria-expanded', expanded);
-          }
-
-          function toggleAllSections() {
-            const sections = document.querySelectorAll('.game-section');
-            const allCollapsed = [...sections].every(s => s.classList.contains('collapsed'));
-            sections.forEach((s, idx) => {
-              s.classList.toggle('collapsed', !allCollapsed);
-              const header = s.querySelector('.game-header');
-              if (header) header.setAttribute('aria-expanded', allCollapsed);
-              if (allCollapsed) {
-                setTimeout(() => animateCards(s), idx * 25);
-              }
-            });
-            updateToggleAllButton();
-          }
-
-          function updateToggleAllButton() {
-            const sections = document.querySelectorAll('.game-section');
-            const allCollapsed = [...sections].every(s => s.classList.contains('collapsed'));
-            document.getElementById('toggleAll').textContent = allCollapsed ? 'Expand All' : 'Collapse All';
-          }
-
-          async function copyTeamUrl(card) {
-            const url = card.dataset.url;
-            try {
-              await navigator.clipboard.writeText(url);
-              card.classList.add('copied');
-              showToast();
-              setTimeout(() => card.classList.remove('copied'), 2000);
-            } catch (err) {
-              prompt('Copy this URL:', url);
-            }
-          }
-
-          /* Event delegation — no inline onclick needed */
-          document.addEventListener('click', (e) => {
-            const gameHeader = e.target.closest('.game-header');
-            if (gameHeader) { toggleSection(gameHeader); return; }
-
-            const tutorialHeader = e.target.closest('.tutorial-header');
-            if (tutorialHeader) { toggleTutorial(tutorialHeader); return; }
-
-            const teamCard = e.target.closest('.team-card');
-            if (teamCard) { copyTeamUrl(teamCard); return; }
-
-            if (e.target.closest('#toggleAll')) { toggleAllSections(); return; }
-          });
-
-          document.addEventListener('keydown', (e) => {
-            if (e.key !== 'Enter' && e.key !== ' ') return;
-            const card = e.target.closest('.team-card');
-            if (card) {
-              e.preventDefault();
-              copyTeamUrl(card);
-            }
-          });
-
-          function showToast() {
-            const toast = document.getElementById('toast');
-            toast.classList.add('show');
-            setTimeout(() => toast.classList.remove('show'), 2000);
-          }
-
-          function filterTeams(query) {
-            const sections = document.querySelectorAll('.game-section');
-
-            sections.forEach(section => {
-              const cards = section.querySelectorAll('.team-card');
-              let visibleCount = 0;
-
-              cards.forEach(card => {
-                const name = card.dataset.name;
-                const match = !query || name.includes(query);
-                card.classList.toggle('hidden', !match);
-                if (match) {
-                  visibleCount++;
-                  if (query) {
-                    card.classList.remove('animate-in');
-                    card.style.opacity = '1';
-                    card.style.transform = 'none';
-                  }
-                }
-              });
-
-              section.classList.toggle('hidden', visibleCount === 0);
-              if (query && visibleCount > 0) {
-                section.classList.remove('collapsed');
-                const header = section.querySelector('.game-header');
-                if (header) header.setAttribute('aria-expanded', 'true');
-              }
-            });
-          }
-
-          document.getElementById('search').addEventListener('input', (e) => {
-            const query = e.target.value.toLowerCase().trim();
-            filterTeams(query);
-            const url = new URL(window.location);
-            if (query) {
-              url.searchParams.set('search', query);
-            } else {
-              url.searchParams.delete('search');
-            }
-            history.replaceState(null, '', url);
-          });
-
-          const initialSearch = new URLSearchParams(window.location.search).get('search');
-          if (initialSearch) {
-            const searchInput = document.getElementById('search');
-            searchInput.value = initialSearch;
-            filterTeams(initialSearch.toLowerCase().trim());
-          }
-
-        </script>
+        <div id="toast" role="status" aria-atomic="true"></div>
       HTML
     end
   end

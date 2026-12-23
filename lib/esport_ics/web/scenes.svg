@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <!-- Reusable scenery. Each game is an original 320 x 144 panorama. -->
+    <radialGradient id="sky" cx=".71" cy=".57" r=".69">
+      <stop stop-color="#fff" stop-opacity=".67"/><stop offset=".42" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#050b21" stop-opacity=".89"/>
+    </radialGradient>
+    <linearGradient id="terrain" x2="0" y2="1"><stop stop-color="#191e38" stop-opacity=".52"/><stop offset="1" stop-color="#070a1c"/></linearGradient>
+    <linearGradient id="haze" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+    <g id="skyline">
+      <path fill="url(#sky)" d="M0 0H320V144H0Z"/>
+      <path opacity=".35" stroke="white" d="M102 65h51m8 0h12m81-24h44m-30 5h23M167 34h34m-45 4h21"/>
+      <path fill="white" opacity=".7" d="M214 21h2v2h-2zM153 48h1v1h-1zM285 30h2v2h-2zM117 18h2v2h-2zM188 12h1v1h-1zM265 62h1v1h-1zM241 14h1v1h-1zM259 26h1v1h-1zM308 12h1v1h-1z"/>
+    </g>
+    <g id="sun"><circle cx="231" cy="63" r="41" fill="#fff" opacity=".18"/><circle cx="231" cy="63" r="32" fill="#fff8da"/></g>
+    <g id="peaks">
+      <path opacity=".38" d="M0 103 79 60 124 86 170 46 179 58 185 56 224 91 264 60 269 64 302 31 320 54V144H0Z"/>
+      <path fill="#fff" opacity=".4" d="M134 77 170 46 160 64 163 64 153 76 154 66ZM278 56 302 31 291 52 290 45Z"/>
+      <path fill="url(#terrain)" d="M0 81 73 60 111 80 158 74 193 93 212 86 244 100 295 61 320 49V144H0Z"/>
+    </g>
+    <path id="pine" d="M0 0-5 15-2 14-8 24-4 23-10 32H10L4 23 8 24 2 14 5 15Z"/>
+    <g id="forest">
+      <path d="M0 96 158 87 196 106 244 125 281 96 320 81V144H0Z"/>
+      <use href="#pine" x="142" y="59"/><use href="#pine" x="166" y="77"/><use href="#pine" x="184" y="72"/>
+      <use href="#pine" x="201" y="89"/><use href="#pine" x="275" y="77"/><use href="#pine" x="292" y="63"/>
+      <use href="#pine" x="309" y="66"/><use href="#pine" transform="translate(317 33) scale(1.8)"/>
+    </g>
+    <g id="keep">
+      <path d="M-15 0V-38L-10-51-7-37-5-41-5-58 0-80 5-58 5-41 8-36 12-50 15-38V0Z"/>
+      <path fill="url(#haze)" d="M0-80-5-58V-13L0-34ZM-15-38-10-51-12-18H-15Z"/>
+      <path stroke="#fff4bd" d="M-1-52v16m-11 5v7m23-8v6"/>
+    </g>
+    <g id="gem">
+      <path fill="#b8fff9" d="M0-19 10-4 0 19-10-4Z"/><path fill="#0ad0eb" d="M0-19V19L10-4Z"/>
+      <path fill="#2773df" d="M-10-4H10L0 19Z"/><path fill="#67fcff" d="M0-4H10L0 19Z"/>
+      <path fill="none" stroke="#fff" d="M0-19 10-4 0 19-10-4Z"/>
+    </g>
+    <g id="rift">
+      <use href="#skyline"/><use href="#sun"/><use href="#peaks"/>
+      <use href="#keep" transform="translate(197 99) scale(.84)"/><use href="#keep" transform="translate(271 88) scale(.64)"/>
+      <path d="M175 144V80L201 86 213 103 240 114 262 87 284 76V144Z" fill="url(#terrain)"/>
+      <path d="M201 144 248 113 224 102 239 84 231 100 260 110 237 144Z" fill="#cefaff" opacity=".54"/>
+      <use href="#forest"/>
+      <circle cx="234" cy="57" r="28" fill="none" stroke="#fff" stroke-opacity=".65" stroke-dasharray="31 7 3 3"/>
+      <use href="#gem" x="234" y="57"/>
+    </g>
+    <g id="scene-league_of_legends"><use href="#rift"/></g>
+    <g id="scene-league_of_legends_wildrift"><use href="#rift"/><path fill="#0fefff" opacity=".24" d="M320 17 202 139 272 91 236 144H320Z"/></g>
+
+    <path id="palm" d="M-3 61Q2 31-1 4L-14 21Q-15 10-6 4L-24 11Q-21-1-6 0L-18-10Q-5-10 0-4Q9-15 17-12L6-2Q24-5 27 10L6 2Q15 9 14 19L2 5Q7 36 3 61Z"/>
+    <g id="scene-counter_strike">
+      <use href="#skyline"/><use href="#sun"/>
+      <path opacity=".46" d="M99 92V53H131V67H147V42H176V59H209V71H238V48H262V66H320V144H99Z"/>
+      <path d="M109 144V74H174V59H214V87H243V57H253V49H251Q253 38 264 32Q275 38 277 49H275V57H285V70H320V144Z" fill="url(#terrain)"/>
+      <path d="M242 58H284M264 33V23M149 39Q218 95 294 38M148 52Q212 78 271 44" stroke="#131227" fill="none"/>
+      <path d="M208 144V92H202V86H255V91H250V144H242V116Q229 86 216 116V144ZM256 65H262V76H256ZM268 65H274V76H268ZM178 67H186V79H178ZM193 67H201V79H193Z"/>
+      <path fill="#ffebbb" opacity=".4" d="M211 60H214V85H211ZM244 58H248V85H244ZM255 49Q257 40 264 34Q260 42 260 49Z"/>
+      <use href="#palm" transform="translate(158 46) rotate(-10)"/><use href="#palm" transform="translate(300 32) rotate(9) scale(1.2)"/>
+      <path d="M0 95H173V107H203V129L251 123V106H281V86H320V144H0Z"/>
+    </g>
+    <g id="isle">
+      <path d="M-33 0H33L19 15 14 30 9 21 0 54-8 28-16 33-19 17Z"/>
+      <path fill="url(#haze)" d="M-33 0H-3L0 54-8 28-16 33-19 17Z"/>
+      <path stroke="#c3faff" stroke-width="2" d="M-33 0H33"/>
+      <use href="#keep" transform="scale(.74)"/>
+    </g>
+    <g id="scene-mobile_legends">
+      <use href="#skyline"/><circle cx="207" cy="63" r="44" fill="#c9dfff" opacity=".65"/>
+      <ellipse cx="236" cy="64" rx="61" ry="28" transform="rotate(-34 236 64)" stroke="white" fill="none"/>
+      <use href="#isle" transform="translate(236 75)"/><use href="#isle" transform="translate(173 83) scale(.56)"/>
+      <use href="#isle" transform="translate(295 52) scale(.48)"/>
+      <path d="M0 121 155 103 213 141 272 115 320 95V144H0Z" fill="url(#terrain)"/>
+      <use href="#gem" transform="translate(192 48) scale(.52)"/>
+    </g>
+    <g id="city">
+      <path opacity=".51" d="M110 114V65H161V44H183V74H193V52H201V82H221V72H246V65H257V35H273V68H305V47H320V144H110Z"/>
+      <path fill="url(#terrain)" d="M106 144V68H150V40L170 27V78H191V58L210 40V95H219V83H234V105H245V74H272V40L289 18V55H320V144Z"/>
+      <path stroke="#fff" opacity=".68" d="M166 38V74M206 51V88M201 59V75M277 47V58M281 39V64M285 35V62M219 90H230M246 82H265M250 86H265"/>
+      <path d="M0 110H177V92H198V108H214V116H233V126H249V111H263V90H283V75H310V58H320V144H0Z"/>
+    </g>
+    <g id="scene-valorant">
+      <use href="#skyline"/><use href="#sun"/>
+      <path d="M226 3 201 25 215 33 244 8ZM277 47 287 37 297 42 286 52Z"/>
+      <use href="#city"/>
+      <path fill="#ff385d" d="M182 144 251 21 226 99 302 55 209 144Z"/>
+      <path fill="#ffe9e8" d="M182 144 251 21 212 105 246 95Z"/>
+      <path stroke="#ffc6c3" d="M259 5 176 144M263 10 234 63M212 144 320 43"/>
+    </g>
+    <g id="scene-dota_2">
+      <use href="#skyline"/><circle cx="226" cy="59" r="38" fill="#220d21" stroke="#ffcc76" stroke-width="3"/>
+      <use href="#peaks"/>
+      <path fill="#ffb353" d="M180 144 228 103 214 86 238 44 227 83 246 101 229 115 273 144Z"/>
+      <path d="M87 144V86L168 72 155 22 187 62 186 32 207 73 219 102 205 96 190 115 232 121 218 144ZM251 144 239 123 268 95 241 100 257 67 286 34 274 61 307 44 295 76 320 62V144Z"/>
+      <path stroke="#ff9855" stroke-width="2" d="M193 97 204 110M265 106 286 86M155 33 167 50M215 51 219 59M236 29 232 37"/>
+    </g>
+    <g id="chute">
+      <path d="M-16 0A16 14 0 0 1 16 0Q8-4 0 0Q-8-4-16 0Z"/>
+      <path stroke="#12162d" fill="none" d="M-15-1 0 20 15-1M0 0V22"/><rect x="-4" y="19" width="8" height="8"/>
+    </g>
+    <g id="scene-pubg">
+      <use href="#skyline"/><use href="#sun"/><use href="#peaks"/>
+      <use href="#chute" transform="translate(219 35) rotate(-9)"/><use href="#chute" transform="translate(256 49) scale(.56) rotate(12)"/>
+      <path d="M259 55 275 48 291 55H289V71H261V55Z"/>
+      <path d="M264 69 259 112 285 69 291 112 264 69" fill="none" stroke="#0a1020" stroke-width="3"/>
+      <use href="#forest"/>
+    </g>
+    <g id="heli">
+      <path d="M-36 0H-21L-14-6H9Q21-6 27 5L18 10H-12L-21 4H-42L-51-10H-43Z"/>
+      <path stroke="#0b1023" stroke-width="2" d="M0-6V-14M-39-14H39M-16 14H21M-10 9V14M16 9V14"/>
+    </g>
+    <g id="scene-rainbow_six_siege">
+      <use href="#skyline"/><use href="#sun"/><use href="#city"/>
+      <use href="#heli" transform="translate(236 40) rotate(11) scale(-.78 .78)"/>
+      <path stroke="white" fill="none" opacity=".76" d="M234 14V28M234 51V68M208 41H222M246 41H260M234 22a19 19 0 1 1-.01 0"/>
+    </g>
+    <g id="scene-call_of_duty_mw">
+      <use href="#skyline"/><use href="#sun"/><use href="#peaks"/>
+      <use href="#heli" transform="translate(232 49) rotate(-9)"/><use href="#heli" transform="translate(162 27) scale(.44) rotate(8)"/>
+      <use href="#forest"/><path d="M121 63 320 143M152 51 320 117M93 40 197 83" stroke="#ffeac1"/>
+    </g>
+    <g id="scene-king_of_glory">
+      <use href="#skyline"/><use href="#sun"/><use href="#peaks"/>
+      <path d="M182 116 207 91V82L190 76 213 67V62L198 56 220 47V42L207 38 229 26 232 8 235 26 257 38 244 42V47L266 56 251 62V67L274 76 257 82V91L282 116Z"/>
+      <path stroke="#ffdb8f" stroke-width="3" stroke-dasharray="3" d="M223 44H242M218 64H247M213 87H253"/>
+      <use href="#forest"/>
+    </g>
+    <g id="scene-overwatch_2">
+      <use href="#skyline"/><use href="#sun"/>
+      <path fill="none" stroke="#fff6de" stroke-width="7" d="M183 92Q241-33 282 78M192 96Q241-24 275 82"/>
+      <use href="#city"/><path d="M140 144Q300 80 320 0M177 144Q279 84 307 51" stroke="#ffebe3" stroke-width="3" fill="none"/>
+    </g>
+    <g id="pitch">
+      <use href="#skyline"/>
+      <path fill="url(#terrain)" d="M0 35Q241 120 320 32V144H0Z"/>
+      <path fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="3 3" d="M105 61Q234 107 320 47M90 69Q237 122 320 64"/>
+      <path opacity=".68" d="M0 102H320V144H0Z"/>
+      <path stroke="#fff" opacity=".7" fill="none" d="M245 144 221 103M129 111H320M224 108a28 7 0 1 1-.2 0"/>
+    </g>
+    <g id="ball">
+      <circle r="24" fill="#eef7ff" stroke="#111827" stroke-width="2"/>
+      <path d="M-3-8 6-5 6 5-4 8-10 0ZM-22-8-11-20-11-12-17-7ZM11-20 21-11 15-8 10-13ZM14 10 22 8 11 20ZM-17 9-8 16-9 21-19 14Z"/>
+      <path fill="none" stroke="#13172b" d="M-16-9 0 0 14-10M-14 15 0 0 17 13"/>
+    </g>
+    <g id="scene-rocket_league">
+      <use href="#pitch"/>
+      <path fill="#e4faff" d="M248 64 101 76 220 52 182 50 248 36Z"/>
+      <path d="M186 79 249 61 236 53Z" fill="#4feeff"/>
+      <use href="#ball" transform="translate(247 48) rotate(-12)"/>
+    </g>
+    <g id="scene-ea_sports_fc">
+      <use href="#pitch"/><path d="M207 104V54H296V104M207 54 219 65H284L296 54M219 65V104M284 65V104" stroke="#d3fff3" fill="none" stroke-width="2"/>
+      <use href="#ball" x="229" y="86"/>
+    </g>
+    <g id="space">
+      <use href="#skyline"/>
+      <circle cx="225" cy="60" r="42" fill="url(#terrain)" stroke="#e3f5ff" stroke-width="2"/>
+      <path fill="none" stroke="#e7f3ff" d="M169 95Q220 95 292 18M157 100Q212 106 296 16M179 57 218 36M275 125 320 97"/>
+      <path d="M106 144 157 91 189 102 215 123 248 101 270 102 307 66 320 57V144Z"/>
+      <path fill="#e9f9ff" d="M200 48 254 32 231 52 215 57 221 50Z M254 70 280 60 268 72 258 75 262 71Z"/>
+    </g>
+    <g id="scene-starcraft_2"><use href="#space"/></g>
+    <g id="scene-starcraft_brood_war"><use href="#space"/><use href="#keep" transform="translate(284 96) scale(.9)"/></g>
+    <g id="scene-default"><use href="#skyline"/><use href="#peaks"/><use href="#forest"/></g>
+  </defs>
+</svg>
