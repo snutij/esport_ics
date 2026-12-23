@@ -114,7 +114,10 @@ module EsportIcs
             "description": "Free ICS calendar subscriptions for esports teams."
           }
           </script>
-          <style>#{web_asset("arena.css")}</style>
+          <style>
+            #{web_asset("arena.css")}
+            #{web_asset("choreography.css")}
+          </style>
         </head>
         <body>
           <a href="#main" class="skip-link">Skip to content</a>

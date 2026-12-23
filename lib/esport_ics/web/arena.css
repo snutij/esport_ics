@@ -135,36 +135,49 @@ kbd, #savedCount { padding: .18rem .5rem; font: 600 .8rem/1.45 var(--mono); colo
   display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .4rem;
   min-height: 86px; position: relative; isolation: isolate; border-radius: 13px; overflow: hidden; padding: 1rem 4rem 1rem 1.45rem;
 }
-.gallery .game summary { min-height: 148px; padding-right: 32%; }
+.gallery .game summary {
+  min-height: 144px; width: 100%; aspect-ratio: 320/144; max-height: 202px;
+  padding: 1rem 50% 1rem 1.15rem; gap: .74rem;
+}
 .game summary::before {
   content: ''; position: absolute; z-index: -1; inset: 0;
-  background: linear-gradient(96deg, #101528 12%, #101528eb 40%, #10152814 80%), linear-gradient(0deg, #070d2099, transparent 55%);
+  background: linear-gradient(93deg, #0d1225 15%, #0d1225ee 38%, #0d122568 54%, transparent 66%), linear-gradient(0deg, #070d2080, transparent 26%);
 }
 .game summary::after {
   content: ''; position: absolute; z-index: -1; left: 0; top: 22%; height: 56%; width: 3px; background: var(--accent);
   box-shadow: 0 0 14px var(--accent); border-radius: 0 8px 8px 0;
 }
 .scene {
-  position: absolute; z-index: -2; top: 0; right: 0; height: 100%; width: 310px;
-  background: var(--accent); fill: #0c0e21; mask-image: linear-gradient(90deg, transparent, #000 52%);
+  position: absolute; z-index: -2; top: 0; right: 3.6rem; height: 100%; width: 200px;
+  background: var(--accent); fill: #0c0e21; mask-image: linear-gradient(90deg, transparent, #000 51%); pointer-events: none;
   transform-origin: 75% 48%; transition: transform .55s cubic-bezier(.2,.7,.2,1), opacity .3s;
 }
-.gallery .scene { width: 100%; }
+.gallery .scene { width: min(100%, 452px); right: 0; }
 .game-name { font: 700 clamp(1.1rem, 1.82vw, 1.47rem)/1.02 var(--heading); text-transform: uppercase; text-wrap: balance; overflow-wrap: anywhere; text-shadow: 0 2px 8px #0009; }
 .game-count { font: 500 .82rem/1.2 var(--mono); color: #c3cee6; }
 .game .chevron {
   position: absolute; width: 34px; height: 34px; padding: 9px; top: calc(50% - 17px); right: 1rem;
   border: 1px solid #e8eaff42; border-radius: 50%; background: #0b0f22d9;
 }
-.gallery .chevron { top: auto; bottom: .92rem; transform: rotate(-90deg); }
+.gallery .game-name { max-width: 100%; font-size: clamp(1.13rem, 1.73vw, 1.4rem); }
+@media (min-width: 441px) and (max-width: 700px) {
+  .gallery .game-name { font-size: 1.4rem; }
+}
+.gallery .game-count { display: flex; align-items: center; gap: .6rem; color: #dfeaff; }
+.gallery .game-count::after {
+  content: ''; display: inline-block; width: .46rem; height: .46rem;
+  border: solid var(--cyan); border-width: 2px 2px 0 0; transform: rotate(45deg);
+  transition: translate .25s ease;
+}
+.gallery .chevron { display: none; }
 .game:focus-within { border-color: var(--cyan); }
 @media (hover:hover) {
   .game:has(summary:hover) { border-color: var(--accent); }
   .gallery .game:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 10px 28px -16px var(--accent); }
-  .game summary:hover .scene { transform: scale(1.095); }
+  .game summary:hover .scene { transform: scale(1.035); }
   .motion .gallery summary:hover::before { animation: sweep .7s ease-out; }
   @keyframes sweep { from { box-shadow: inset 75px 0 55px -60px #fff6; } to { box-shadow: inset 450px 0 55px -60px transparent; } }
-  .gallery summary:hover .chevron { transform: translateX(3px) rotate(-90deg); background: white; color: var(--ink); }
+  .motion .gallery summary:hover .game-count::after { translate: 4px; }
 }
 .copy-tip { padding: .75rem .9rem 0; color: var(--muted); font-size: .86rem; }
 .teams-grid { display: grid; padding: 12px; list-style: none; grid-template-columns: repeat(auto-fill, minmax(min(100%, 245px), 1fr)); gap: 8px; }
@@ -253,8 +266,9 @@ html:not(.motion) .gallery .game:hover, html:not(.motion) .game summary:hover .s
   #games.gallery { grid-template-columns: minmax(0, 1fr); }
   #games { gap: 12px; }
   .game summary, .gallery .game summary { padding-left: 1rem; }
-  .game summary::before { background: linear-gradient(90deg, #101528 8%, #101528ef 33%, #10152833 80%); }
-  .gallery .game summary { min-height: 122px; padding-right: 36%; }
+  #games:not(.gallery) .game summary { padding-right: 48%; }
+  #games:not(.gallery) .scene { width: min(54%, 210px); right: 3rem; }
+  .gallery .game summary { min-height: 138px; padding-right: 49%; }
   .game-name { font-size: 1.23rem; }
   .teams-grid { padding: 8px; }
 }
@@ -262,10 +276,12 @@ html:not(.motion) .gallery .game:hover, html:not(.motion) .game summary:hover .s
   .tutorial summary svg:first-child { display: none; }
   .field > svg { margin-right: .45rem; }
   .field { padding-right: .22rem; gap: 0; }
-  .gallery .scene { width: 285px; }
+  .gallery .game-name { font-size: clamp(1rem, 5vw, 1.24rem); }
 }
 @media (max-width: 355px) {
   .sync { font-size: 0; }
+  .gallery .game summary { padding-left: .7rem; min-height: 131px; }
+  .gallery .game-count { font-size: .72rem; }
   .field > svg { display: none; }
   .bar h2::before { display: none; }
   #count { font-size: .64rem; }
