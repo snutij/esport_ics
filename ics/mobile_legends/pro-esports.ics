@@ -201,6 +201,72 @@ CLASS:PUBLIC
 DESCRIPTION:MPL Cambodia - Season 11 2026 - Playoffs\nWatch: https://www.yo
  utube.com/@MPLCambodia_Official
 SUMMARY:Quarterfinal 1: PRO vs TNR
-URL;VALUE=URI:https://www.youtube.com/@MPLCambodia_Official
+URL:https://www.youtube.com/@MPLCambodia_Official
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T050000Z
+UID:pandascore-match-1892188@esport-ics
+DTSTART:20261224T050000Z
+DTEND:20261224T071500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:EVIL vs PRO
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T050000Z
+UID:pandascore-match-1892192@esport-ics
+DTSTART:20261225T050000Z
+DTEND:20261225T071500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:PRO vs Mythic SEAL
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T080000Z
+UID:pandascore-match-1892194@esport-ics
+DTSTART:20261225T080000Z
+DTEND:20261225T101500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:VTE vs PRO
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T050000Z
+UID:pandascore-match-1892196@esport-ics
+DTSTART:20261226T050000Z
+DTEND:20261226T071500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:TS vs PRO
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T050000Z
+UID:pandascore-match-1892200@esport-ics
+DTSTART:20261227T050000Z
+DTEND:20261227T071500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:PRO vs AH
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T080000Z
+UID:pandascore-match-1892202@esport-ics
+DTSTART:20261227T080000Z
+DTEND:20261227T101500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:NAVI.J vs PRO
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
 END:VEVENT
 END:VCALENDAR

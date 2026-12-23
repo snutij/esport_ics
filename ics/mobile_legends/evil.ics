@@ -36,6 +36,39 @@ CLASS:PUBLIC
 DESCRIPTION:MLBB Championship Tour - SEA 2026 - Playoffs\nWatch: https://ww
  w.youtube.com/@MLBBeSports/live
 SUMMARY:Upper Bracket Quarterfinal 3: EVIL vs VA
-URL;VALUE=URI:https://www.youtube.com/@MLBBeSports/live
+URL:https://www.youtube.com/@MLBBeSports/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T050000Z
+UID:pandascore-match-1892188@esport-ics
+DTSTART:20261224T050000Z
+DTEND:20261224T071500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:EVIL vs PRO
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T063000Z
+UID:pandascore-match-1892193@esport-ics
+DTSTART:20261225T063000Z
+DTEND:20261225T084500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:EVIL vs TS
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T080000Z
+UID:pandascore-match-1892198@esport-ics
+DTSTART:20261226T080000Z
+DTEND:20261226T101500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:EVIL vs Mythic SEAL
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
 END:VEVENT
 END:VCALENDAR

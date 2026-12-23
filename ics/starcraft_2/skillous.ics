@@ -189,7 +189,7 @@ DTEND:20261222T161500Z
 CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
 SUMMARY:SKillous vs ShoWTimE
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261222T144000Z
@@ -199,7 +199,7 @@ DTEND:20261222T165500Z
 CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
 SUMMARY:SKillous vs MilkiCow
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261222T152000Z
@@ -209,6 +209,17 @@ DTEND:20261222T173500Z
 CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
 SUMMARY:SKillous vs youngYakov
+URL:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T124500Z
+UID:pandascore-match-1892156@esport-ics
+DTSTART:20261224T124500Z
+DTEND:20261224T163000Z
+CLASS:PUBLIC
+DESCRIPTION:OSC 5000 - 2026 - Playoffs\nWatch: https://www.twitch.tv/wardii
+ i
+SUMMARY:Lower Bracket Quarterfinal 2: SKillous vs MaxPax
 URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NAVI Junior
+SLUG:navi-junior
+BEGIN:VEVENT
+DTSTAMP:20261224T093000Z
+UID:pandascore-match-1892191@esport-ics
+DTSTART:20261224T093000Z
+DTEND:20261224T114500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:NAVI.J vs TS
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T063000Z
+UID:pandascore-match-1892197@esport-ics
+DTSTART:20261226T063000Z
+DTEND:20261226T084500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:NAVI.J vs AH
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T080000Z
+UID:pandascore-match-1892202@esport-ics
+DTSTART:20261227T080000Z
+DTEND:20261227T101500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:NAVI.J vs PRO
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+END:VCALENDAR

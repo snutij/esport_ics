@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Martial Mayhem TM
+SLUG:martial-mayhem-tm
+BEGIN:VEVENT
+DTSTAMP:20261225T093000Z
+UID:pandascore-match-1892195@esport-ics
+DTSTART:20261225T093000Z
+DTEND:20261225T114500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:MMTM vs AH
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T063000Z
+UID:pandascore-match-1892201@esport-ics
+DTSTART:20261227T063000Z
+DTEND:20261227T084500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:Mythic SEAL vs MMTM
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T093000Z
+UID:pandascore-match-1892203@esport-ics
+DTSTART:20261227T093000Z
+DTEND:20261227T114500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:MMTM vs VTE
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+END:VCALENDAR

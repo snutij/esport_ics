@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mythic SEAL
+SLUG:mythic-seal
+BEGIN:VEVENT
+DTSTAMP:20261224T063000Z
+UID:pandascore-match-1892189@esport-ics
+DTSTART:20261224T063000Z
+DTEND:20261224T084500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:TS vs Mythic SEAL
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T050000Z
+UID:pandascore-match-1892192@esport-ics
+DTSTART:20261225T050000Z
+DTEND:20261225T071500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:PRO vs Mythic SEAL
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T080000Z
+UID:pandascore-match-1892198@esport-ics
+DTSTART:20261226T080000Z
+DTEND:20261226T101500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:EVIL vs Mythic SEAL
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T063000Z
+UID:pandascore-match-1892201@esport-ics
+DTSTART:20261227T063000Z
+DTEND:20261227T084500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Regular Seaso
+ n\nWatch: https://www.youtube.com/@euproleague/live
+SUMMARY:Mythic SEAL vs MMTM
+URL;VALUE=URI:https://www.youtube.com/@euproleague/live
+END:VEVENT
+END:VCALENDAR

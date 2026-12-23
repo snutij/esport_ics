@@ -322,6 +322,17 @@ CLASS:PUBLIC
 DESCRIPTION:Stellar Fest 2 - Lunar Cup 2026 - Playoffs\nWatch: https://twit
  ch.tv/UrsaTV_eSports
 SUMMARY:Lower Bracket Semifinal: Solar vs Lambo
-URL;VALUE=URI:https://twitch.tv/UrsaTV_eSports
+URL:https://twitch.tv/UrsaTV_eSports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T120000Z
+UID:pandascore-match-1892155@esport-ics
+DTSTART:20261224T120000Z
+DTEND:20261224T154500Z
+CLASS:PUBLIC
+DESCRIPTION:OSC 5000 - 2026 - Playoffs\nWatch: https://www.twitch.tv/wardii
+ i
+SUMMARY:Lower Bracket Quarterfinal 1: Lambo vs Percival
+URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

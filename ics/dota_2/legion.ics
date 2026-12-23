@@ -344,6 +344,17 @@ CLASS:PUBLIC
 DESCRIPTION:DreamLeague - Season 30 2026 - Group Stage\nWatch: https://www.
  twitch.tv/esl_dota2storm
 SUMMARY:Round 6: HULIGANI vs LEGION
-URL;VALUE=URI:https://www.twitch.tv/esl_dota2storm
+URL:https://www.twitch.tv/esl_dota2storm
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261224T130000Z
+UID:pandascore-match-1876604@esport-ics
+DTSTART:20261224T130000Z
+DTEND:20261224T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
+ /epldota_en2
+SUMMARY:Upper Bracket Quarterfinals 2: LEGION vs YeS
+URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR
