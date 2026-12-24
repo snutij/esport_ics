@@ -130,6 +130,17 @@ CLASS:PUBLIC
 DESCRIPTION:Winline Star Series - Season 5 2026 - Group B\nWatch: https://w
  ww.twitch.tv/winlinestarseries
 SUMMARY:Cooman Club vs NS Club
+URL:https://www.twitch.tv/winlinestarseries
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T160000Z
+UID:pandascore-match-1894327@esport-ics
+DTSTART:20261225T160000Z
+DTEND:20261225T181500Z
+CLASS:PUBLIC
+DESCRIPTION:Winline Star Series - Season 5 2026 - Playoffs\nWatch: https://
+ www.twitch.tv/winlinestarseries
+SUMMARY:Upper Bracket Semifinals 2: NS Club vs GPK Club
 URL;VALUE=URI:https://www.twitch.tv/winlinestarseries
 END:VEVENT
 END:VCALENDAR
