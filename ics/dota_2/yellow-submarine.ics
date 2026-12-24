@@ -1265,17 +1265,6 @@ SUMMARY:YeS vs GGS
 URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T110000Z
-UID:pandascore-match-1872360@esport-ics
-DTSTART:20261224T110000Z
-DTEND:20261224T131500Z
-CLASS:PUBLIC
-DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
- itch.tv/cisdota2
-SUMMARY:YeS vs 4P
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261224T130000Z
 UID:pandascore-match-1876604@esport-ics
 DTSTART:20261224T130000Z
@@ -1284,7 +1273,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
  /epldota_en2
 SUMMARY:Upper Bracket Quarterfinals 2: LEGION vs YeS
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T110000Z
@@ -1295,6 +1284,17 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:YeS vs LVLUP
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T160000Z
+UID:pandascore-match-1872360@esport-ics
+DTSTART:20261225T160000Z
+DTEND:20261225T181500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
+ itch.tv/cisdota2
+SUMMARY:YeS vs 4P
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR
