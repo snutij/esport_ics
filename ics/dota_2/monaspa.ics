@@ -102,6 +102,17 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:Z10 vs Mnsp
+URL:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T080000Z
+UID:pandascore-match-1872367@esport-ics
+DTSTART:20261226T080000Z
+DTEND:20261226T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/cisdota2
+SUMMARY:Upper bracket quarterfinal 1: Legends Gaming vs Mnsp
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

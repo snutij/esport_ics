@@ -36,7 +36,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
  h: https://www.twitch.tv/epc_en
 SUMMARY:LYNX vs Pandilo Brothers
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T180000Z
@@ -47,6 +47,33 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
  h: https://www.twitch.tv/epc_en
 SUMMARY:Legends Gaming vs Pandilo Brothers
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T150000Z
+UID:pandascore-match-1896212@esport-ics
+DTSTART:20261226T150000Z
+DTEND:20261226T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+SUMMARY:V vs Pandilo Brothers
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T150000Z
+UID:pandascore-match-1896213@esport-ics
+DTSTART:20261227T150000Z
+DTEND:20261227T171500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+SUMMARY:Pandilo Brothers vs Troll Division
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T180000Z
+UID:pandascore-match-1896216@esport-ics
+DTSTART:20261228T180000Z
+DTEND:20261228T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+SUMMARY:Legends Gaming vs Pandilo Brothers
 END:VEVENT
 END:VCALENDAR

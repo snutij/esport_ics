@@ -36,7 +36,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
  h: https://www.twitch.tv/epc_en
 SUMMARY:ECP vs Troll Division
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T090000Z
@@ -48,5 +48,32 @@ DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group B\nWatc
  h: https://www.twitch.tv/epc_en
 SUMMARY:Z10 vs ECP
 URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T090000Z
+UID:pandascore-match-1896203@esport-ics
+DTSTART:20261226T090000Z
+DTEND:20261226T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+SUMMARY:TS.A vs ECP
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T120000Z
+UID:pandascore-match-1896204@esport-ics
+DTSTART:20261226T120000Z
+DTEND:20261226T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+SUMMARY:ECP vs TS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T090000Z
+UID:pandascore-match-1896210@esport-ics
+DTSTART:20261228T090000Z
+DTEND:20261228T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+SUMMARY:P- vs ECP
 END:VEVENT
 END:VCALENDAR

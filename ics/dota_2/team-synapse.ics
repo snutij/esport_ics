@@ -1059,7 +1059,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Seed Stage Group A\nWatc
  h: https://www.twitch.tv/epc_en
 SUMMARY:TS vs Pandilo Brothers
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T080000Z
@@ -1071,5 +1071,32 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Group Stage\nWatch: https://www.tw
  itch.tv/cisdota2
 SUMMARY:TS.A vs TS
 URL:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T120000Z
+UID:pandascore-match-1896204@esport-ics
+DTSTART:20261226T120000Z
+DTEND:20261226T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+SUMMARY:ECP vs TS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T120000Z
+UID:pandascore-match-1896207@esport-ics
+DTSTART:20261227T120000Z
+DTEND:20261227T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+SUMMARY:P- vs TS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T120000Z
+UID:pandascore-match-1896211@esport-ics
+DTSTART:20261228T120000Z
+DTEND:20261228T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+SUMMARY:TS.A vs TS
 END:VEVENT
 END:VCALENDAR
