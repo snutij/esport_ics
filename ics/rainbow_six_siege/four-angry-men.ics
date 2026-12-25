@@ -344,6 +344,17 @@ CLASS:PUBLIC
 DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
  nWatch: https://www.twitch.tv/rainbow6
 SUMMARY:Upper Bracket Quarterfinal 2: 4AM vs LGD
+URL:https://www.twitch.tv/rainbow6
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T090000Z
+UID:pandascore-match-1887925@esport-ics
+DTSTART:20261226T090000Z
+DTEND:20261226T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
+ nWatch: https://www.twitch.tv/rainbow6
+SUMMARY:Lower Bracket Round 1 match 2: POZY vs 4AM
 URL;VALUE=URI:https://www.twitch.tv/rainbow6
 END:VEVENT
 END:VCALENDAR

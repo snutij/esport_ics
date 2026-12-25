@@ -14,6 +14,15 @@ CLASS:PUBLIC
 DESCRIPTION:VOID Masters - 2026 - Group B\nWatch: https://www.twitch.tv/van
  fantv
 SUMMARY:5S vs BG
-URL;VALUE=URI:https://www.twitch.tv/vanfantv
+URL:https://www.twitch.tv/vanfantv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T090000Z
+UID:pandascore-match-1865916@esport-ics
+DTSTART:20261226T090000Z
+DTEND:20261226T111500Z
+CLASS:PUBLIC
+DESCRIPTION:VOID Masters - 2026 - Group B
+SUMMARY:Elimination match: BG vs THE
 END:VEVENT
 END:VCALENDAR

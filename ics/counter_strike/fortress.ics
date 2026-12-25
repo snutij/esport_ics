@@ -960,6 +960,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Lower Bracket Quarterfinal 1: PSN.A vs FOR
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T113000Z
+UID:pandascore-match-1885237@esport-ics
+DTSTART:20261226T113000Z
+DTEND:20261226T134500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Lower Bracket Semifinal: FOR vs TBD
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR
