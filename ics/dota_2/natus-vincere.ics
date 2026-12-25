@@ -858,6 +858,17 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
  /epldota_en2
 SUMMARY:Upper Bracket Semifinals 2: KALMY vs Na`Vi
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T100000Z
+UID:pandascore-match-1876614@esport-ics
+DTSTART:20261226T100000Z
+DTEND:20261226T121500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
+ /epldota_en2
+SUMMARY:Upper Bracket Final: LEGION vs Na`Vi
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR
