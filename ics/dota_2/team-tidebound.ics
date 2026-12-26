@@ -133,6 +133,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger China - Season 4 2026 - Playoffs\nWatch: https:/
  /www.douyu.com/30
 SUMMARY:Lower Bracket Final: TR vs TT
+URL:https://www.douyu.com/30
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T090000Z
+UID:pandascore-match-1872193@esport-ics
+DTSTART:20261227T090000Z
+DTEND:20261227T124500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger China - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.douyu.com/30
+SUMMARY:Grand Final: Xtreme vs TT
 URL;VALUE=URI:https://www.douyu.com/30
 END:VEVENT
 END:VCALENDAR

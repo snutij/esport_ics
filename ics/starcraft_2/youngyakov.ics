@@ -156,7 +156,7 @@ DTEND:20261222T141500Z
 CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
 SUMMARY:youngYakov vs MilkiCow
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261222T132000Z
@@ -166,7 +166,7 @@ DTEND:20261222T153500Z
 CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
 SUMMARY:ShoWTimE vs youngYakov
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261222T152000Z
@@ -176,6 +176,17 @@ DTEND:20261222T173500Z
 CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Group D\nWatch: https://www.twitch.tv/wardiii
 SUMMARY:SKillous vs youngYakov
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T134000Z
+UID:pandascore-match-1897430@esport-ics
+DTSTART:20261227T134000Z
+DTEND:20261227T155500Z
+CLASS:PUBLIC
+DESCRIPTION:3D!+Pomi Series - Winter 2026 - Group C\nWatch: https://www.twi
+ tch.tv/3dclanru
+SUMMARY:Maxmor vs youngYakov
+URL;VALUE=URI:https://www.twitch.tv/3dclanru
 END:VEVENT
 END:VCALENDAR

@@ -869,6 +869,17 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
  /epldota_en2
 SUMMARY:Upper Bracket Final: LEGION vs Na`Vi
+URL:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T140000Z
+UID:pandascore-match-1876616@esport-ics
+DTSTART:20261228T140000Z
+DTEND:20261228T174500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
+ /epldota_en2
+SUMMARY:Grand Final: Na`Vi vs TBD
 URL;VALUE=URI:https://kick.com/epldota_en2
 END:VEVENT
 END:VCALENDAR

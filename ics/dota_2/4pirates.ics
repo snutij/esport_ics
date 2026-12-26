@@ -113,6 +113,17 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/cisdota2
 SUMMARY:Upper bracket quarterfinal 2: YeS vs 4P
+URL:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T080000Z
+UID:pandascore-match-1872371@esport-ics
+DTSTART:20261227T080000Z
+DTEND:20261227T101500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/cisdota2
+SUMMARY:Lower bracket round 1 match 1: Mnsp vs 4P
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

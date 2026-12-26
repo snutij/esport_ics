@@ -267,6 +267,17 @@ CLASS:PUBLIC
 DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
  nWatch: https://www.twitch.tv/rainbow6
 SUMMARY:Lower Bracket Round 1 match 1: Titan Esports Club vs 4AM
+URL:https://www.twitch.tv/rainbow6
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270108T090000Z
+UID:pandascore-match-1887926@esport-ics
+DTSTART:20270108T090000Z
+DTEND:20270108T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
+ nWatch: https://www.twitch.tv/rainbow6
+SUMMARY:Lower Bracket Quarterfinal 2: Titan Esports Club vs TBD
 URL;VALUE=URI:https://www.twitch.tv/rainbow6
 END:VEVENT
 END:VCALENDAR

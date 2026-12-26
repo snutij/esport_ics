@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:GLuck Yungstar - Closed Qualifier: Series #3 2026 - Group B\nWa
  tch: https://www.twitch.tv/gluck_esports
 SUMMARY:Elimination match: SPARX vs mskLANERS
+URL:https://www.twitch.tv/gluck_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T173000Z
+UID:pandascore-match-1896958@esport-ics
+DTSTART:20261226T173000Z
+DTEND:20261226T194500Z
+CLASS:PUBLIC
+DESCRIPTION:GLuck Community RAVE - 2026 - Playoffs\nWatch: https://www.twit
+ ch.tv/gluck_esports
+SUMMARY:3rd Place Match: mskLANERS vs LT
 URL;VALUE=URI:https://www.twitch.tv/gluck_esports
 END:VEVENT
 END:VCALENDAR

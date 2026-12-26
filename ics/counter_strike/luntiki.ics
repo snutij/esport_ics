@@ -69,6 +69,17 @@ CLASS:PUBLIC
 DESCRIPTION:CyberClash - Season 3 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/epl_pro
 SUMMARY:Upper bracket final: LUN vs Y27
+URL:https://www.twitch.tv/epl_pro
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T120000Z
+UID:pandascore-match-1884279@esport-ics
+DTSTART:20261227T120000Z
+DTEND:20261227T141500Z
+CLASS:PUBLIC
+DESCRIPTION:CyberClash - Season 3 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/epl_pro
+SUMMARY:Lower bracket final: LUN vs TBD
 URL;VALUE=URI:https://www.twitch.tv/epl_pro
 END:VEVENT
 END:VCALENDAR
