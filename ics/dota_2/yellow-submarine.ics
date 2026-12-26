@@ -1331,6 +1331,17 @@ SUMMARY:Lower Bracket Quarterfinals 1: KALMY vs YeS
 URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261227T130000Z
+UID:pandascore-match-1876613@esport-ics
+DTSTART:20261227T130000Z
+DTEND:20261227T151500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
+ /epldota_en2
+SUMMARY:Lower Bracket Semifinal : YeS vs RISE
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261227T140000Z
 UID:pandascore-match-1872373@esport-ics
 DTSTART:20261227T140000Z
