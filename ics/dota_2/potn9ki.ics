@@ -329,8 +329,10 @@ UID:pandascore-match-1896205@esport-ics
 DTSTART:20261227T090000Z
 DTEND:20261227T111500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:P- vs TS.A
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261227T120000Z
@@ -338,8 +340,10 @@ UID:pandascore-match-1896207@esport-ics
 DTSTART:20261227T120000Z
 DTEND:20261227T141500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:P- vs TS
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261228T090000Z
@@ -347,7 +351,9 @@ UID:pandascore-match-1896210@esport-ics
 DTSTART:20261228T090000Z
 DTEND:20261228T111500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:P- vs ECP
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

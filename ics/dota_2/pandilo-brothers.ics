@@ -55,8 +55,10 @@ UID:pandascore-match-1896212@esport-ics
 DTSTART:20261226T150000Z
 DTEND:20261226T171500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:V vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261227T150000Z
@@ -64,8 +66,10 @@ UID:pandascore-match-1896213@esport-ics
 DTSTART:20261227T150000Z
 DTEND:20261227T171500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:Pandilo Brothers vs Troll Division
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261228T180000Z
@@ -73,7 +77,9 @@ UID:pandascore-match-1896216@esport-ics
 DTSTART:20261228T180000Z
 DTEND:20261228T201500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:Legends Gaming vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR

@@ -454,6 +454,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
  tch: https://www.youtube.com/watch?v=VhW_eFKwawg
 SUMMARY:Upper bracket final: ANK Gaming vs FPL
-URL;VALUE=URI:https://www.youtube.com/watch?v=VhW_eFKwawg
+URL:https://www.youtube.com/watch?v=VhW_eFKwawg
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T110000Z
+UID:pandascore-match-1872471@esport-ics
+DTSTART:20261227T110000Z
+DTEND:20261227T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
+ tch: https://www.youtube.com/@LienQuanMobileSportsGarena
+SUMMARY:Grand final: ANK Gaming vs TBD
+URL;VALUE=URI:https://www.youtube.com/@LienQuanMobileSportsGarena
 END:VEVENT
 END:VCALENDAR

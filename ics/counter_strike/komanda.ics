@@ -102,6 +102,17 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Upper Bracket Final: KOMANDA vs EAC
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T090000Z
+UID:pandascore-match-1885235@esport-ics
+DTSTART:20261228T090000Z
+DTEND:20261228T111500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
+ nited21_en
+SUMMARY:Grand Final: KOMANDA vs TBD
 URL;VALUE=URI:https://kick.com/united21_en
 END:VEVENT
 END:VCALENDAR

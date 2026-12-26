@@ -437,6 +437,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger China - Season 4 2026 - Playoffs\nWatch: https:/
  /www.douyu.com/30
 SUMMARY:Lower Bracket Semifinal: CR vs TR
+URL:https://www.douyu.com/30
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T050000Z
+UID:pandascore-match-1872192@esport-ics
+DTSTART:20261227T050000Z
+DTEND:20261227T071500Z
+CLASS:PUBLIC
+DESCRIPTION:ESL Challenger China - Season 4 2026 - Playoffs\nWatch: https:/
+ /www.douyu.com/30
+SUMMARY:Lower Bracket Final: TR vs TT
 URL;VALUE=URI:https://www.douyu.com/30
 END:VEVENT
 END:VCALENDAR

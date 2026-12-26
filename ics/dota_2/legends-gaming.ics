@@ -300,7 +300,7 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/cisdota2
 SUMMARY:Upper bracket quarterfinal 1: Legends Gaming vs Mnsp
-URL;VALUE=URI:https://www.twitch.tv/cisdota2
+URL:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261227T180000Z
@@ -308,8 +308,10 @@ UID:pandascore-match-1896214@esport-ics
 DTSTART:20261227T180000Z
 DTEND:20261227T201500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:Legends Gaming vs V
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261228T180000Z
@@ -317,8 +319,10 @@ UID:pandascore-match-1896216@esport-ics
 DTSTART:20261228T180000Z
 DTEND:20261228T201500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:Legends Gaming vs Pandilo Brothers
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261229T090000Z
@@ -326,7 +330,9 @@ UID:pandascore-match-1896217@esport-ics
 DTSTART:20261229T090000Z
 DTEND:20261229T111500Z
 CLASS:PUBLIC
-DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
+ https://www.twitch.tv/epc_en
 SUMMARY:Legends Gaming vs Troll Division
+URL;VALUE=URI:https://www.twitch.tv/epc_en
 END:VEVENT
 END:VCALENDAR
