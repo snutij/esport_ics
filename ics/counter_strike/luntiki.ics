@@ -80,6 +80,17 @@ CLASS:PUBLIC
 DESCRIPTION:CyberClash - Season 3 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/epl_pro
 SUMMARY:Lower bracket final: LUN vs NEM
+URL:https://www.twitch.tv/epl_pro
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T163000Z
+UID:pandascore-match-1884280@esport-ics
+DTSTART:20261227T163000Z
+DTEND:20261227T184500Z
+CLASS:PUBLIC
+DESCRIPTION:CyberClash - Season 3 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/epl_pro
+SUMMARY:Grand final: Y27 vs LUN
 URL;VALUE=URI:https://www.twitch.tv/epl_pro
 END:VEVENT
 END:VCALENDAR

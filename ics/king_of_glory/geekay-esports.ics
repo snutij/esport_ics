@@ -80,6 +80,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - International Championship 2026 - Group C\nWat
  ch: https://www.youtube.com/watch?v=i1n_cgcevWE
 SUMMARY:NAVI vs GE
-URL;VALUE=URI:https://www.youtube.com/watch?v=i1n_cgcevWE
+URL:https://www.youtube.com/watch?v=i1n_cgcevWE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T100000Z
+UID:pandascore-match-1900013@esport-ics
+DTSTART:20261228T100000Z
+DTEND:20261228T134500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Group C\nWat
+ ch: https://www.twitch.tv/hok_esports
+SUMMARY:Winners Match: BTR vs GE
+URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR

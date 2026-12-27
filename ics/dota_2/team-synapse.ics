@@ -1092,7 +1092,7 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A\nWatch: 
  https://www.twitch.tv/epc_en
 SUMMARY:P- vs TS
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261228T120000Z
@@ -1101,8 +1101,8 @@ DTSTART:20261228T120000Z
 DTEND:20261228T141500Z
 CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider stage A\nWatch: 
- https://www.twitch.tv/epc_en
+ https://kick.com/epc_en
 SUMMARY:TS.A vs TS
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL;VALUE=URI:https://kick.com/epc_en
 END:VEVENT
 END:VCALENDAR

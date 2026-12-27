@@ -320,9 +320,20 @@ DTSTART:20261227T180000Z
 DTEND:20261227T201500Z
 CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
- https://www.twitch.tv/epc_en
+ https://kick.com/epc_en
 SUMMARY:Legends Gaming vs V
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL;VALUE=URI:https://kick.com/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T110000Z
+UID:pandascore-match-1872378@esport-ics
+DTSTART:20261228T110000Z
+DTEND:20261228T131500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/cisdota2
+SUMMARY:Lower bracket quarterfinal 2: Legends Gaming vs TBD
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261228T180000Z

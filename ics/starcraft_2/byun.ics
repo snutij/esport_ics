@@ -533,17 +533,6 @@ SUMMARY:Lower Bracket Round 2 Match 2: trigger vs ByuN
 URL:https://twitch.tv/UrsaTV_eSports
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261220T152000Z
-UID:pandascore-match-1883234@esport-ics
-DTSTART:20261220T152000Z
-DTEND:20261220T173500Z
-CLASS:PUBLIC
-DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
- wardiii
-SUMMARY:ByuN vs Nicoract
-URL;VALUE=URI:https://www.twitch.tv/wardiii
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261220T160000Z
 UID:pandascore-match-1883235@esport-ics
 DTSTART:20261220T160000Z
@@ -552,7 +541,7 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:ByuN vs Percival
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261220T164000Z
@@ -563,7 +552,7 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:ByuN vs Rogue
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261220T172000Z
@@ -574,7 +563,7 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:ByuN vs Shameless
-URL;VALUE=URI:https://www.twitch.tv/wardiii
+URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261220T180000Z
@@ -585,6 +574,17 @@ CLASS:PUBLIC
 DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:ByuN vs Zoun
+URL:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T120000Z
+UID:pandascore-match-1883234@esport-ics
+DTSTART:20261231T120000Z
+DTEND:20261231T141500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:ByuN vs Nicoract
 URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

@@ -1339,7 +1339,7 @@ CLASS:PUBLIC
 DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
  /epldota_en2
 SUMMARY:Lower Bracket Semifinal : YeS vs RISE
-URL;VALUE=URI:https://kick.com/epldota_en2
+URL:https://kick.com/epldota_en2
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261227T140000Z
@@ -1351,5 +1351,27 @@ DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/cisdota2
 SUMMARY:Upper bracket semifinal 1: Legends Gaming vs YeS
 URL:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T160000Z
+UID:pandascore-match-1876615@esport-ics
+DTSTART:20261227T160000Z
+DTEND:20261227T181500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL Masters - Season 4 2026 - Playoffs\nWatch: https://kick.com
+ /epldota_en2
+SUMMARY:Lower Bracket Final : LEGION vs YeS
+URL;VALUE=URI:https://kick.com/epldota_en2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T140000Z
+UID:pandascore-match-1872381@esport-ics
+DTSTART:20261228T140000Z
+DTEND:20261228T161500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/cisdota2
+SUMMARY:Upper bracket final: YeS vs Z10
+URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

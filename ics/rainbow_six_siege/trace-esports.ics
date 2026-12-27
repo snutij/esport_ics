@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
  nWatch: https://www.twitch.tv/rainbow6
 SUMMARY:Upper Bracket Semifinal 1: TR vs LEV
+URL:https://www.twitch.tv/rainbow6
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270109T090000Z
+UID:pandascore-match-1887923@esport-ics
+DTSTART:20270109T090000Z
+DTEND:20270109T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
+ nWatch: https://www.twitch.tv/rainbow6
+SUMMARY:Upper Bracket Final: TR vs KZ
 URL;VALUE=URI:https://www.twitch.tv/rainbow6
 END:VEVENT
 END:VCALENDAR

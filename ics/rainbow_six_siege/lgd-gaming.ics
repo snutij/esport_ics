@@ -146,6 +146,17 @@ CLASS:PUBLIC
 DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
  nWatch: https://www.twitch.tv/rainbow6
 SUMMARY:Upper Bracket Semifinal 2: KZ vs LGD
+URL:https://www.twitch.tv/rainbow6
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270108T120000Z
+UID:pandascore-match-1887927@esport-ics
+DTSTART:20270108T120000Z
+DTEND:20270108T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Six Invitational - China Last Chance Qualifier 2027 - Playoffs\
+ nWatch: https://www.twitch.tv/rainbow6
+SUMMARY:Lower Bracket Quarterfinal 1: LGD vs OC
 URL;VALUE=URI:https://www.twitch.tv/rainbow6
 END:VEVENT
 END:VCALENDAR
