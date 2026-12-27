@@ -473,4 +473,15 @@ DESCRIPTION:ESL Challenger League - Europe Cup #14 season 52 2026 - Playoff
  s
 SUMMARY:Quarterfinal 1: VP vs TBD
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T190000Z
+UID:pandascore-match-1900138@esport-ics
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - Europe season 5 2027 - Playoffs\nWatch: https://
+ kick.com/rlgcs
+SUMMARY:Quarterfinal 4: VP vs LUN
+URL;VALUE=URI:https://kick.com/rlgcs
+END:VEVENT
 END:VCALENDAR

@@ -91,6 +91,17 @@ CLASS:PUBLIC
 DESCRIPTION:CyberClash - Season 3 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/epl_pro
 SUMMARY:Grand final: Y27 vs LUN
-URL;VALUE=URI:https://www.twitch.tv/epl_pro
+URL:https://www.twitch.tv/epl_pro
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T190000Z
+UID:pandascore-match-1900138@esport-ics
+DTSTART:20270102T190000Z
+DTEND:20270102T211500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - Europe season 5 2027 - Playoffs\nWatch: https://
+ kick.com/rlgcs
+SUMMARY:Quarterfinal 4: VP vs LUN
+URL;VALUE=URI:https://kick.com/rlgcs
 END:VEVENT
 END:VCALENDAR

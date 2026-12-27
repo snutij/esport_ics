@@ -784,6 +784,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Cup #4 season 52 2026 - P
  layoffs\nWatch: https://kick.com/ESLCS
 SUMMARY:Lower Bracket Final: paiN vs DEN
-URL;VALUE=URI:https://kick.com/ESLCS
+URL:https://kick.com/ESLCS
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T000000Z
+UID:pandascore-match-1900153@esport-ics
+DTSTART:20270103T000000Z
+DTEND:20270103T021500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - South America season 5 2027 - Playoffs\nWatch: h
+ ttps://kick.com/rlgcs
+SUMMARY:Quarterfinal 4: paiN vs tt
+URL;VALUE=URI:https://kick.com/rlgcs
 END:VEVENT
 END:VCALENDAR

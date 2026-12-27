@@ -418,6 +418,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Finals season 52 2026 - P
  layoffs\nWatch: https://kick.com/eslcs
 SUMMARY:Grand Final: DEN vs BAR
-URL;VALUE=URI:https://kick.com/eslcs
+URL:https://kick.com/eslcs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T150000Z
+UID:pandascore-match-1900150@esport-ics
+DTSTART:20270102T150000Z
+DTEND:20270102T171500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - South America season 5 2027 - Playoffs\nWatch: h
+ ttps://kick.com/rlgcs
+SUMMARY:Quarterfinal 1: DEN vs FAKEDOI
+URL;VALUE=URI:https://kick.com/rlgcs
 END:VEVENT
 END:VCALENDAR

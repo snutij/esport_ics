@@ -24,4 +24,15 @@ DESCRIPTION:ESL Challenger League - Europe Cup #14 season 52 2026 - Playoff
  s
 SUMMARY:Quarterfinal 4: KOI vs TBD
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T130000Z
+UID:pandascore-match-1900136@esport-ics
+DTSTART:20270102T130000Z
+DTEND:20270102T151500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - Europe season 5 2027 - Playoffs\nWatch: https://
+ kick.com/rlgcs
+SUMMARY:Quarterfinal 2: ICE vs KOI
+URL;VALUE=URI:https://kick.com/rlgcs
+END:VEVENT
 END:VCALENDAR

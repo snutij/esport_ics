@@ -1058,6 +1058,17 @@ CLASS:PUBLIC
 DESCRIPTION:ESL Challenger League - South America Finals season 52 2026 - P
  layoffs\nWatch: https://www.twitch.tv/eslcs
 SUMMARY:Semifinal 2: BAR vs IMP
-URL;VALUE=URI:https://www.twitch.tv/eslcs
+URL:https://www.twitch.tv/eslcs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T210000Z
+UID:pandascore-match-1900152@esport-ics
+DTSTART:20270102T210000Z
+DTEND:20270102T231500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - South America season 5 2027 - Playoffs\nWatch: h
+ ttps://kick.com/rlgcs
+SUMMARY:Quarterfinal 3: IMP vs Telas
+URL;VALUE=URI:https://kick.com/rlgcs
 END:VEVENT
 END:VCALENDAR

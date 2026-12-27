@@ -1086,6 +1086,17 @@ CLASS:PUBLIC
 DESCRIPTION:Svenska Cupen - 2026 - Playoffs\nWatch: https://www.twitch.tv/f
  ragbite
 SUMMARY:Grand Final: JS vs ALL
-URL;VALUE=URI:https://www.twitch.tv/fragbite
+URL:https://www.twitch.tv/fragbite
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T160000Z
+UID:pandascore-match-1900137@esport-ics
+DTSTART:20270102T160000Z
+DTEND:20270102T181500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - Europe season 5 2027 - Playoffs\nWatch: https://
+ kick.com/rlgcs
+SUMMARY:Quarterfinal 3: FNC vs JS
+URL;VALUE=URI:https://kick.com/rlgcs
 END:VEVENT
 END:VCALENDAR

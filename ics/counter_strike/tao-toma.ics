@@ -47,6 +47,17 @@ CLASS:PUBLIC
 DESCRIPTION:CCT South America - Series 8 2026 - Playoffs\nWatch: https://ki
  ck.com/cct_cs3
 SUMMARY:Round 16 match 7: PCY vs tt
-URL;VALUE=URI:https://kick.com/cct_cs3
+URL:https://kick.com/cct_cs3
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T000000Z
+UID:pandascore-match-1900153@esport-ics
+DTSTART:20270103T000000Z
+DTEND:20270103T021500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - South America season 5 2027 - Playoffs\nWatch: h
+ ttps://kick.com/rlgcs
+SUMMARY:Quarterfinal 4: paiN vs tt
+URL;VALUE=URI:https://kick.com/rlgcs
 END:VEVENT
 END:VCALENDAR
