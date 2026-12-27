@@ -443,6 +443,17 @@ CLASS:PUBLIC
 DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
  tch: https://www.youtube.com/@LienQuanMobileSportsGarena
 SUMMARY:Lower bracket final: FPL vs TEN
-URL;VALUE=URI:https://www.youtube.com/@LienQuanMobileSportsGarena
+URL:https://www.youtube.com/@LienQuanMobileSportsGarena
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261227T110000Z
+UID:pandascore-match-1872471@esport-ics
+DTSTART:20261227T110000Z
+DTEND:20261227T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Arena of Valor International Championship - 2026 - Playoffs\nWa
+ tch: https://www.youtube.com/watch?v=u8AoJ2h9TkQ
+SUMMARY:Grand final: ANK Gaming vs TEN
+URL;VALUE=URI:https://www.youtube.com/watch?v=u8AoJ2h9TkQ
 END:VEVENT
 END:VCALENDAR
