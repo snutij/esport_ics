@@ -265,6 +265,17 @@ CLASS:PUBLIC
 DESCRIPTION:VOID Masters - 2026 - Playoffs\nWatch: https://www.twitch.tv/Tr
  ottah
 SUMMARY:Upper Bracket Semifinal 2: 5S vs MSTAR
-URL;VALUE=URI:https://www.twitch.tv/Trottah
+URL:https://www.twitch.tv/Trottah
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T050000Z
+UID:pandascore-match-1865901@esport-ics
+DTSTART:20261229T050000Z
+DTEND:20261229T071500Z
+CLASS:PUBLIC
+DESCRIPTION:VOID Masters - 2026 - Playoffs\nWatch: https://www.twitch.tv/la
+ mm1k
+SUMMARY:Lower Bracket Semifinal: MSTAR vs WXM
+URL;VALUE=URI:https://www.twitch.tv/lamm1k
 END:VEVENT
 END:VCALENDAR
