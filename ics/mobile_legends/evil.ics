@@ -80,6 +80,17 @@ CLASS:PUBLIC
 DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Playoffs\nWat
  ch: https://www.youtube.com/@euproleague/live
 SUMMARY:Upper Bracket Semifinal 1: TS vs EVIL
+URL:https://www.youtube.com/@euproleague/live
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T073000Z
+UID:pandascore-match-1892215@esport-ics
+DTSTART:20261231T073000Z
+DTEND:20261231T124500Z
+CLASS:PUBLIC
+DESCRIPTION:EPL World Series - Southeast Asia season 1 2026 - Playoffs\nWat
+ ch: https://www.youtube.com/@euproleague/live
+SUMMARY:Grand Final: EVIL vs TBD
 URL;VALUE=URI:https://www.youtube.com/@euproleague/live
 END:VEVENT
 END:VCALENDAR

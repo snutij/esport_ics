@@ -380,6 +380,83 @@ CLASS:PUBLIC
 DESCRIPTION:Demacia Cup Global Invitational - 2026 - Group Stage\nWatch: ht
  tps://www.twitch.tv/riotgames
 SUMMARY:Round 4: FLY vs RED
-URL;VALUE=URI:https://www.twitch.tv/riotgames
+URL:https://www.twitch.tv/riotgames
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270123T200000Z
+UID:pandascore-match-1900959@esport-ics
+DTSTART:20270123T200000Z
+DTEND:20270123T204500Z
+CLASS:PUBLIC
+DESCRIPTION:CBLOL - Cup 2027 - Regular Season\nWatch: https://twitch.tv/cbl
+ ol
+SUMMARY:RED vs VKS
+URL;VALUE=URI:https://twitch.tv/cblol
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270124T180000Z
+UID:pandascore-match-1900962@esport-ics
+DTSTART:20270124T180000Z
+DTEND:20270124T184500Z
+CLASS:PUBLIC
+DESCRIPTION:CBLOL - Cup 2027 - Regular Season\nWatch: https://twitch.tv/cbl
+ ol
+SUMMARY:LLL vs RED
+URL;VALUE=URI:https://twitch.tv/cblol
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270130T170000Z
+UID:pandascore-match-1900966@esport-ics
+DTSTART:20270130T170000Z
+DTEND:20270130T174500Z
+CLASS:PUBLIC
+DESCRIPTION:CBLOL - Cup 2027 - Regular Season\nWatch: https://twitch.tv/cbl
+ ol
+SUMMARY:RED vs FUR
+URL;VALUE=URI:https://twitch.tv/cblol
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270130T190000Z
+UID:pandascore-match-1900968@esport-ics
+DTSTART:20270130T190000Z
+DTEND:20270130T194500Z
+CLASS:PUBLIC
+DESCRIPTION:CBLOL - Cup 2027 - Regular Season\nWatch: https://twitch.tv/cbl
+ ol
+SUMMARY:LOS vs RED
+URL;VALUE=URI:https://twitch.tv/cblol
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270131T160000Z
+UID:pandascore-match-1900970@esport-ics
+DTSTART:20270131T160000Z
+DTEND:20270131T164500Z
+CLASS:PUBLIC
+DESCRIPTION:CBLOL - Cup 2027 - Regular Season\nWatch: https://twitch.tv/cbl
+ ol
+SUMMARY:RED vs KBM
+URL;VALUE=URI:https://twitch.tv/cblol
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270206T180000Z
+UID:pandascore-match-1900977@esport-ics
+DTSTART:20270206T180000Z
+DTEND:20270206T184500Z
+CLASS:PUBLIC
+DESCRIPTION:CBLOL - Cup 2027 - Regular Season\nWatch: https://twitch.tv/cbl
+ ol
+SUMMARY:PNG vs RED
+URL;VALUE=URI:https://twitch.tv/cblol
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270207T160000Z
+UID:pandascore-match-1900979@esport-ics
+DTSTART:20270207T160000Z
+DTEND:20270207T164500Z
+CLASS:PUBLIC
+DESCRIPTION:CBLOL - Cup 2027 - Regular Season\nWatch: https://twitch.tv/cbl
+ ol
+SUMMARY:RED vs FXW7
+URL;VALUE=URI:https://twitch.tv/cblol
 END:VEVENT
 END:VCALENDAR

@@ -36,6 +36,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - International Championship 2026 - Group A\nWat
  ch: https://www.youtube.com/watch?v=kxERKnxflWs
 SUMMARY:S8UL vs DMT
-URL;VALUE=URI:https://www.youtube.com/watch?v=kxERKnxflWs
+URL:https://www.youtube.com/watch?v=kxERKnxflWs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T123000Z
+UID:pandascore-match-1901134@esport-ics
+DTSTART:20261229T123000Z
+DTEND:20261229T161500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Group A\nWat
+ ch: https://www.twitch.tv/hok_esports
+SUMMARY:Elimination match: S8UL vs Team Stallions
+URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR
