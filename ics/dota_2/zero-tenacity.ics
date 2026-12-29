@@ -1638,6 +1638,17 @@ CLASS:PUBLIC
 DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
  h.tv/cisdota2
 SUMMARY:Upper bracket final: YeS vs Z10
+URL:https://www.twitch.tv/cisdota2
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T120000Z
+UID:pandascore-match-1872383@esport-ics
+DTSTART:20261229T120000Z
+DTEND:20261229T141500Z
+CLASS:PUBLIC
+DESCRIPTION:CIS Battle - Season 5 2026 - Playoffs\nWatch: https://www.twitc
+ h.tv/cisdota2
+SUMMARY:Lower bracket final: Z10 vs Legends Gaming
 URL;VALUE=URI:https://www.twitch.tv/cisdota2
 END:VEVENT
 END:VCALENDAR

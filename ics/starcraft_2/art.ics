@@ -14,6 +14,17 @@ CLASS:PUBLIC
 DESCRIPTION:Basilisk Big Brain Bouts - Season 128 2026 - Playoffs\nWatch: h
  ttps://www.twitch.tv/RotterdaM08
 SUMMARY:Garitos vs ART
-URL;VALUE=URI:https://www.twitch.tv/RotterdaM08
+URL:https://www.twitch.tv/RotterdaM08
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T170000Z
+UID:pandascore-match-1897439@esport-ics
+DTSTART:20261230T170000Z
+DTEND:20261230T204500Z
+CLASS:PUBLIC
+DESCRIPTION:3D!+Pomi Series - Winter 2026 - Playoffs\nWatch: https://www.tw
+ itch.tv/3dclanru
+SUMMARY:Quarterfinal 1: ART vs youngYakov
+URL;VALUE=URI:https://www.twitch.tv/3dclanru
 END:VEVENT
 END:VCALENDAR

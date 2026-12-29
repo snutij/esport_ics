@@ -191,6 +191,17 @@ SUMMARY:Nicoract vs Shameless
 URL:https://www.twitch.tv/wardiii
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T170000Z
+UID:pandascore-match-1897442@esport-ics
+DTSTART:20261230T170000Z
+DTEND:20261230T204500Z
+CLASS:PUBLIC
+DESCRIPTION:3D!+Pomi Series - Winter 2026 - Playoffs\nWatch: https://www.tw
+ itch.tv/3dclanru
+SUMMARY:Quarterfinal 4: Nicoract vs DefMars
+URL;VALUE=URI:https://www.twitch.tv/3dclanru
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261231T120000Z
 UID:pandascore-match-1883234@esport-ics
 DTSTART:20261231T120000Z
