@@ -411,6 +411,17 @@ CLASS:PUBLIC
 DESCRIPTION:VALORANT Radiant International Invitational - 2026 - Playoffs\n
  Watch: https://www.twitch.tv/valorantesports_cn
 SUMMARY:Grand Final: LEV vs AG
+URL:https://www.twitch.tv/valorantesports_cn
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T120000Z
+UID:pandascore-match-1903030@esport-ics
+DTSTART:20270115T120000Z
+DTEND:20270115T141500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Round 1 match 4: AQ vs AG
 URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

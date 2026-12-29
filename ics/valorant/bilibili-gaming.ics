@@ -325,6 +325,17 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Shanghai Masters - 2026 - Playoffs\nWatch: https://live
  .bilibili.com/31308359
 SUMMARY:Grand Final: FNC vs BLG
-URL;VALUE=URI:https://live.bilibili.com/31308359
+URL:https://live.bilibili.com/31308359
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T090000Z
+UID:pandascore-match-1903029@esport-ics
+DTSTART:20270115T090000Z
+DTEND:20270115T111500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Round 1 match 3: TE vs BLG
+URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

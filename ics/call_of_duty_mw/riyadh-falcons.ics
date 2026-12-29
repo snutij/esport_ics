@@ -501,6 +501,17 @@ SUMMARY:Decider match: RIYF vs VAN
 URL:https://www.youtube.com/watch?v=SrA3UQodK9I
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20270108T190000Z
+UID:pandascore-match-1903008@esport-ics
+DTSTART:20270108T190000Z
+DTEND:20270108T224500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Stage 2 Minor 2027 - Playoffs\nWatch: htt
+ ps://www.twitch.tv/callofduty_esports
+SUMMARY:Round 1 match 1: RIYF vs TBD
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20270116T203000Z
 UID:pandascore-match-1845242@esport-ics
 DTSTART:20270116T203000Z

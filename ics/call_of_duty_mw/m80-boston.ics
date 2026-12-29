@@ -116,6 +116,17 @@ SUMMARY:Lower bracket quarterfinal 2: PAR vs M80
 URL:https://www.youtube.com/watch?v=KzlDFqh3b8E
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20270108T233000Z
+UID:pandascore-match-1903015@esport-ics
+DTSTART:20270108T233000Z
+DTEND:20270109T031500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Stage 2 Minor 2027 - Playoffs\nWatch: htt
+ ps://www.twitch.tv/callofduty_esports
+SUMMARY:Round 2 match 4: M80 vs TBD
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20270115T220000Z
 UID:pandascore-match-1845240@esport-ics
 DTSTART:20270115T220000Z

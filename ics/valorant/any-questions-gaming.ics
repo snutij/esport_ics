@@ -168,7 +168,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup B\nWatch: https://weibo.com/7864854446
 SUMMARY:AQ vs Hyper Tide Gaming
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T060000Z
@@ -179,7 +179,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup B\nWatch: https://weibo.com/7864854446
 SUMMARY:XJG vs AQ
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T110000Z
@@ -190,7 +190,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup B\nWatch: https://weibo.com/7864854446
 SUMMARY:LGD vs AQ
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261117T110000Z
@@ -201,7 +201,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup B\nWatch: https://weibo.com/7864854446
 SUMMARY:Young Gaming vs AQ
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261119T110000Z
@@ -212,7 +212,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup B\nWatch: https://weibo.com/7864854446
 SUMMARY:AQ vs UR
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T110000Z
@@ -223,7 +223,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup B\nWatch: https://weibo.com/7864854446
 SUMMARY:AQ vs FPX
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261121T110000Z
@@ -234,6 +234,17 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup B\nWatch: https://weibo.com/7864854446
 SUMMARY:Havoc & Yonder vs AQ
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270115T120000Z
+UID:pandascore-match-1903030@esport-ics
+DTSTART:20270115T120000Z
+DTEND:20270115T141500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Round 1 match 4: AQ vs AG
+URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

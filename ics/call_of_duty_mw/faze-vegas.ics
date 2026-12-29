@@ -631,6 +631,17 @@ SUMMARY:Upper bracket final: FAZE.V vs TOR
 URL:https://www.youtube.com/@CODLeague/live
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20270109T190000Z
+UID:pandascore-match-1903016@esport-ics
+DTSTART:20270109T190000Z
+DTEND:20270109T224500Z
+CLASS:PUBLIC
+DESCRIPTION:Call of Duty League - Stage 2 Minor 2027 - Playoffs\nWatch: htt
+ ps://www.twitch.tv/callofduty_esports
+SUMMARY:Quarterfinal 1: FAZE.V vs TBD
+URL;VALUE=URI:https://www.twitch.tv/callofduty_esports
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20270115T190000Z
 UID:pandascore-match-1845238@esport-ics
 DTSTART:20270115T190000Z

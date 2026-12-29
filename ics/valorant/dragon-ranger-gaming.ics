@@ -340,6 +340,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Threshold China 2026 - Week 1\nWatch: https://www.twitch.
  tv/valorantesports_cn
 SUMMARY:Grand Final: DRG vs NOVA
+URL:https://www.twitch.tv/valorantesports_cn
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T120000Z
+UID:pandascore-match-1903028@esport-ics
+DTSTART:20270114T120000Z
+DTEND:20270114T141500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Round 1 match 2: DRG vs AT
 URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

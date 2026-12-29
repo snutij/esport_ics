@@ -100,6 +100,26 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Season 60 2026 - Playoffs\nWatch: https://kick.com/u
  nited21_en
 SUMMARY:Lower Bracket Quarterfinal 2: BBV vs Invicta
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261229T113000Z
+UID:pandascore-match-1903119@esport-ics
+DTSTART:20261229T113000Z
+DTEND:20261229T134500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Christmas Cup season 2 2026 - Playoffs\nWatch: https
+ ://kick.com/united21_en
+SUMMARY:Round 1 match 2: Prestige Academy vs BBV
 URL;VALUE=URI:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270106T113000Z
+UID:pandascore-match-1903153@esport-ics
+DTSTART:20270106T113000Z
+DTEND:20270106T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Regular season 8 2026 - Group C
+SUMMARY:Winners match: BALU TEAM vs BBV
 END:VEVENT
 END:VCALENDAR

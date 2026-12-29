@@ -377,6 +377,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Champions 2026 - Group B\nWatch: https://www.twitch.tv/va
  lorant
 SUMMARY:Elimination Match: GE vs EDG
-URL;VALUE=URI:https://www.twitch.tv/valorant
+URL:https://www.twitch.tv/valorant
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270116T120000Z
+UID:pandascore-match-1903032@esport-ics
+DTSTART:20270116T120000Z
+DTEND:20270116T141500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Quarterfinal 2: EDG vs TBD
+URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

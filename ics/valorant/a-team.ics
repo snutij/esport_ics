@@ -80,7 +80,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup A\nWatch: https://weibo.com/7864854446
 SUMMARY:Victory No Limits vs AT
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T110000Z
@@ -91,7 +91,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup A\nWatch: https://weibo.com/7864854446
 SUMMARY:AT vs LNG
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T060000Z
@@ -102,7 +102,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup A\nWatch: https://weibo.com/7864854446
 SUMMARY:AT vs SEC
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261117T060000Z
@@ -113,7 +113,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup A\nWatch: https://weibo.com/7864854446
 SUMMARY:Qian Xing Gaming vs AT
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261119T083000Z
@@ -124,7 +124,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup A\nWatch: https://weibo.com/7864854446
 SUMMARY:KBG vs AT
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T083000Z
@@ -135,7 +135,7 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup A\nWatch: https://weibo.com/7864854446
 SUMMARY:TEC vs AT
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261121T083000Z
@@ -146,6 +146,17 @@ CLASS:PUBLIC
 DESCRIPTION:China National Tournament - Split Omega: Pro Division 2026 - Gr
  oup A\nWatch: https://weibo.com/7864854446
 SUMMARY:ALG vs AT
-URL;VALUE=URI:https://weibo.com/7864854446
+URL:https://weibo.com/7864854446
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270114T120000Z
+UID:pandascore-match-1903028@esport-ics
+DTSTART:20270114T120000Z
+DTEND:20270114T141500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Round 1 match 2: DRG vs AT
+URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

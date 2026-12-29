@@ -437,6 +437,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Champions 2026 - Group D\nWatch: https://www.twitch.tv/va
  lorant
 SUMMARY:Elimination Match: XLG vs NS
-URL;VALUE=URI:https://www.twitch.tv/valorant
+URL:https://www.twitch.tv/valorant
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T120000Z
+UID:pandascore-match-1903034@esport-ics
+DTSTART:20270117T120000Z
+DTEND:20270117T141500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Quarterfinal 4: XLG vs TBD
+URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR

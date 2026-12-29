@@ -382,6 +382,17 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Champions 2026 - Group C\nWatch: https://www.twitch.tv/va
  lorant
 SUMMARY:Elimination Match: TYLOO vs TL
-URL;VALUE=URI:https://www.twitch.tv/valorant
+URL:https://www.twitch.tv/valorant
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270117T090000Z
+UID:pandascore-match-1903033@esport-ics
+DTSTART:20270117T090000Z
+DTEND:20270117T111500Z
+CLASS:PUBLIC
+DESCRIPTION:VCT - China Kickoff 2027 - Playoffs\nWatch: https://www.twitch.
+ tv/valorantesports_cn
+SUMMARY:Upper Bracket Quarterfinal 3: TYLOO vs TBD
+URL;VALUE=URI:https://www.twitch.tv/valorantesports_cn
 END:VEVENT
 END:VCALENDAR
