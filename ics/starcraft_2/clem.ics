@@ -641,6 +641,17 @@ CLASS:PUBLIC
 DESCRIPTION:Stellar Fest 2 - Lunar Cup 2026 - Playoffs\nWatch: https://www.
  twitch.tv/UrsaTV_eSports
 SUMMARY:Grand Final: Clem vs TBD
-URL;VALUE=URI:https://www.twitch.tv/UrsaTV_eSports
+URL:https://www.twitch.tv/UrsaTV_eSports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T140000Z
+UID:pandascore-match-1903240@esport-ics
+DTSTART:20261230T140000Z
+DTEND:20261230T161500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Clem vs Classic
+URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

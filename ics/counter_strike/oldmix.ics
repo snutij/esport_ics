@@ -157,7 +157,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Regular season 8 2026 - Group D\nWatch: h
  ttps://kick.com/eplcs_en
 SUMMARY:EAC vs OldMix
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261230T163000Z
@@ -165,7 +165,18 @@ UID:pandascore-match-1903125@esport-ics
 DTSTART:20261230T163000Z
 DTEND:20261230T184500Z
 CLASS:PUBLIC
-DESCRIPTION:United21 - Christmas Cup season 2 2026 - Playoffs
+DESCRIPTION:United21 - Christmas Cup season 2 2026 - Playoffs\nWatch: https
+ ://kick.com/united21_en
 SUMMARY:Round 1 match 8: OldMix vs TheChampionGG
+URL;VALUE=URI:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T090000Z
+UID:pandascore-match-1903159@esport-ics
+DTSTART:20270107T090000Z
+DTEND:20270107T111500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Regular season 8 2026 - Group D
+SUMMARY:Elimination match: PSN.A vs OldMix
 END:VEVENT
 END:VCALENDAR

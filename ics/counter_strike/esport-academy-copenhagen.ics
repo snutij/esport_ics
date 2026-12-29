@@ -938,7 +938,7 @@ CLASS:PUBLIC
 DESCRIPTION:European Pro League - Regular season 8 2026 - Group D\nWatch: h
  ttps://kick.com/eplcs_en
 SUMMARY:EAC vs OldMix
-URL;VALUE=URI:https://kick.com/eplcs_en
+URL:https://kick.com/eplcs_en
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261229T140000Z
@@ -949,6 +949,26 @@ CLASS:PUBLIC
 DESCRIPTION:United21 - Christmas Cup season 2 2026 - Playoffs\nWatch: https
  ://kick.com/united21_en
 SUMMARY:Round 1 match 3: NXT vs EAC
+URL:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T113000Z
+UID:pandascore-match-1903127@esport-ics
+DTSTART:20270103T113000Z
+DTEND:20270103T134500Z
+CLASS:PUBLIC
+DESCRIPTION:United21 - Christmas Cup season 2 2026 - Playoffs\nWatch: https
+ ://kick.com/united21_en
+SUMMARY:Quarterfinal 2: EAC vs KOMANDA
 URL;VALUE=URI:https://kick.com/united21_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T113000Z
+UID:pandascore-match-1903158@esport-ics
+DTSTART:20270107T113000Z
+DTEND:20270107T134500Z
+CLASS:PUBLIC
+DESCRIPTION:European Pro League - Regular season 8 2026 - Group D
+SUMMARY:Winners match: South Park vs EAC
 END:VEVENT
 END:VCALENDAR

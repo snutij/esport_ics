@@ -629,6 +629,17 @@ CLASS:PUBLIC
 DESCRIPTION:OSC 5000 - 2026 - Playoffs\nWatch: https://www.twitch.tv/wardii
  i
 SUMMARY:Semifinal 2: herO vs TBD
+URL:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T132000Z
+UID:pandascore-match-1903239@esport-ics
+DTSTART:20261230T132000Z
+DTEND:20261230T153500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:herO vs Solar
 URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

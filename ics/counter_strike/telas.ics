@@ -13,7 +13,18 @@ DTEND:20270102T231500Z
 CLASS:PUBLIC
 DESCRIPTION:RES Showdown - South America season 5 2027 - Playoffs\nWatch: h
  ttps://kick.com/rlgcs
-SUMMARY:Quarterfinal 3: IMP vs Telas
+SUMMARY:IMP vs Telas
+URL;VALUE=URI:https://kick.com/rlgcs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T000000Z
+UID:pandascore-match-1904254@esport-ics
+DTSTART:20270103T000000Z
+DTEND:20270103T021500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - South America season 5 2027 - Playoffs\nWatch: h
+ ttps://kick.com/rlgcs
+SUMMARY:Quarterfinal 4: paiN vs Telas
 URL;VALUE=URI:https://kick.com/rlgcs
 END:VEVENT
 END:VCALENDAR

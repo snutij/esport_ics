@@ -992,6 +992,17 @@ URL:https://www.twitch.tv/puntogamers_
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20270102T180000Z
+UID:pandascore-match-1904252@esport-ics
+DTSTART:20270102T180000Z
+DTEND:20270102T201500Z
+CLASS:PUBLIC
+DESCRIPTION:RES Showdown - South America season 5 2027 - Playoffs\nWatch: h
+ ttps://kick.com/rlgcs
+SUMMARY:Quarterfinal 2: SHIN vs tt
+URL;VALUE=URI:https://kick.com/rlgcs
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T180000Z
 UID:pandascore-match-1900151@esport-ics
 DTSTART:20270102T180000Z
 DTEND:20270102T201500Z

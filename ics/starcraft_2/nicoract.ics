@@ -180,17 +180,6 @@ DESCRIPTION:WardiTV - 2026 - Seeding Group 2
 SUMMARY:Nicoract vs Zoun
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261220T140000Z
-UID:pandascore-match-1883230@esport-ics
-DTSTART:20261220T140000Z
-DTEND:20261220T161500Z
-CLASS:PUBLIC
-DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
- wardiii
-SUMMARY:Nicoract vs Shameless
-URL:https://www.twitch.tv/wardiii
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261230T170000Z
 UID:pandascore-match-1897442@esport-ics
 DTSTART:20261230T170000Z
@@ -211,5 +200,14 @@ DESCRIPTION:WardiTV - 2026 - Seeding Group 2\nWatch: https://www.twitch.tv/
  wardiii
 SUMMARY:ByuN vs Nicoract
 URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T132000Z
+UID:pandascore-match-1883230@esport-ics
+DTSTART:20261231T132000Z
+DTEND:20261231T153500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 2
+SUMMARY:Nicoract vs Shameless
 END:VEVENT
 END:VCALENDAR

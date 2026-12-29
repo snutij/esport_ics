@@ -25,6 +25,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - International Championship 2026 - Group D\nWat
  ch: https://www.youtube.com/watch?v=KMb6Cqkf1K4
 SUMMARY:Winners Match: KAG vs BOOM
-URL;VALUE=URI:https://www.youtube.com/watch?v=KMb6Cqkf1K4
+URL:https://www.youtube.com/watch?v=KMb6Cqkf1K4
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T073000Z
+UID:pandascore-match-1904278@esport-ics
+DTSTART:20261230T073000Z
+DTEND:20261230T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Group D\nWat
+ ch: https://www.twitch.tv/hok_esports
+SUMMARY:Decider Match: KAG vs TNT Tropang Alab
+URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR

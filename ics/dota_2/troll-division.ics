@@ -168,6 +168,50 @@ CLASS:PUBLIC
 DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Decider Stage B\nWatch: 
  https://www.twitch.tv/epc_en
 SUMMARY:Legends Gaming vs Troll Division
-URL;VALUE=URI:https://www.twitch.tv/epc_en
+URL:https://www.twitch.tv/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T090000Z
+UID:pandascore-match-1903522@esport-ics
+DTSTART:20270103T090000Z
+DTEND:20270103T111500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Last Chance Qualifier\nW
+ atch: https://kick.com/epc_en
+SUMMARY:TS.A vs Troll Division
+URL;VALUE=URI:https://kick.com/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T180000Z
+UID:pandascore-match-1903525@esport-ics
+DTSTART:20270103T180000Z
+DTEND:20270103T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Last Chance Qualifier\nW
+ atch: https://kick.com/epc_en
+SUMMARY:P- vs Troll Division
+URL;VALUE=URI:https://kick.com/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270105T120000Z
+UID:pandascore-match-1903536@esport-ics
+DTSTART:20270105T120000Z
+DTEND:20270105T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Last Chance Qualifier\nW
+ atch: https://kick.com/epc_en
+SUMMARY:V vs Troll Division
+URL;VALUE=URI:https://kick.com/epc_en
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270106T180000Z
+UID:pandascore-match-1903547@esport-ics
+DTSTART:20270106T180000Z
+DTEND:20270106T201500Z
+CLASS:PUBLIC
+DESCRIPTION:Esports Pro Circuit  - Season 5 2026 - Last Chance Qualifier\nW
+ atch: https://kick.com/epc_en
+SUMMARY:ECP vs Troll Division
+URL;VALUE=URI:https://kick.com/epc_en
 END:VEVENT
 END:VCALENDAR

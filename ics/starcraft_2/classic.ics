@@ -376,7 +376,7 @@ CLASS:PUBLIC
 DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Playoffs\nWatch
  : https://www.sooplive.com/station/zodiactv
 SUMMARY:Semifinal 1 Match 1: Classic vs herO
-URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
+URL:https://www.sooplive.com/station/zodiactv
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261213T113000Z
@@ -387,6 +387,28 @@ CLASS:PUBLIC
 DESCRIPTION:IntoTheTV x SOOP SC2 League - Premier #2 2026 - Playoffs\nWatch
  : https://www.sooplive.com/station/zodiactv
 SUMMARY:Semifinal 1 Match 2: Classic vs herO
-URL;VALUE=URI:https://www.sooplive.com/station/zodiactv
+URL:https://www.sooplive.com/station/zodiactv
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T120000Z
+UID:pandascore-match-1903237@esport-ics
+DTSTART:20261230T120000Z
+DTEND:20261230T141500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:SHIN vs Classic
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T140000Z
+UID:pandascore-match-1903240@esport-ics
+DTSTART:20261230T140000Z
+DTEND:20261230T161500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:Clem vs Classic
+URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR

@@ -366,6 +366,28 @@ CLASS:PUBLIC
 DESCRIPTION:OSC 5000 - 2026 - Playoffs\nWatch: https://www.twitch.tv/wardii
  i
 SUMMARY:Lower Bracket Quarterfinal 2: SKillous vs MaxPax
+URL:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T124000Z
+UID:pandascore-match-1903238@esport-ics
+DTSTART:20261230T124000Z
+DTEND:20261230T145500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:MaxPax vs SHIN
+URL;VALUE=URI:https://www.twitch.tv/wardiii
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T144000Z
+UID:pandascore-match-1903241@esport-ics
+DTSTART:20261230T144000Z
+DTEND:20261230T165500Z
+CLASS:PUBLIC
+DESCRIPTION:WardiTV - 2026 - Seeding Group 1\nWatch: https://www.twitch.tv/
+ wardiii
+SUMMARY:MaxPax vs Solar
 URL;VALUE=URI:https://www.twitch.tv/wardiii
 END:VEVENT
 END:VCALENDAR
