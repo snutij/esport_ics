@@ -130,7 +130,9 @@ UID:pandascore-match-1903153@esport-ics
 DTSTART:20270106T113000Z
 DTEND:20270106T134500Z
 CLASS:PUBLIC
-DESCRIPTION:European Pro League - Regular season 8 2026 - Group C
+DESCRIPTION:European Pro League - Regular season 8 2026 - Group C\nWatch: h
+ ttps://kick.com/eplcs_en
 SUMMARY:Winners match: BALU TEAM vs BBV
+URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

@@ -990,7 +990,9 @@ UID:pandascore-match-1903138@esport-ics
 DTSTART:20270104T113000Z
 DTEND:20270104T134500Z
 CLASS:PUBLIC
-DESCRIPTION:European Pro League - Regular season 8 2026 - Group A
+DESCRIPTION:European Pro League - Regular season 8 2026 - Group A\nWatch: h
+ ttps://kick.com/eplcs_en
 SUMMARY:PCIFIC vs FOR
+URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR

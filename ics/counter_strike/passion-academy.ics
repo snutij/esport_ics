@@ -583,7 +583,9 @@ UID:pandascore-match-1903159@esport-ics
 DTSTART:20270107T090000Z
 DTEND:20270107T111500Z
 CLASS:PUBLIC
-DESCRIPTION:European Pro League - Regular season 8 2026 - Group D
+DESCRIPTION:European Pro League - Regular season 8 2026 - Group D\nWatch: h
+ ttps://kick.com/eplcs_en
 SUMMARY:Elimination match: PSN.A vs OldMix
+URL;VALUE=URI:https://kick.com/eplcs_en
 END:VEVENT
 END:VCALENDAR
