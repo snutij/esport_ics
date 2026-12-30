@@ -25,6 +25,39 @@ CLASS:PUBLIC
 DESCRIPTION:Asia Pacific Predator League - Japan 2027 - Playoffs\nWatch: ht
  tps://www.twitch.tv/predator_japan
 SUMMARY:Semifinal 2: FAC vs ZZ
-URL;VALUE=URI:https://www.twitch.tv/predator_japan
+URL:https://www.twitch.tv/predator_japan
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T060000Z
+UID:pandascore-match-1906333@esport-ics
+DTSTART:20270107T060000Z
+DTEND:20270107T064500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group D\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:ZZ vs KRY
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T070000Z
+UID:pandascore-match-1906334@esport-ics
+DTSTART:20270107T070000Z
+DTEND:20270107T074500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group D\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:BON vs ZZ
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T100000Z
+UID:pandascore-match-1906337@esport-ics
+DTSTART:20270107T100000Z
+DTEND:20270107T104500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group D\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:IGNITE vs ZZ
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
 END:VEVENT
 END:VCALENDAR

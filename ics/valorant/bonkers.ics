@@ -25,6 +25,39 @@ CLASS:PUBLIC
 DESCRIPTION:VCT - Pacific Kickoff: Oceania - Qualifier 2027 - Playoffs\nWat
  ch: https://www.twitch.tv/wave_oce
 SUMMARY:Grand Final: BON vs MeatZn
-URL;VALUE=URI:https://www.twitch.tv/wave_oce
+URL:https://www.twitch.tv/wave_oce
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T050000Z
+UID:pandascore-match-1906332@esport-ics
+DTSTART:20270107T050000Z
+DTEND:20270107T054500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group D\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:BON vs IGNITE
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T070000Z
+UID:pandascore-match-1906334@esport-ics
+DTSTART:20270107T070000Z
+DTEND:20270107T074500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group D\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:BON vs ZZ
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T090000Z
+UID:pandascore-match-1906336@esport-ics
+DTSTART:20270107T090000Z
+DTEND:20270107T094500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group D\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:BON vs KRY
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
 END:VEVENT
 END:VCALENDAR

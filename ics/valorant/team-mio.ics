@@ -25,4 +25,37 @@ DESCRIPTION:VCT - Pacific Kickoff: Rest of SEA Closed Qualifier 2 2027 - Pl
  ayoffs
 SUMMARY:Lower Bracket Final: VOO vs Team MIO
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T060000Z
+UID:pandascore-match-1906312@esport-ics
+DTSTART:20270107T060000Z
+DTEND:20270107T064500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group A\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:TSBE vs Team MIO
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T080000Z
+UID:pandascore-match-1906314@esport-ics
+DTSTART:20270107T080000Z
+DTEND:20270107T084500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group A\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:Original Gaming vs Team MIO
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T090000Z
+UID:pandascore-match-1906315@esport-ics
+DTSTART:20270107T090000Z
+DTEND:20270107T094500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group A\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:OAS vs Team MIO
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
 END:VCALENDAR

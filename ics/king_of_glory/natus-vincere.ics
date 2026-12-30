@@ -36,6 +36,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - International Championship 2026 - Group C\nWat
  ch: https://www.twitch.tv/hok_esports
 SUMMARY:Decider Match: BTR vs NAVI
+URL:https://www.twitch.tv/hok_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T123000Z
+UID:pandascore-match-1906377@esport-ics
+DTSTART:20270101T123000Z
+DTEND:20270101T174500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Playoffs\nWa
+ tch: https://www.twitch.tv/hok_esports
+SUMMARY:Round 16 match 4: DMT vs NAVI
 URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR

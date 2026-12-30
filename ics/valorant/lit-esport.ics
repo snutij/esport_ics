@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LIT Esport
+SLUG:lit-esport
+BEGIN:VEVENT
+DTSTAMP:20270107T060000Z
+UID:pandascore-match-1906318@esport-ics
+DTSTART:20270107T060000Z
+DTEND:20270107T064500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group B\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:LIT vs SRP
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T070000Z
+UID:pandascore-match-1906319@esport-ics
+DTSTART:20270107T070000Z
+DTEND:20270107T074500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group B\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:GODX vs LIT
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T100000Z
+UID:pandascore-match-1906322@esport-ics
+DTSTART:20270107T100000Z
+DTEND:20270107T104500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group B\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:GLE vs LIT
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+END:VCALENDAR

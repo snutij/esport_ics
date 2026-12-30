@@ -118,4 +118,37 @@ DESCRIPTION:VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playof
  fs
 SUMMARY:Lower Bracket Semifinal: GODX vs SPE
 END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T050000Z
+UID:pandascore-match-1906317@esport-ics
+DTSTART:20270107T050000Z
+DTEND:20270107T054500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group B\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:GODX vs GLE
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T070000Z
+UID:pandascore-match-1906319@esport-ics
+DTSTART:20270107T070000Z
+DTEND:20270107T074500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group B\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:GODX vs LIT
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T090000Z
+UID:pandascore-match-1906321@esport-ics
+DTSTART:20270107T090000Z
+DTEND:20270107T094500Z
+CLASS:PUBLIC
+DESCRIPTION:Asia Pacific Predator League - 2027 - Group B\nWatch: https://w
+ ww.twitch.tv/predatorgaming_ph_a
+SUMMARY:GODX vs SRP
+URL;VALUE=URI:https://www.twitch.tv/predatorgaming_ph_a
+END:VEVENT
 END:VCALENDAR
