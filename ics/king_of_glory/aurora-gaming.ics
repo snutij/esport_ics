@@ -80,6 +80,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - International Championship 2026 - Playoffs\nWa
  tch: https://www.twitch.tv/hok_esports
 SUMMARY:Round 16 match 1: RORA vs INF
+URL:https://www.twitch.tv/hok_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270107T090000Z
+UID:pandascore-match-1906382@esport-ics
+DTSTART:20270107T090000Z
+DTEND:20270107T141500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Playoffs\nWa
+ tch: https://www.twitch.tv/hok_esports
+SUMMARY:Quarterfinal 1: RORA vs BTR
 URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR
