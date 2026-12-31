@@ -276,6 +276,17 @@ CLASS:PUBLIC
 DESCRIPTION:VOID Masters - 2026 - Playoffs\nWatch: https://www.twitch.tv/la
  mm1k
 SUMMARY:Lower Bracket Semifinal: MSTAR vs WXM
-URL;VALUE=URI:https://www.twitch.tv/lamm1k
+URL:https://www.twitch.tv/lamm1k
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T110000Z
+UID:pandascore-match-1900163@esport-ics
+DTSTART:20270102T110000Z
+DTEND:20270102T131500Z
+CLASS:PUBLIC
+DESCRIPTION:Asian Champions League - Challenger season 1 2027 - Playoffs\nW
+ atch: https://www.twitch.tv/acl
+SUMMARY:Quarterfinal 4: NEXVOID vs MSTAR
+URL;VALUE=URI:https://www.twitch.tv/acl
 END:VEVENT
 END:VCALENDAR
