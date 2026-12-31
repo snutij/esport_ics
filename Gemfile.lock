@@ -57,8 +57,7 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    mocha (3.1.0)
-      ruby2_keywords (>= 0.0.5)
+    mocha (4.0.0)
     parallel (2.3.1)
     parser (3.3.14.0)
       ast (~> 2.4.1)
@@ -117,7 +116,6 @@ GEM
       lint_roller
       rubocop (~> 1.89)
     ruby-progressbar (1.13.0)
-    ruby2_keywords (0.0.5)
     securerandom (0.4.1)
     simplecov (1.4.0)
       prism (>= 1.5, < 3)
