@@ -135,6 +135,17 @@ CLASS:PUBLIC
 DESCRIPTION:Honor of Kings - International Championship 2026 - Playoffs\nWa
  tch: https://www.twitch.tv/hok_esports
 SUMMARY:Round 16 match 7: BOOM vs LOS
+URL:https://www.twitch.tv/hok_esports
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270108T123000Z
+UID:pandascore-match-1906385@esport-ics
+DTSTART:20270108T123000Z
+DTEND:20270108T174500Z
+CLASS:PUBLIC
+DESCRIPTION:Honor of Kings - International Championship 2026 - Playoffs\nWa
+ tch: https://www.twitch.tv/hok_esports
+SUMMARY:Quarterfinal 4: BOOM vs TBD
 URL;VALUE=URI:https://www.twitch.tv/hok_esports
 END:VEVENT
 END:VCALENDAR
