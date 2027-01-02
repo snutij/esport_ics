@@ -440,6 +440,17 @@ CLASS:PUBLIC
 DESCRIPTION:Asian Champions League - Challenger season 1 2027 - Playoffs\nW
  atch: https://www.twitch.tv/acl
 SUMMARY:Quarterfinal 2: 5S vs THE
+URL:https://www.twitch.tv/acl
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270103T070000Z
+UID:pandascore-match-1900165@esport-ics
+DTSTART:20270103T070000Z
+DTEND:20270103T091500Z
+CLASS:PUBLIC
+DESCRIPTION:Asian Champions League - Challenger season 1 2027 - Playoffs\nW
+ atch: https://www.twitch.tv/acl
+SUMMARY:Semifinal 1: AVG vs 5S
 URL;VALUE=URI:https://www.twitch.tv/acl
 END:VEVENT
 END:VCALENDAR
